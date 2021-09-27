@@ -6,13 +6,13 @@ NFT project by ALL HAIL THE KING is not through a long planning and deliberation
 
 It began when ALL HAIL's father had run out of money to build The King's Office and realized that what was left is a habit of collecting and documenting ALL HAIL's creations. So, since September 2021, ALL HAIL's father started to minting ALL HAIL's creations as NFT assets to raise funds and continuing to build The King's Office as ALL HAIL's place for playing, learning, and working.
 
-The first batch consists of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. All creations were created since he was born until 5 years old and have different characteristics and personalities. The second batch and so on will continue beyond and will always be updated here until ALL HAIL rules the world.
+The first batch consists of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. All creations were created since he was born until 5 years old and have different characteristics and personalities. The second batch and so on will continue beyond and will always be updated here until ALL HAIL rules his world.
 
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
 
 # How is it look like?
-[masih dikarang-karang dan digubah]
+Still in progress...
 
 # How is the journey?
 
@@ -20,7 +20,21 @@ The versatility of ALL HAIL opens up possibilities for collaboration with other 
 Good news! The land where The King's Office will be built has been purchased and construction started with the laying of the first foundation stone by ALL HAIL THE KING.
 
 ### [27%] 1st Batch Airdrop: Birth Till 5 Years Old - September 2021
-[masih dikarang-karang dan digubah]
+Still in progress...
+
+### [54%]
+
+​[67%]
+
+​[74%]
+
+​[87%]
+
+​[94%]
+
+​[100%] The King's Book Launch - When ALL HAIL ALLready rules his world
+A book set by ALL HAIL THE KING will be released. The various NFTs of ALL HAIL's creations that you have will be used to build the story in the book. More details will be provided later.
+
 
 # The Q&A...
 [masih dikarang-karang dan digubah]
