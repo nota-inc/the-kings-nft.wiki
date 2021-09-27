@@ -1,1 +1,1 @@
-**Home** | **The Project** | **The Story** | **The Creations** | **The Market**
+**[Home](https://github.com/myreceipt/allhail-creations/wiki)** | **[The Project](https://github.com/myreceipt/allhail-creations/wiki/The-Project)** | **[The Story](https://github.com/myreceipt/allhail-creations/wiki/The-Story)** | **[The Team](https://github.com/myreceipt/allhail-creations/wiki/The-Team)** | **[The Creations](https://github.com/myreceipt/allhail-creations/wiki/The-Creations)**
