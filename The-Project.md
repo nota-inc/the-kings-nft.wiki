@@ -11,14 +11,16 @@ The first batch consists of scribbles, drawings, and handwriting, both physical 
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
 
-How is it look like?
+# How is it look like?
 [masih dikarang-karang dan digubah]
 
-How is the journey?
+# How is the journey?
 [masih dikarang-karang dan digubah]
 
-The Q&A...
+# The Q&A...
 [masih dikarang-karang dan digubah]
 
-Why should I buy this NFT Project by ALL HAIL THE KING?
+# Why should I buy?
+
 Those who buy NFT Project by ALL HAIL THE KING have good kids supporting instincts as well as good investing instincts. #mengeruikhans!!!
+
