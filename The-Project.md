@@ -2,6 +2,8 @@
 
 NFT project by ALL HAIL THE KING is not through a long planning and deliberation process, the storyline, roadmap, and aesthetic were also not determined over a period of months. This project is set spontaneously and just released to become a revolutionary new collectible created by an ordinary kid based in Surabaya, East Java, Indonesia. The kid that living in a middle-income family, whose parents are not high-level NFT specialists, experienced developers, illustrators, concept artists, nor creative directors.
 
+![](https://scontent-sin6-2.xx.fbcdn.net/v/t1.6435-9/242728360_2905060919824219_6217994160870101998_n.jpg?_nc_cat=105&ccb=1-5&_nc_sid=730e14&_nc_ohc=fdiHKiMYOUMAX-6tgRH&tn=awbfLEiaCUaKhk9k&_nc_ht=scontent-sin6-2.xx&oh=57328e14ec4082c271636ccdbe520fab&oe=617731E4)
+
 It began when ALL HAIL's father had run out of money to build The King's Office and realized that what was left is a habit of collecting and documenting ALL HAIL's creations. So, since September 2021, ALL HAIL's father started to minting ALL HAIL's creations as NFT assets to raise funds and continuing to build The King's Office as ALL HAIL's place for playing, learning, and working.
 
 The first batch consists of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. All creations were created since he was born until 5 years old and have different characteristics and personalities. The second batch and so on will continue beyond and will always be updated here until ALL HAIL rules the world.
