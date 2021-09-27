@@ -1,5 +1,4 @@
 # How is it going?
-
 NFT project by ALL HAIL THE KING is not through a long planning and deliberation process, the storyline, roadmap, and aesthetic were also not determined over a period of months. This project is set spontaneously and just released to become a revolutionary new collectible created by an ordinary kid based in Surabaya, East Java, Indonesia. The kid that living in a middle-income family, whose parents are not high-level NFT specialists, experienced developers, illustrators, concept artists, nor creative directors.
 
 ![](https://scontent-sin6-2.xx.fbcdn.net/v/t1.6435-9/242728360_2905060919824219_6217994160870101998_n.jpg?_nc_cat=105&ccb=1-5&_nc_sid=730e14&_nc_ohc=fdiHKiMYOUMAX-6tgRH&tn=awbfLEiaCUaKhk9k&_nc_ht=scontent-sin6-2.xx&oh=57328e14ec4082c271636ccdbe520fab&oe=617731E4)
@@ -10,29 +9,27 @@ The first batch consists of scribbles, drawings, and handwriting, both physical 
 
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
-
 # How is it look like?
 Still in progress...
 
 # How is the journey?
-
 ### [14%] The First Foundation Stone - May 2021
 Good news! The land where The King's Office will be built has been purchased and construction started with the laying of the first foundation stone by ALL HAIL THE KING.
 
 ### [27%] 1st Batch Airdrop: Birth Till 5 Years Old - September 2021
 Still in progress...
 
-### [54%]
+### [54%]...
 
-​[67%]
+### ​[67%]...
 
-​[74%]
+### ​[74%]...
 
-​[87%]
+### ​[87%]...
 
-​[94%]
+### ​[94%]...
 
-​[100%] The King's Book Launch - When ALL HAIL ALLready rules his world
+### ​[100%] The King's Book Launch - When ALL HAIL ALLready rules his world...
 A book set by ALL HAIL THE KING will be released. The various NFTs of ALL HAIL's creations that you have will be used to build the story in the book. More details will be provided later.
 
 
@@ -40,7 +37,6 @@ A book set by ALL HAIL THE KING will be released. The various NFTs of ALL HAIL's
 [masih dikarang-karang dan digubah]
 
 # Why should I buy?
-
 Those who buy NFT Project by ALL HAIL THE KING have good kids supporting instincts as well as good investing instincts. #mengeruikhans!!!
 
 © 2021 by AMK for AHA - AHA. LLF.
