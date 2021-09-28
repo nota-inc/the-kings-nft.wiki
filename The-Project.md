@@ -13,7 +13,7 @@ The versatility of ALL HAIL opens up possibilities for collaboration with other 
 Still in progress...
 
 # How is the journey?
-### [14%] The First Foundation Stone - May 2021
+### [14%] The first foundation stone - May 2021
 Good news! The land where The King's Office will be built has been purchased and construction started with the laying of the first foundation stone by ALL HAIL THE KING.
 
 ### [27%] Birth till playgroup school - September 2021
