@@ -1,3 +1,3 @@
-[masih dikarang-karang dan digubah]
+Still in progress...
 
 © 2021 by AMK for AHA - AHA. LLF.
