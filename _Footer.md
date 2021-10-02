@@ -1,1 +1,1 @@
-**[Home](https://github.com/myreceipt/allhail-creations/wiki)** | **[The Project](https://github.com/myreceipt/allhail-creations/wiki/The-Project)** | **[The Story](https://github.com/myreceipt/allhail-creations/wiki/The-Story)** | **[The Team](https://github.com/myreceipt/allhail-creations/wiki/The-Team)** | **[The Creations](https://github.com/myreceipt/allhail-creations/wiki/The-Creations)**
+© 2021 by AMK for AHA - AHA. LLF.
