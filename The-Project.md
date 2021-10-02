@@ -43,5 +43,3 @@ Still in progress...
 
 # Why should I buy?
 Those who buy NFT Project by ALL HAIL THE KING have good kids supporting instincts as well as good investing instincts. #mengeruikhans!!!
-
-© 2021 by AMK for AHA - AHA. LLF.
