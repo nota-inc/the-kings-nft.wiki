@@ -1,4 +1,4 @@
-Below are some photos of ALL HAIL THE KING showing his creations. Almost all creations are physical works.
+Below are some photos of ALL HAIL THE KING showing his creations. Almost all creations are physical works and the creative process has video documented.
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
