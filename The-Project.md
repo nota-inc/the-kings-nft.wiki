@@ -10,11 +10,10 @@ The first batch consists of scribbles, drawings, and handwriting, both physical 
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
 # How is it look like?
-ALL HAIL THE KING showing some of his creations. More preview available on [The Creations](https://github.com/myreceipt/allhail-creations/wiki/The-Creations) page
-| Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
-| :------------- | :------------- |
-| ![the-kings-creations-14](https://user-images.githubusercontent.com/32818033/136063265-0a9ae53d-a736-4106-ac1d-05f3eb750e9d.jpg)  | ![the-kings-creations-13](https://user-images.githubusercontent.com/32818033/136063282-50fde5f1-3939-40a0-bb79-05f01929b25f.jpg)  |
-| ![the-kings-creations-2](https://user-images.githubusercontent.com/32818033/136063316-398e5a2d-8d11-4b32-967c-b08b8e9447e2.jpg)  | ![the-kings-creations-1](https://user-images.githubusercontent.com/32818033/136063317-92e6609d-44d5-4d8a-b4f3-ec41cde48c09.jpg)  |
+This is ALL HAIL THE KING showing one of his creations.
+![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136065911-8793a4b6-2dec-4ff9-8dba-7f3619f0be6b.jpg)
+
+More previews are available on [The Creations](https://github.com/myreceipt/allhail-creations/wiki/The-Creations) page.
 
 # How is the journey?
 ### [14%] The first foundation stone - May 2021
