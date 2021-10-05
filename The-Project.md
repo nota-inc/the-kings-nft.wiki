@@ -12,7 +12,7 @@ The versatility of ALL HAIL opens up possibilities for collaboration with other 
 # How is it look like?
 Below are some photos of ALL HAIL THE KING showing his creations. Almost all creations are physical works.
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
-| ------------- | ------------- |
+| :------------- | :------------- |
 | ![the-kings-creations-14](https://user-images.githubusercontent.com/32818033/136063265-0a9ae53d-a736-4106-ac1d-05f3eb750e9d.jpg)  | ![the-kings-creations-13](https://user-images.githubusercontent.com/32818033/136063282-50fde5f1-3939-40a0-bb79-05f01929b25f.jpg)  |
 | ![the-kings-creations-2](https://user-images.githubusercontent.com/32818033/136063316-398e5a2d-8d11-4b32-967c-b08b8e9447e2.jpg)  | ![the-kings-creations-1](https://user-images.githubusercontent.com/32818033/136063317-92e6609d-44d5-4d8a-b4f3-ec41cde48c09.jpg)  |
 | ![the-kings-creations-12](https://user-images.githubusercontent.com/32818033/136063285-277510f8-1f69-43ef-82e3-20c197252d9d.jpg)  | ![the-king-creations-11](https://user-images.githubusercontent.com/32818033/136063288-052c3c25-c271-43a9-a5b9-6f2125495bad.jpg)  |
