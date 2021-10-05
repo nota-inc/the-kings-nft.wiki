@@ -11,6 +11,7 @@ The versatility of ALL HAIL opens up possibilities for collaboration with other 
 
 # How is it look like?
 This is ALL HAIL THE KING showing one of his creations.
+
 ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136065911-8793a4b6-2dec-4ff9-8dba-7f3619f0be6b.jpg)
 
 More previews are available on [The Creations](https://github.com/myreceipt/allhail-creations/wiki/The-Creations) page.
