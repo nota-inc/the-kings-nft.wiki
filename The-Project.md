@@ -50,7 +50,7 @@ Q. Is there any giveaways?
 A. Absolutely! ALL HAIL THE KING will randomly choose his NFT items and transfer one or more to you as giveaways.
 
 Q. I want to join the giveaways events.
-A. You can follow the Twitter account of ALL HAIL's fathers since all giveaways events will be announced there. This is the link: @myreceiptt.
+A. You can follow the Twitter account of ALL HAIL's fathers since all giveaways events will be announced there. This is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. When the 2nd batch will be released?
 No exact date will be announced. Stay tuned here: [The King's Creations #2](https://opensea.io/collection/the-king-s-creations-2)
