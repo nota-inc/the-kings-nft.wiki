@@ -10,7 +10,7 @@ The first batch consists of scribbles, drawings, and handwriting, both physical 
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
 # How is it look like?
-Below are some photos of ALL HAIL THE KING showing his creations. Almost all creations are physical works.
+ALL HAIL THE KING showing some of his creations. Almost all creations are physical works.
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
 | ![the-kings-creations-14](https://user-images.githubusercontent.com/32818033/136063265-0a9ae53d-a736-4106-ac1d-05f3eb750e9d.jpg)  | ![the-kings-creations-13](https://user-images.githubusercontent.com/32818033/136063282-50fde5f1-3939-40a0-bb79-05f01929b25f.jpg)  |
