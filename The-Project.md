@@ -5,7 +5,7 @@ NFT project by ALL HAIL THE KING is not through a long planning and deliberation
 
 It began when ALL HAIL's father had run out of money to build The King's Office and realized that what was left is a habit of collecting and documenting ALL HAIL's creations. So, since September 2021, ALL HAIL's father started to minting ALL HAIL's creations as NFT assets to raise funds and continuing to build The King's Office as ALL HAIL's place for playing, learning, and working.
 
-The first batch consists of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. All creations were created since he was born until 5 years old and have different stories and are unique. The second batch and so on will continue beyond and will always be updated here until ALL HAIL rules his world.
+The first batch is split into the 1st and 2nd collections, that consist of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. All creations were created since he was born until 5 years old and have different stories and are unique. The second batch will split too into several collections, 1st, 2nd, 3rd, 4th, and so on will continue beyond and will always be updated here until ALL HAIL rules his world.
 
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
@@ -21,7 +21,7 @@ More previews are available on [The Creations](https://github.com/ALL-HAIL-AFIET
 Good news! The land where The King's Office will be built has been purchased and construction started with the laying of the first foundation stone by ALL HAIL THE KING.
 
 ### [4% Sold] Birth till playgroup school - Oktober 2021
-All creations since birth till playgroup school done minted out all. The drop already began in September 2021. All items contain memorabilia about ALL HAIL THE KING since all of them are the silent witnesses of ALL HAIL growth and development. Make it the rarest NFT in this 1st batch collection. All items will be listed one by one, and day by day on OpenSea, this is the link: [The King's Creations](https://opensea.io/collection/thekingscreations)
+All creations since birth till playgroup school done minted out all. This means the 1st collection from the 1st batch (B1/C1) already sold out. The drop already began in September 2021. All items contain memorabilia about ALL HAIL THE KING since all of them are the silent witnesses of ALL HAIL growth and development. Make it the rarest NFT in this 1st batch. All items will be listed one by one, and day by day on OpenSea, this is the link: [The King's Creations](https://opensea.io/collection/thekingscreations)
 
 ### [7% Sold] First-grade kindergarten (5 years old) - (June 2022)
 All creations in first-grade kindergarten school done minted out all. It will begin if 7% sold, it's mean all creations since birth till playgroup school sold out all. Waiting in progress...
