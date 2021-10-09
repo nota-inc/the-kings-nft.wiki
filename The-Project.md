@@ -67,7 +67,7 @@ Q. When the 2nd batch will be released?<br>
 A. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Please explain more about the journey.<br>
-A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so ALL HAIL can safely playing, learning, and working on his world. Many things were intentionally not disclosed. The journey always taking care of every detail and doing it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
+A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so ALL HAIL can safely playing, learning, and working in his world. Many things were intentionally not disclosed. The journey always taking care of every detail and doing it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
 Those who buy NFT Project by ALL HAIL THE KING have good kids supporting instincts as well as good investing instincts. #mengeruikhans!!!
