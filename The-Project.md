@@ -55,7 +55,7 @@ Waiting in progress...
 
 # The Q&A...
 Q. When does the sale start?<br>
-A. All sales for 1st batch start at the end-September on OpenSea. No exact date will be announced. Stay tuned here: [The King's Creations](https://opensea.io/collection/thekingscreations)
+A. All sales for 1st batch start at the end-September on OpenSea. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Is there any giveaways?<br>
 A. Absolutely! ALL HAIL THE KING will randomly choose his NFT items and transfer one or more to you as giveaways.
@@ -64,10 +64,10 @@ Q. I want to join the giveaways events.<br>
 A. You can follow the Twitter account of ALL HAIL's fathers since all giveaways events will be announced there. This is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. When the 2nd batch will be released?<br>
-A. No exact date will be announced. Stay tuned here: [The King's Creations #2](https://opensea.io/collection/the-king-s-creations-2)
+A. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Please explain more about the journey.<br>
-A. The building process of The King's Office has been stopped, and the dream and goal are to continue to build The King's Office so ALL HAIL can safely playing, learning, and working on his project. Many things were intentionally not disclosed. The journey always taking care of every detail and doing it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
+A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so ALL HAIL can safely playing, learning, and working on his world. Many things were intentionally not disclosed. The journey always taking care of every detail and doing it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
 Those who buy NFT Project by ALL HAIL THE KING have good kids supporting instincts as well as good investing instincts. #mengeruikhans!!!
