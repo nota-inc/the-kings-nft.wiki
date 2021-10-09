@@ -1,4 +1,4 @@
-Below are some photos of ALL HAIL THE KING showing some of his creations from 1st batch. Almost all creations in 1st batch are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/channel/UC3JYcHy1seKjPFGuYr2eBqQ?sub_confirmation=1).
+Below are some photos of ALL HAIL THE KING showing some of his creations from 1st batch. Almost all creations in 1st batch are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
