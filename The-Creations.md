@@ -1,3 +1,10 @@
+# The 2nd Batch of The King's Creations
+Below are some previews of the 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/thekingscreations-b2c1)), also the 1st programmatically generated NFT collection of 12,000 unique [Anthropophobia Abstract Scribbles](), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING using his father's laptop.
+
+minting is still in progress...
+
+# The 1st Batch of The King's Creations
+
 Below are some photos of ALL HAIL THE KING showing some of his creations from 1st batch. Almost all creations in 1st batch are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
