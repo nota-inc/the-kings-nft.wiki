@@ -10,7 +10,15 @@ The first batch is split into the 1st and 2nd collections, that consist of scrib
 The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
 
 # How is it look like?
-This is ALL HAIL THE KING showing one of his creations.
+The Anthropophobia viruses are visualized with abstract scribbles by ALL HAIL THE KING. Below are some previews of the 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/thekingscreations-b2c1)), also the 1st programmatically generated NFT collection of 12,000 unique [Abstract Scribbles](https://opensea.io/collection/thekingscreations-b2c1), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING using his father's laptop.
+
+| The Anthropophobia viruses        | The Anthropophobia viruses           |
+| ------------- |:-------------:|
+| <img src="https://user-images.githubusercontent.com/32818033/136731109-7ed65c7e-fc24-4d5f-bab5-aec8cb4c8f29.png" width="50%" height="50%"> | 
+<img src="https://user-images.githubusercontent.com/32818033/136731151-581b96cb-234b-44d5-b028-051c1d6a897b.png" width="50%" height="50%"> |
+| <img src="https://user-images.githubusercontent.com/32818033/136731221-46a2b403-dd1c-4dd2-8305-ada924031b64.png" width="50%" height="50%"> | <img src="https://user-images.githubusercontent.com/32818033/136731244-cec090a1-2116-4ea9-9918-8cfc3f7cb346.png" width="50%" height="50%"> |
+
+This is ALL HAIL THE KING showing one of his creations from the 1st batch.
 
 ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136065911-8793a4b6-2dec-4ff9-8dba-7f3619f0be6b.jpg)
 
