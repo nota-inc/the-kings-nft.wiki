@@ -12,11 +12,10 @@ The versatility of ALL HAIL opens up possibilities for collaboration with other 
 # How is it look like?
 The Anthropophobia viruses are visualized with abstract scribbles by ALL HAIL THE KING. Below are some previews of the 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/thekingscreations-b2c1)), also the 1st programmatically generated NFT collection of 12,000 unique [Abstract Scribbles](https://opensea.io/collection/thekingscreations-b2c1), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING using his father's laptop.
 
-| The Anthropophobia viruses        | The Anthropophobia viruses           |
-| ------------- |:-------------:|
-| <img src="https://user-images.githubusercontent.com/32818033/136731109-7ed65c7e-fc24-4d5f-bab5-aec8cb4c8f29.png" width="50%" height="50%"> | 
-<img src="https://user-images.githubusercontent.com/32818033/136731151-581b96cb-234b-44d5-b028-051c1d6a897b.png" width="50%" height="50%"> |
-| <img src="https://user-images.githubusercontent.com/32818033/136731221-46a2b403-dd1c-4dd2-8305-ada924031b64.png" width="50%" height="50%"> | <img src="https://user-images.githubusercontent.com/32818033/136731244-cec090a1-2116-4ea9-9918-8cfc3f7cb346.png" width="50%" height="50%"> |
+| The Scribbles| The Anthropophobia| The Viruses|
+| -------------| -------------| -------------|
+| <img src="https://user-images.githubusercontent.com/32818033/136731109-7ed65c7e-fc24-4d5f-bab5-aec8cb4c8f29.png" width="50%" height="50%">| <img src="https://user-images.githubusercontent.com/32818033/136731151-581b96cb-234b-44d5-b028-051c1d6a897b.png" width="50%" height="50%">| <img src="https://user-images.githubusercontent.com/32818033/136731221-46a2b403-dd1c-4dd2-8305-ada924031b64.png" width="50%" height="50%">|
+| <img src="https://user-images.githubusercontent.com/32818033/136731244-cec090a1-2116-4ea9-9918-8cfc3f7cb346.png" width="50%" height="50%">| <img src="https://user-images.githubusercontent.com/32818033/136731323-2daa7a38-4fc6-4b1c-a055-16ec2aa9705a.png" width="50%" height="50%"> |
 
 This is ALL HAIL THE KING showing one of his creations from the 1st batch.
 
