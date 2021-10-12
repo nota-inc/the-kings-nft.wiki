@@ -13,6 +13,6 @@ Below are some photos of ALL HAIL THE KING showing some of his creations from 1s
 | ![the-kings-creations-8](https://user-images.githubusercontent.com/32818033/136063296-c75dc28b-072c-46d0-b26e-0818baae3677.jpg)  | ![the-kings-creations-7](https://user-images.githubusercontent.com/32818033/136063299-b0543603-69b5-478f-a2c7-0d38244b7104.jpg)  |
 
 # The 2nd Batch of The King's Creations
-Below are some previews of the 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/thekingscreations-b2c1)), also the 1st programmatically generated NFT collection of 12,000 unique [Abstract Scribbles](https://opensea.io/collection/thekingscreations-b2c1), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING using his father's laptop.
+Below are some previews of the 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/anthropophobia-viruses)), also the 1st programmatically generated NFT collection of 12,000 unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING using his father's laptop.
 
 minting is still in progress...
