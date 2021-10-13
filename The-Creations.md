@@ -15,4 +15,5 @@ Below are some photos of ALL HAIL THE KING showing some of his creations from 1s
 # The 2nd Batch of The King's Creations
 Below are some previews of the 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/anthropophobia-viruses)), also the 1st programmatically generated NFT collection of twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING using his father's laptop.
 
-minting is still in progress...
+![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
+
