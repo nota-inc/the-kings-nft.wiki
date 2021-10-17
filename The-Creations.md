@@ -1,6 +1,6 @@
-# The 1st Batch of The King's Creations
+# The 1st Batch of The King's NFT
 
-Below are some photos of ALL HAIL THE KING showing some of his creations from 1st batch. Almost all creations in 1st batch are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft).
+Below are some photos of ALL HAIL THE KING showing some of his creations that were included in 1st batch of The King's NFT. Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
