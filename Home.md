@@ -1,7 +1,7 @@
-# The King's Creations!!!
+# The King's NFT
 
 ![](https://scontent-sin6-1.xx.fbcdn.net/v/t1.6435-9/242801948_617650379617479_3905264996165523823_n.jpg?_nc_cat=111&ccb=1-5&_nc_sid=730e14&_nc_ohc=JRnRjnogmd4AX8EkUAn&_nc_ht=scontent-sin6-1.xx&oh=d6bc1a5fe19c41e1de24429c9fb64fbf&oe=6176967A)
 
-#selitekk... An NFT Project by ALL HAIL THE KING.
+#selitekk... An NFT Project by @MyReceipt.
 
-ALL HAIL THE KING is just the name of a kid, since September 2021, when he was 5 years old all of his creations started to be minted as NFT assets by his father. All creations are created during ALL HAIL's growth and development since he was born until now and beyond. #isokngonoyoo?!?!
+@MyReceipt is not an artist, but an online seller. Since September 2021, when @MyReceipt's son, ALL HAIL THE KING reach 5 years old, started to creating and minting all the remaining things he has to become NFT assets. It includes documentation of various creations made by ALL HAIL since he was born, during his growth and development. Also, various generative artwork was created by @MyReceipt while playing, learning, and working for his son, from now till beyond.
