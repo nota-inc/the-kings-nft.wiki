@@ -1,1 +1,1 @@
-© 2021 by AMK for AHA - AHA. LLF.
+© 2021 by AMK - AHA. LLF.
