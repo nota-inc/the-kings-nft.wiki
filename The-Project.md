@@ -1,21 +1,23 @@
 # How is it going?
-NFT project by ALL HAIL THE KING is not through a long planning and deliberation process, the storyline, roadmap, and aesthetic were also not determined over a period of months. This project is set spontaneously and just released to become a revolutionary new collectible created by an ordinary kid based in Surabaya, East Java, Indonesia. The kid that living in a middle-income family of the third world country, whose parents are not high-level NFT specialists, experienced developers, illustrators, concept artists, creative directors, venture capitals, nor angel investors.
+The King's NFT is an NFT project by [@MyReceipt](https://linktr.ee/myreceipt) that not through a long planning and deliberation process, the storyline, roadmap, and aesthetic were also not determined over a period of months. This project is set spontaneously and just released to become a revolutionary new collectible created by an ordinary father based in Surabaya, East Java, Indonesia. A father that living in a middle-income society of the third world country, which is not surrounded by high-level NFT specialists, experienced developers, illustrators, concept artists, creative directors, venture capitals, nor angel investors.
 
 ![](https://scontent-sin6-2.xx.fbcdn.net/v/t1.6435-9/242728360_2905060919824219_6217994160870101998_n.jpg?_nc_cat=105&ccb=1-5&_nc_sid=730e14&_nc_ohc=fdiHKiMYOUMAX-6tgRH&tn=awbfLEiaCUaKhk9k&_nc_ht=scontent-sin6-2.xx&oh=57328e14ec4082c271636ccdbe520fab&oe=617731E4)
 
-It began when ALL HAIL's father had run out of money to build The King's Office and realized that what was left is a habit of collecting and documenting ALL HAIL's creations. So, since September 2021, ALL HAIL's father started to minting ALL HAIL's creations as NFT assets to raise funds and continuing to build The King's Office as ALL HAIL's place for playing, learning, and working.
+It began when [@MyReceipt](https://linktr.ee/myreceipt) had run out of money to build The King's Office and realized that what was left is a habit of collecting and documenting the creations of his son, ALL HAIL THE KING. So, since September 2021, when his son reach 5 years old, [@MyReceipt](https://linktr.ee/myreceipt) started to creating and minting all the remaining things he has to become NFT assets to raise funds and continuing to build The King's Office as a place for him to playing, learning, and working for ALL HAIL THE KING.
 
-The first batch is split into the 1st and 2nd collections, that consist of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. All creations were created since ALL HAIL was born until 5 years old and have different stories, all are unique. The second batch will split into several collections, 1st, 2nd, 3rd, 4th, and so on, will continue beyond and will always be updated here until ALL HAIL rules his world.
+The 1st batch collection consists of scribbles, drawings, and handwriting, both physical and digital, photography, voice and sound recordings, animated photos, and videos footages. Almost all is documentation of various creations made by ALL HAIL since he was born, during his growth and development. All have different stories, all are unique.
 
-The versatility of ALL HAIL opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. ALL HAIL will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that ALL HAIL don’t want to miss out on!
+The 2nd batch is split into several collections, 1st, 2nd, 3rd, 4th, and so on. It will consist of various generative artwork created by [@MyReceipt](https://linktr.ee/myreceipt) while playing, learning, and working for his son, from now till beyond, and will always be updated here until [@MyReceipt](https://linktr.ee/myreceipt) rules his world.
+
+The versatility of [@MyReceipt](https://linktr.ee/myreceipt) opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. [@MyReceipt](https://linktr.ee/myreceipt) will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that [@MyReceipt](https://linktr.ee/myreceipt) don’t want to miss out on!
 
 # How is it look like?
 
-### This is ALL HAIL THE KING showing one of his creations from the 1st batch.
+### This is [@MyReceipt](https://linktr.ee/myreceipt)'s son, ALL HAIL THE KING showing one of his creations in the 1st batch collection.
 
 ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136065911-8793a4b6-2dec-4ff9-8dba-7f3619f0be6b.jpg)
 
-### The Anthropophobia Viruses are visualized with abstract scribbles by ALL HAIL THE KING.
+### The Anthropophobia Viruses are generative artwork with abstract scribbles by ALL HAIL THE KING.
 
 ![The Scrabbles of Anthropophobia Viruses](https://user-images.githubusercontent.com/32818033/136741721-ab91bb32-6359-4540-afda-19ff38af2e44.png)
 
