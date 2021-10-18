@@ -20,5 +20,14 @@ Below are some photos of ALL HAIL THE KING showing some of his creations that we
 # Screen Croots - Spin-Off
 [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://linktr.ee/myreceipt). That is a random daily screenshot as a receipt while playing, learning, and working. Available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots) (Sold Out).
 
+![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
+
+Mark Zuckerberg Move To Twitter.
+
+Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagram, and WhatsApp users suddenly move to Twitter on Oct. 05, 2021, at 00.10.05 GMT +7, and the trends are flooded by that topics, of course, Mark Zuckerberg did not miss it.
+
+A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back on the time before.
+
+
 
 
