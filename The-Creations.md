@@ -1,11 +1,11 @@
 # Anthropophobia Viruses (B2C1)
-[Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING. Below are the previews. 
+[Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING. Available to collect on OpenSea: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses). Below are the previews. 
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
 # The 1st Batch of The King's NFT
 
-Below are some photos of ALL HAIL THE KING showing some of his creations that were included in the 1st batch of The King's NFT. Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft).
+Below are some photos of ALL HAIL THE KING showing some of his creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). Available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
