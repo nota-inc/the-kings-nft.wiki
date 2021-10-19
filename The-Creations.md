@@ -1,11 +1,24 @@
-# Anthropophobia Viruses (B2C1)
+# 43. ...
+
+# 44. Anthropophobia Viruses (B2C1)
 [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING. Available to collect on OpenSea: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses). Below are the previews. 
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
+# 45. Scribbled Faces (Spin-Off)
+[Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://linktr.ee/myreceipt). That is scribbles as receipts while [@MyReceipt](https://linktr.ee/myreceipt) playing, learning, and working for his son, ALL HAIL THE KING. All items are available to collect only on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
+
+![Scribble on Einstein's Face #0](https://lh3.googleusercontent.com/dwQVcq0U3ep1x0pM5MVr1UiX8zEHSXzk-aYG-IegpoNrT3vypmlauDu68drzliMav3nRftEjb6Qs1iB_Gm3plVuaDlWQWe7S6Adt=s0)
+
+[Scribble on Einstein's Face #0](https://opensea.io/assets/0x495f947276749ce646f68ac8c248420045cb7b5e/18883018498676412492274571753902890353355863779981924033698072136050251137025).
+
+Above is [Scribble on Einstein's Face #0](https://opensea.io/assets/0x495f947276749ce646f68ac8c248420045cb7b5e/18883018498676412492274571753902890353355863779981924033698072136050251137025). Don't worry, it happens when [@MyReceipt](https://linktr.ee/myreceipt) learn to scribble on Einstein's face, not on your face. You can buy and collect it all and you can make scribbles on [@MyReceipt](https://linktr.ee/myreceipt) face, anytime, anywhere.
+
+More scribbled faces are available here: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
+
 # 46. The King's NFT (B1)
 
-Below are some photos of ALL HAIL THE KING showing some of his creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). All items are available to collect only on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations) (On Sale).
+Below are some photos of ALL HAIL THE KING showing some of his creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). All items are available to collect only on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
