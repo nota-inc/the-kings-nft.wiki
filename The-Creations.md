@@ -3,7 +3,7 @@
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
-# The 1st Batch of The King's NFT
+# 46. The King's NFT (B1)
 
 Below are some photos of ALL HAIL THE KING showing some of his creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). Available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations) (On Sale).
 
