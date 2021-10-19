@@ -17,7 +17,7 @@ The versatility of [@MyReceipt](https://linktr.ee/myreceipt) opens up possibilit
 
 Below is [@MyReceipt](https://linktr.ee/myreceipt)'s son, ALL HAIL THE KING showing one of his creations in the 1st batch collection, and the Anthropophobia Viruses, a generative artwork with abstract scribbles by ALL HAIL THE KING.
 
-| ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136063282-50fde5f1-3939-40a0-bb79-05f01929b25f.jpg)  | ![The Scrabbles of Anthropophobia Viruses](https://user-images.githubusercontent.com/32818033/136741721-ab91bb32-6359-4540-afda-19ff38af2e44.png)  |
+| ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136065911-8793a4b6-2dec-4ff9-8dba-7f3619f0be6b.jpg)  | ![The Scrabbles of Anthropophobia Viruses](https://user-images.githubusercontent.com/32818033/136741721-ab91bb32-6359-4540-afda-19ff38af2e44.png)  |
 | :------------- | :------------- |
 
 More previews are available on [The Creations](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations) page.
