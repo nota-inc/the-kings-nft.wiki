@@ -5,7 +5,7 @@
 
 # 46. The King's NFT (B1)
 
-Below are some photos of ALL HAIL THE KING showing some of his creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). Available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations) (On Sale).
+Below are some photos of ALL HAIL THE KING showing some of his creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). All items are available to collect only on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations) (On Sale).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
