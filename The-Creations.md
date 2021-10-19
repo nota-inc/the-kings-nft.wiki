@@ -1,7 +1,7 @@
 # 43. ...
 
 # 44. Anthropophobia Viruses (B2C1)
-[Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING. Available to collect on OpenSea: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses). Below are the previews. 
+[Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING. All items are available to collect only on OpenSea: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses). Below are the previews. 
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
