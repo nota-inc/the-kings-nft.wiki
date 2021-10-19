@@ -22,7 +22,7 @@ Below are some photos of ALL HAIL THE KING showing some of his creations that we
 
 ![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
 
-Mark Zuckerberg Move To Twitter.
+[Mark Zuckerberg Move To Twitter](https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18883018498676412492274571753902890353355863779981924033698072137149762764847).
 
 Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagram, and WhatsApp users suddenly move to Twitter on Oct. 05, 2021, at 00.10.05 GMT +7, and the trends are flooded by that topics, of course, Mark Zuckerberg did not miss it.
 
