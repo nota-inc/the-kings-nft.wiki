@@ -18,7 +18,7 @@ Below are some photos of ALL HAIL THE KING showing some of his creations that we
 | ![the-kings-creations-8](https://user-images.githubusercontent.com/32818033/136063296-c75dc28b-072c-46d0-b26e-0818baae3677.jpg)  | ![the-kings-creations-7](https://user-images.githubusercontent.com/32818033/136063299-b0543603-69b5-478f-a2c7-0d38244b7104.jpg)  |
 
 # 47. Screen Croots (Spin-Off)
-[Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://linktr.ee/myreceipt). That is a random daily screenshot as a receipt while playing, learning, and working. Available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots).
+[Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://linktr.ee/myreceipt). That is a random daily screenshot as a receipt while playing, learning, and working. All items are available to collect only on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots).
 
 ![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
 
