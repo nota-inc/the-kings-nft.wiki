@@ -1,3 +1,3 @@
-This project is designed, developed, executed, and owned by AHA. LLF. team.
+This project is owned by AHA. LLF. and designed, developed, and executed by Anthropophobia team.
 
-![AHA. LLF. Team](https://user-images.githubusercontent.com/32818033/136070182-6c7099ab-de98-4ba8-b91a-66a75d489d53.jpg)
+![Team Anthropophobia](https://user-images.githubusercontent.com/32818033/136741721-ab91bb32-6359-4540-afda-19ff38af2e44.png)
