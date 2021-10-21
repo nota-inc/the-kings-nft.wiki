@@ -1,7 +1,7 @@
 #42. ...
 
 # 43. The Gratitude (Spin-Off)
-[Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt) is all NFT artworks that were made specially dedicated as an expression of gratitude to all fellow artists who helped to open [@MyReceipt](https://linktr.ee/myreceipt)'s journey as an NFT artist. Therefore [@MyReceipt](https://linktr.ee/myreceipt) welcomes all NFT collectors to place their bids on all items that are minted and listed on Foundation App: [Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt). Below are the previews of The King - #001.
+[Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt) is all NFT artworks that were made specially dedicated as an expression of gratitude to all fellow artists who helped to open [@MyReceipt](https://linktr.ee/myreceipt)'s journey as an NFT artist. Therefore [@MyReceipt](https://linktr.ee/myreceipt) welcomes all NFT collectors to place their bids on all items that are minted and listed on Foundation App: [Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt). Below are the previews.
 
 ![The King - #001](https://user-images.githubusercontent.com/32818033/137902942-3f1daf84-6085-401d-9694-92562b82c885.jpg)
 
