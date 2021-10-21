@@ -1,11 +1,11 @@
 #42. ...
 
-# 43. Expression of Gratitude (Spin-Off)
+# 43. The Gratitude (Spin-Off)
 [Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt) is all NFT artworks that were made specially dedicated as an expression of gratitude to all fellow artists who helped to open [@MyReceipt](https://linktr.ee/myreceipt)'s journey as an NFT artist. Therefore [@MyReceipt](https://linktr.ee/myreceipt) welcomes all NFT collectors to place their bids on all items that are minted and listed on Foundation App: [Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt). Below are the previews of The King - #001.
 
 ![The King - #001](https://user-images.githubusercontent.com/32818033/137902942-3f1daf84-6085-401d-9694-92562b82c885.jpg)
 
-# 44. Anthropophobia Viruses (B2C1)
+# 44. The Anthropophobia (B2C1)
 [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by ALL HAIL THE KING. All items are available to collect only on OpenSea: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses). Below are the previews. 
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
