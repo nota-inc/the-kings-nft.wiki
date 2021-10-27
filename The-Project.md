@@ -78,4 +78,6 @@ Q. Please explain more about the journey.<br>
 A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
-Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts. #mengeruikhans!!!
+Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts. [ALL HAIL THE KING ($HAIL) tokens](#) are also occasionally awarded to the King's NFT holders.
+
+
