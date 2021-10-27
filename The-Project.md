@@ -78,6 +78,10 @@ Q. Please explain more about the journey.<br>
 A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
-Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts. [ALL HAIL THE KING ($HAIL) tokens](#) are also occasionally awarded to the King's NFT holders.
+Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts. ALL HAIL THE KING ($HAIL) tokens are also occasionally awarded to the King's NFT holders.
 
+# What is $HAIL token?
+ALL HAIL THE KING ($HAIL) tokens] is an experiment token by [@MyReceipt](https://linktr.ee/myreceipt) for that exists on the Polygon network. $HAIL contract address is [0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11). Go to QuickSwap.Exchange to [buy $HAIL token](https://quickswap.exchange/#/swap?outputCurrency=0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), remember to set your slippage tolerance to 13% - 15% before you swap, and go to PolyChart to see [chart of HAIL/WMATIC](https://app.polychart.io/explorer/polygon/0x7a57a618ca409fba455543b8d911471a65527c94) and [chart of HAIL/WETH](https://app.polychart.io/explorer/polygon/0x90653e75F69D226A06D8dfFA10Cd6e2468c90D7A).
 
+#How is $HAIL tokenomics?
+$HAIL total supply is 47,000,000,000.00 with 47% provided for liquidity, 17% burnt, 270%% for marketing wallet, and 9% for Dev. During each trade of $HAIL, two major things happen, 7% goes to liquidity to help stabilize price over time and 4% reflects back to all $HAIL holders as a reward for being involved in this experiment.
