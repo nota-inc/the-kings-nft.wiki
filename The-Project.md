@@ -74,6 +74,9 @@ A. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceip
 Q. When the 2nd batch will be released?<br>
 A. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
 
+Q. Does this have some kind of community?<br>
+A. Yes, we have a micro-private community! You can join The King's Server on Discord to talk about anything that found out there related to [@MyReceipt](https://linktr.ee/myreceipt), [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project/), and AHA. LLF. that interests you.
+
 Q. Please explain more about the journey.<br>
 A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
