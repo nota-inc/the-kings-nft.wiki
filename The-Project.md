@@ -34,7 +34,7 @@ Any documentation material since the birth of [@MyReceipt](https://linktr.ee/myr
 ### 3rd Stage: The kindergarten - November 2021
 Starting in October 2021, any creations of [@MyReceipt](https://linktr.ee/myreceipt)'s son in first-grade kindergarten school minted out all and included in [the 1st batch of The King's NFT collections (B1)](https://opensea.io/collection/thekingscreations). All creations in this collection are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). Minting progress on hold...
 
-### 4th Stage: The Anthropophobia viruses widespread - June 2022
+### 4th Stage: The Anthropophobia Viruses widespread - June 2022
 The 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/anthropophobia-viruses)), also the 1st programmatically generated NFT collection of twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by 5 years old [@MyReceipt](https://linktr.ee/myreceipt)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale or collect on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses).
 
 ### 5th Stage: Grand opening The King's Office - ...
@@ -81,7 +81,7 @@ Q. Please explain more about the journey.<br>
 A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
-Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts. ALL HAIL THE KING ($HAIL) tokens are also occasionally awarded to the King's NFT holders.
+Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts since the ALL HAIL THE KING ($HAIL) tokens will also occasionally be awarded to the King's NFT holders.
 
 # What is the $HAIL token?
 ALL HAIL THE KING ($HAIL) is an experiment token by [@MyReceipt](https://linktr.ee/myreceipt) that exists on the Polygon Matic network. $HAIL contract address is [0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11](https://polygonscan.com/address/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11). Go to QuickSwap to [buy $HAIL token](https://quickswap.exchange/#/swap?outputCurrency=0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), remember to set your slippage tolerance to 13% - 15% before you swap, and go to PolyChart to see [chart of HAIL/WMATIC](https://app.polychart.io/explorer/polygon/0x7a57a618ca409fba455543b8d911471a65527c94) and [chart of HAIL/WETH](https://app.polychart.io/explorer/polygon/0x90653e75F69D226A06D8dfFA10Cd6e2468c90D7A).
