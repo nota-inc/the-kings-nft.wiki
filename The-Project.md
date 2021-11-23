@@ -66,7 +66,7 @@ Q. When does the sale start?<br>
 A. All sales start at the end-September 2021 on OpenSea. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Is there any giveaways?<br>
-A. Absolutely! [@MyReceipt](https://linktr.ee/myreceipt) will randomly choose his NFT items and transfer one or more to you as giveaways.
+A. Absolutely! [@MyReceipt](https://linktr.ee/myreceipt) will randomly choose some NFT items and transfer one or more to you as giveaways.
 
 Q. I want to join the giveaways events.<br>
 A. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt) since all giveaways events will be announced there. This is the link: [@myreceiptt](https://twitter.com/myreceiptt).
