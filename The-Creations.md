@@ -14,7 +14,7 @@ Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRot
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
 # 45. Scribbled Faces (Spin-Off)
-[Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://linktr.ee/myreceipt). That is scribbles as receipts while [@MyReceipt](https://linktr.ee/myreceipt) playing, learning, and working for his son, ALL HAIL THE KING. All items are available to collect only on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
+[Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://linktr.ee/myreceipt). That is scribbles as receipts while [@MyReceipt](https://linktr.ee/myreceipt) playing, learning, and working for his son, ALL HAIL THE KING. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://linktr.ee/myreceipt).
 
 | Einstein #0  | Einstein #1  | Einstein #2  | Einstein #3  | Einstein #4  | Einstein #5  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
