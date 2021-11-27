@@ -51,41 +51,46 @@ Waiting for progress...
 The 3rd collection from the 2nd batch ([B2/C3]()) will begin to be minted. Waiting in progress...
 
 ### 9th Stage: Developing and settings The King's Story - ...
-Waiting for progress...
+The various NFT that you have will be used to build The King's Story. Waiting for progress...
 
 ### ​​10th Stage: [B2/C4]() collection launched - ...
 The 4th collection from the 2nd batch ([B2/C4]()) will begin to be minted. Waiting in progress...
 
 ### ​11th Stage: Book of The King's Story launched - ...
-A book set of The King's NFT will be released. The various NFT that you have will be used to build the story in the book. More details will be provided later. Waiting in progress...
+A book set of The King's Story will be released. More details will be provided later. Waiting in progress...
 
 ### 12th Stage and so on...
 Waiting in progress...
 
 # The Q&A...
 Q. When does the sale start?<br>
-A. All sales start at the end-September 2021 on OpenSea. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
+A. All start at the end-September 2021 on OpenSea, including the sales. After that, no exact date will be announced for all the journeys. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Is there any giveaways?<br>
-A. Absolutely! [@MyReceipt](https://linktr.ee/myreceipt) will randomly choose some NFT items and transfer one or more to you as giveaways.
+A. Absolutely! [@MyReceipt](https://linktr.ee/myreceipt) will randomly choose some NFT items and transfer one or more to you as giveaways. Just follow the rules.
 
 Q. I want to join the giveaways events.<br>
-A. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt) since all giveaways events will be announced there. This is the link: [@myreceiptt](https://twitter.com/myreceiptt).
+A. Since all giveaways events will be announced on Twitter, you can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. When the 2nd batch will be released?<br>
-A. No exact date will be announced. Stay tuned here: [@myreceiptt](https://twitter.com/myreceiptt).
+A. The second batch will be released in November 2021. After that, no exact date will be announced for all the journeys. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Does this have some kind of community?<br>
-A. Yes, we have a micro-private community! You can join [The King's Server on Discord](https://discord.gg/2bcKVNryDg) to talk about anything that found out there related to [@MyReceipt](https://linktr.ee/myreceipt), [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project/), and AHA. LLF. that interests you.
+A. Yes, we have a micro-private community! You can join [The King's Server on Discord](https://discord.gg/2bcKVNryDg) to talk about anything related to [@MyReceipt](https://linktr.ee/myreceipt), [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project/), and AHA. LLF. that you found out there, that interests you.
 
 Q. Please explain more about the journey.<br>
-A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
+A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office, so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
-Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts since the ALL HAIL THE KING ($HAIL) tokens will also occasionally be awarded to the King's NFT holders.
+Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts since the ALL HAIL THE KING ($HAIL) tokens will also occasionally be awarded in the near future to all holders of The King's NFT.
 
 # What is the $HAIL token?
 ALL HAIL THE KING ($HAIL) is an experiment token by [@MyReceipt](https://linktr.ee/myreceipt) that exists on the Polygon Matic network. $HAIL contract address is [0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11](https://polygonscan.com/address/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11). Go to QuickSwap to [buy $HAIL token](https://quickswap.exchange/#/swap?outputCurrency=0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), remember to set your slippage tolerance to 13% - 15% before you swap, and go to PolyChart to see [chart of HAIL/WMATIC](https://app.polychart.io/explorer/polygon/0x7a57a618ca409fba455543b8d911471a65527c94) and [chart of HAIL/WETH](https://app.polychart.io/explorer/polygon/0x90653e75F69D226A06D8dfFA10Cd6e2468c90D7A).
 
 # How is $HAIL tokenomics?
 $HAIL total supply is 47,000,000,000.00. Possibility with 47% provided for liquidity, 17% burnt, 27% for marketing wallet, and 9% for Dev. During each trade of $HAIL, also possible two major things happen, 7% goes to liquidity to help stabilize price over time and 4% reflects back to all $HAIL holders as a reward for being involved in this experiment.
+
+# What for the $HAIL token?
+When The King's Office, The sanctuary of The King's World, and The King's Story exist, the currency in the $HAIL token. More details will be provided later.
+
+
