@@ -27,16 +27,16 @@ More previews are available on [The Creations](https://github.com/the-aha-llf/th
 
 # How is the journey?
 ### 1st Stage: The first foundation stone - May 2021
-Good news! The land where The King's Office will be built has been purchased and construction started with the laying of the first foundation stone by [@MyReceipt](https://linktr.ee/myreceipt)'s son.
+Good news! The land where The King's Office will be built has been purchased and construction started with the laying of the first foundation stone by [@MyReceipt](https://crot.straight-line.org/47/74)'s son.
 
 ### 2nd Stage: The birth and growth - October 2021
-Any documentation material since the birth of [@MyReceipt](https://linktr.ee/myreceipt)'s son minted out all in [the 1st batch of The King's NFT collections (B1)](https://opensea.io/collection/thekingscreations). The sale already began in September 2021. All items contain memorabilia about [@MyReceipt](https://linktr.ee/myreceipt)'s son. All of them are silent witnesses of growth and development. All creations are unrepeatable, can't happen again, make it the rarest NFT by [@MyReceipt](https://linktr.ee/myreceipt). All items will be minted and listed one by one, and day by day only on OpenSea, this is the link: [The King's NFT](https://opensea.io/collection/thekingscreations). Minting is still in progress...
+Any documentation material since the birth of [@MyReceipt](https://crot.straight-line.org/47/74)'s son minted out all in [the 1st batch of The King's NFT collections (B1)](https://opensea.io/collection/thekingscreations). The sale already began in September 2021. All items contain memorabilia about [@MyReceipt](https://crot.straight-line.org/47/74)'s son. All of them are silent witnesses of growth and development. All creations are unrepeatable, can't happen again, make it the rarest NFT by [@MyReceipt](https://crot.straight-line.org/47/74). All items minted and listed one by one, and day by day only on OpenSea, this is the link: [The King's NFT](https://opensea.io/collection/thekingscreations). Minting is still in progress...
 
 ### 3rd Stage: The kindergarten - November 2021
-Starting in October 2021, any creations of [@MyReceipt](https://linktr.ee/myreceipt)'s son in first-grade kindergarten school minted out all and included in [the 1st batch of The King's NFT collections (B1)](https://opensea.io/collection/thekingscreations). All creations in this collection are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). Minting progress on hold...
+Starting in October 2021, any creations of [@MyReceipt](https://crot.straight-line.org/47/74)'s son in first-grade kindergarten school minted out all and included in [the 1st batch of The King's NFT collections (B1)](https://opensea.io/collection/thekingscreations). All creations in this collection are physical works and the creations process has been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). Minting progress on hold...
 
 ### 4th Stage: The Anthropophobia Viruses widespread - June 2022
-The 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/anthropophobia-viruses)), also the 1st programmatically generated NFT collection of twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by 5 years old [@MyReceipt](https://linktr.ee/myreceipt)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale or collect on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses).
+The 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/anthropophobia-viruses)), also the 1st programmatically generated NFT collection of twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by 5 years old [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale or collect on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses).
 
 ### 5th Stage: Grand opening The King's Office - ...
 Grand opening The King's Office will be held if all items in [B2/C1](https://opensea.io/collection/anthropophobia-viruses) are already sold out. Waiting in progress...
@@ -64,33 +64,33 @@ Waiting in progress...
 
 # The Q&A...
 Q. When does the sale start?<br>
-A. All start at the end-September 2021 on OpenSea, including the sales. After that, no exact date will be announced for all the journeys. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
+A. All start at the end-September 2021 on OpenSea, including the sales. After that, no exact date will be announced for all the journeys. You can follow the Twitter account of [@MyReceipt](https://crot.straight-line.org/47/74), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Is there any giveaways?<br>
-A. Absolutely! [@MyReceipt](https://linktr.ee/myreceipt) will randomly choose some NFT items and transfer one or more to you as giveaways. Just follow the rules.
+A. Absolutely! [@MyReceipt](https://crot.straight-line.org/47/74) will randomly choose some NFT items and transfer one or more to you as giveaways. Just follow the rules.
 
 Q. I want to join the giveaways events.<br>
-A. Since all giveaways events will be announced on Twitter, you can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
+A. Since all giveaways events will be announced on Twitter, you can follow the Twitter account of [@MyReceipt](https://crot.straight-line.org/47/74), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. When the 2nd batch will be released?<br>
-A. The second batch will be released in November 2021. After that, no exact date will be announced for all the journeys. You can follow the Twitter account of [@MyReceipt](https://linktr.ee/myreceipt), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
+A. The second batch will be released in November 2021. After that, no exact date will be announced for all the journeys. You can follow the Twitter account of [@MyReceipt](https://crot.straight-line.org/47/74), here is the link: [@myreceiptt](https://twitter.com/myreceiptt).
 
 Q. Does this have some kind of community?<br>
-A. Yes, we have a micro-private community! You can join [The King's Server on Discord](https://discord.gg/2bcKVNryDg) to talk about anything related to [@MyReceipt](https://linktr.ee/myreceipt), [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project/), and AHA. LLF. that you found out there, that interests you.
+A. In fact, [@MyReceipt](https://crot.straight-line.org/47/74) really hopes that a community will be formed regarding this project. But unfortunately, [@MyReceipt](https://crot.straight-line.org/47/74) is just one person who was helped by several fictional pseudonymous persons in the neural network of his brain and body. So hopefully, out there, one or more of you will take the initiative to form a community related to this project. [@MyReceipt](https://crot.straight-line.org/47/74) will be very happy if it can happen by itself. For that purpose, [@MyReceipt](https://crot.straight-line.org/47/74) already set up [a micro-private community server on Discord](https://discord.gg/2bcKVNryDg) so the community regarding this project can be formed by one or more of you.
 
 Q. Please explain more about the journey.<br>
-A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office, so [@MyReceipt](https://linktr.ee/myreceipt) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
+A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office, so [@MyReceipt](https://crot.straight-line.org/47/74) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 
 # Why should I buy?
-Those who buy NFT Project by [@MyReceipt](https://linktr.ee/myreceipt) have good kids supporting instincts as well as good investing instincts since the ALL HAIL THE KING ($HAIL) tokens will also occasionally be awarded in the near future to all holders of The King's NFT.
+Those who buy NFT Project by [@MyReceipt](https://crot.straight-line.org/47/74) have good kids supporting instincts as well as good investing instincts since the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokens will also occasionally be awarded in the near future to all holders of The King's NFT.
 
-# What is the $HAIL token?
-ALL HAIL THE KING ($HAIL) is an experiment token by [@MyReceipt](https://linktr.ee/myreceipt) that exists on the Polygon Matic network. $HAIL contract address is [0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11](https://polygonscan.com/address/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11). Go to QuickSwap to [buy $HAIL token](https://quickswap.exchange/#/swap?outputCurrency=0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), remember to set your slippage tolerance to 13% - 15% before you swap, and go to PolyChart to see [chart of HAIL/WMATIC](https://app.polychart.io/explorer/polygon/0x7a57a618ca409fba455543b8d911471a65527c94) and [chart of HAIL/WETH](https://app.polychart.io/explorer/polygon/0x90653e75F69D226A06D8dfFA10Cd6e2468c90D7A).
+# What is the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) token?
+The [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) is an experiment token by [@MyReceipt](https://crot.straight-line.org/47/74) that exists on the Polygon (Matic) network. [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) contract address is [0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11](https://polygonscan.com/address/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11). Go to QuickSwap to [buy $HAIL token](https://quickswap.exchange/#/swap?outputCurrency=0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), remember to set your slippage tolerance to 13% - 15% before you swap, and go to PolyChart to see [chart of HAIL/WMATIC](https://app.polychart.io/explorer/polygon/0x7a57a618ca409fba455543b8d911471a65527c94) and [chart of HAIL/WETH](https://app.polychart.io/explorer/polygon/0x90653e75F69D226A06D8dfFA10Cd6e2468c90D7A).
 
-# How is $HAIL tokenomics?
-$HAIL total supply is 47,000,000,000.00. Possibility with 47% provided for liquidity, 17% burnt, 27% for marketing wallet, and 9% for Dev. During each trade of $HAIL, also possible two major things happen, 7% goes to liquidity to help stabilize price over time and 4% reflects back to all $HAIL holders as a reward for being involved in this experiment.
+# How is [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokenomics?
+[$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) total supply is 47,000,000,000.00. Possibility with 47% provided for liquidity, 17% burnt, 27% for marketing wallet, and 9% for Dev. During each trade of [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), also possible two major things happen, 7% goes to liquidity to help stabilize price over time and 4% reflects back to all [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) holders as a reward for being involved in this experiment.
 
-# What for the $HAIL token?
-When The King's Office, The sanctuary of The King's World, and The King's Story exist, the currency in the $HAIL token. More details will be provided later.
+# What for the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) token?
+When The King's Office, The sanctuary of The King's World, and The King's Story exist, there will only be 1 currency that is valid for all activities, the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) token. More details will be provided later.
 
 
