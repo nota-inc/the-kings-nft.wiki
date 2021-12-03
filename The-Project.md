@@ -91,6 +91,6 @@ The [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A95
 [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) total supply is 47,000,000,000.00. Possibility with 47% provided for liquidity, 17% burnt, 27% for marketing wallet, and 9% for Dev. During each trade of [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), also possible two major things happen, 7% goes to liquidity to help stabilize price over time and 4% reflects back to all [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) holders as a reward for being involved in this experiment.
 
 # What for the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) token?
-When The King's Office, The sanctuary of The King's World, and The King's Story exist, there will only be 1 currency that is valid for all activities, the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) token. More details will be provided later.
+When The King's Office, The sanctuary of The King's World, and The King's Story exist, there will only be 1 currency that is valid for all activities, the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) token. After this, all will be evaluated by the community. Since the community will decide what to do with it next.
 
 
