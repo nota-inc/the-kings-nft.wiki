@@ -1,7 +1,7 @@
 # How is it going?
 The King's NFT is an NFT project by [@MyReceipt](https://crot.straight-line.org/47/74) that not through a long planning and deliberation process, the storyline, roadmap, and aesthetic were also not determined over a period of months. This project is set spontaneously and just released to become a revolutionary new collectible creation created by an ordinary father based in Surabaya, East Java, Indonesia. A father that lives in a middle-income society of the third world country, which is not surrounded by high-level NFT specialists, experienced developers, illustrators, concept artists, creative directors, venture capitals, nor angel investors.
 
-![The Anthropophobia Viruses](https://user-images.githubusercontent.com/32818033/136741721-ab91bb32-6359-4540-afda-19ff38af2e44.png)
+![The King's NFTs](https://user-images.githubusercontent.com/32818033/144804055-4104cb64-50a1-45fc-9d96-b613a68cb475.jpg)
 <!--![the-king-nft-profile](https://user-images.githubusercontent.com/32818033/137902942-3f1daf84-6085-401d-9694-92562b82c885.jpg)-->
 
 It began when [@MyReceipt](https://crot.straight-line.org/47/74) had run out of money to build The King's Office and realized that what was left is a habit of collecting and documenting anything in his life, including the creations of his son. So, since September 2021, when his son reach 5 years old, [@MyReceipt](https://crot.straight-line.org/47/74) started to create and mint NFTs assets with all the remaining things he has to raise funds and continue to build The King's Office as a place for him to playing, learning, and working for his son.
