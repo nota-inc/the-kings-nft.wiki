@@ -1,13 +1,13 @@
 # 40. ...
 
 # 41. Experimental NFTs (Spin-Off)
-All of these are experimental OBJKTs that minted and listed on [hic et nunc](https://hicetnunc.art/myreceipt). Collect them in your own wallet, here is the link: [Experimental NFTs by MyReceipt](https://hicetnunc.art/myreceipt).
+It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with Prof. Bobby Penjaitan Bedah Daleman, a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc](https://hicetnunc.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
 | Einstein #0  | Einstein #1  | Einstein #2  | Einstein #3  | Einstein #4  | Einstein #5  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
 | ![Scribble on Einstein's Face #0](https://lh3.googleusercontent.com/dwQVcq0U3ep1x0pM5MVr1UiX8zEHSXzk-aYG-IegpoNrT3vypmlauDu68drzliMav3nRftEjb6Qs1iB_Gm3plVuaDlWQWe7S6Adt=w600)  | ![Scribble on Einstein's Face #1](https://lh3.googleusercontent.com/TtCIBCLoBifNqoK1rJjTYbWCoChZ2-J8CucpZOUL8T3OdzI5UednKSWGVeTuKaVI9GxZDsPYNx22Wh0zbyTuAR2q9JM7CND5UgjotA=w600)  | ![Scribble on Einstein's Face #2](https://lh3.googleusercontent.com/KSxbho1fzzfPgg1BXNA8gu9LKvFhApZet47BQKB68Yaeogt84xg9NhH5LzUjnFk5WHydR9jIXwqeSb2KXHDumxihGHQYLpKZxFqX=w600)  | ![Scribble on Einstein's Face #3](https://lh3.googleusercontent.com/FgcX6Eb-D4HKnHvTVMJ6Alzbkv_K-lEElssj1HWar1tXpF1i6Upx2diW0s4ClJwGaWfBFiokhpucPYkTBHfCHlAXlh1XMp4jFsG8yQ=w600)  | ![Scribble on Einstein's Face #4](https://lh3.googleusercontent.com/MyV1tt9-e4avFjWI430q_RUqLCtiBFxgt122W3xN6NeNBxIap0ODuBMHgqA7vBbd2zZ4CpjfLQYP_UKJB2mTJZ91hYI4C7yI65Du=w600)  | ![Scribble on Einstein's Face #5](https://lh3.googleusercontent.com/DBzSr6NnBsxJ5lKRc27Y-2JIt5TxMrFe1yihell9zzO4Nz78bXglwLlqHV7dKDhLiaaYYyuJEq968W-xukAiWAB4mIgg0f9NfDKC=w600)  |
 
-It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with Prof. Bobby Penjaitan Bedah Daleman, a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc](https://hicetnunc.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
+All of these are experimental OBJKTs that minted and listed on [hic et nunc](https://hicetnunc.art/myreceipt). Collect them in your own wallet, here is the link: [Experimental NFTs by MyReceipt](https://hicetnunc.art/myreceipt).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [hic et nunc](https://hicetnunc.art/myreceipt). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this address: [tz1feFH8...vxRdL](https://hicetnunc.art/tz/tz1feFH8UBVKEuefC1nFt3SX3brbn67vxRdL).
 
