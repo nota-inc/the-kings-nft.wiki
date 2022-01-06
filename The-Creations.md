@@ -5,8 +5,7 @@ It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks
 
 | ELON FIRE FACE MUSK  | Fire Face Mask  | UnderWater Fungus  | Dewy Pink Peach  | The King is The Queen  | Apple Orange Peach  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
-| ![ELON FIRE FACE MUSK](https://ipfs.io/ipfs/QmQz7GqPsaM5oVMDW2ukaucHrNg7ohpALS4b2ozvZKV8Qr)  | ![Fire Face Mask](https://ipfs.io/ipfs/QmQex338zJGAcQhg4NWsz9LmgX6NiMg7J4ETShv7seJBmR)  | ![UnderWater Fungus](https://ipfs.io/ipfs/Qmc8zvDGVwP61PJQkH516GLtN5uiESZCwEJU33oZpncLeq)  | ![Dewy Pink Peach](https://ipfs.io/ipfs/Qma9KxoCACBBJgRVZm7USQrTyq7pABcSTgAGW3fXqy62JP)  | ![The King is The Queen](https://ipfs.io/ipfs/QmekgmWtfoCLht6odrS5AHGGSWACy5kNr6nczercKMqVna)  | ![Apple Orange Peach
-](https://ipfs.io/ipfs/Qmec1kz4uizmgBKBiQrhCKzKnUpJKosX41sbdY5yL9HwX4)  |
+| ![ELON FIRE FACE MUSK](https://ipfs.io/ipfs/QmQz7GqPsaM5oVMDW2ukaucHrNg7ohpALS4b2ozvZKV8Qr)  | ![Fire Face Mask](https://ipfs.io/ipfs/QmQex338zJGAcQhg4NWsz9LmgX6NiMg7J4ETShv7seJBmR)  | ![UnderWater Fungus](https://ipfs.io/ipfs/Qmc8zvDGVwP61PJQkH516GLtN5uiESZCwEJU33oZpncLeq)  | ![Dewy Pink Peach](https://ipfs.io/ipfs/Qma9KxoCACBBJgRVZm7USQrTyq7pABcSTgAGW3fXqy62JP)  | ![The King is The Queen](https://ipfs.io/ipfs/QmekgmWtfoCLht6odrS5AHGGSWACy5kNr6nczercKMqVna)  | ![Apple Orange Peach](https://ipfs.io/ipfs/Qmec1kz4uizmgBKBiQrhCKzKnUpJKosX41sbdY5yL9HwX4)  |
 
 All of those are experimental OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [hic et nunc](https://hicetnunc.art/myreceipt). Collect them in your own wallet, here is the link: [Experimental NFTs by MyReceipt](https://hicetnunc.art/myreceipt).
 
