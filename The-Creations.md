@@ -1,4 +1,17 @@
-# 40. ...
+# 38. ...
+
+# 39. ...
+
+# 40. Archipelago OBJKT (Spin-Off)
+Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on OBJKT.com that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
+
+| D.E.a.G  | E.C.H  | H-D.A  | S.M.A  | I.T.I.E  | D.S.N-C  |
+| :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
+| ![Drama, Exuberance, and Grandeur](https://cloudflare-ipfs.com/ipfs/QmQqjZb2HGqCx15Zr3fWvKxUrHAd6YZpgrDne1vFsdgCy6)  | ![Exciting Celebration Holiday](https://cloudflare-ipfs.com/ipfs/QmctTg7fe9kEDThWRXKhDfBrEztJLvkJtWnVefbwNXeoBK)  | ![High-Definition Archipelago](https://cloudflare-ipfs.com/ipfs/QmdHAdyEEhitLY4Xyknbe8m8JjL84u9rS9jX6MS8J77Jmv)  | ![Spirit Mediumistic Archipelago](https://cloudflare-ipfs.com/ipfs/QmT2r6PsEuMLzqcKaWEGqTJCMU2LXQsBbNEKr5Rv5AceqH)  | ![Imagery The Industrial Era](https://cloudflare-ipfs.com/ipfs/QmYyZEwzqUxc3PgmcaHxuAT4Y7uRZVCuqiA22dETYeyjHF)  | ![Dark Scenes Neon-Colored](https://cloudflare-ipfs.com/ipfs/QmYwevitx8kKKxmM7TM4eDzDFo1wEF4AeTCJKCXJDwGbEs)  |
+
+All of those are some OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). You can collect all of them in your own wallet, here is the link: [Archipelago OBJKT by @MyReceipt](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
+
+[@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
 # 41. Experimental NFTs (Spin-Off)
 It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://novrizkynorman.tez.page/), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc](https://hicetnunc.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
