@@ -3,7 +3,7 @@
 # 41. Experimental NFTs (Spin-Off)
 It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://novrizkynorman.tez.page/), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc](https://hicetnunc.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
-| ELON FIRE FACE MUSK  | Fire Face Mask  | UnderWater Fungus  | Dewy Pink Peach  | The King is The Queen  | Apple Orange Peach  |
+| E.F.F.M  | F.F.M  | UW.F  | D.P.P  | T.K.T.Q  | A.O.P  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
 | ![ELON FIRE FACE MUSK](https://ipfs.io/ipfs/QmQz7GqPsaM5oVMDW2ukaucHrNg7ohpALS4b2ozvZKV8Qr)  | ![Fire Face Mask](https://ipfs.io/ipfs/QmQex338zJGAcQhg4NWsz9LmgX6NiMg7J4ETShv7seJBmR)  | ![UnderWater Fungus](https://ipfs.io/ipfs/Qmc8zvDGVwP61PJQkH516GLtN5uiESZCwEJU33oZpncLeq)  | ![Dewy Pink Peach](https://ipfs.io/ipfs/Qma9KxoCACBBJgRVZm7USQrTyq7pABcSTgAGW3fXqy62JP)  | ![The King is The Queen](https://ipfs.io/ipfs/QmekgmWtfoCLht6odrS5AHGGSWACy5kNr6nczercKMqVna)  | ![Apple Orange Peach](https://ipfs.io/ipfs/Qmec1kz4uizmgBKBiQrhCKzKnUpJKosX41sbdY5yL9HwX4)  |
 
