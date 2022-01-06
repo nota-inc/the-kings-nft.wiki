@@ -26,7 +26,9 @@ Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRot
 
 Above is [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18883018498676412492274571753902890353355863779981924033698072139348786020499/). Don't worry, it happens when [@MyReceipt](https://crot.straight-line.org/47/74) learn to scribble on Einstein's face, not on your face. You can buy and collect it all and you can make scribbles on [@MyReceipt](https://crot.straight-line.org/47/74) face, anytime, anywhere.
 
-More scribbled faces are available here: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
+More scribbled faces are available on OpenSea, here is the link: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
+
+Bonus: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://mintable.app/Art/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_)
 
 # 46. The 1st Batch NFT (B1)
 
@@ -53,4 +55,4 @@ Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagra
 
 A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back on the time before.
 
-More unique screenshots are available here: [Screen Croots](https://opensea.io/collection/screen-croots).
+More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
