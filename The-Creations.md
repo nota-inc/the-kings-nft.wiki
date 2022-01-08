@@ -1,9 +1,21 @@
 # 38. ...
 
-# 39. ...
+# 39. Sex in the City of Angels (Spin-Off)
+There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?!
+
+Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on OBJKT.com that asking the question.
+
+| #021  | #011  | #031  | #052  | #091  | #111  |
+| :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
+| ![Sex in the City of Angels #021](https://ipfs.io/ipfs/QmRvUWy51oAFb74EWb86x9a5PXbyKq4HmSbM6BjSZSdhTB)  | ![Sex in the City of Angels #011](https://ipfs.io/ipfs/QmNaMagYt2nbMiDHDovoBCnHBD5XW1g1ToPhWXaQoEP33Y)  | ![Sex in the City of Angels #031](https://ipfs.io/ipfs/QmdHQZborjra7fYepeczvwV8nfnSx9zBxLKNWU3jWbpHvR)  | ![Sex in the City of Angels #052](https://ipfs.io/ipfs/QmUE87FLCXFNnbYjBLJZVT8hpPxfidRustg4oTiPQtUSWC)  | ![Sex in the City of Angels #091](https://ipfs.io/ipfs/Qmb3T4tDHjteCD4L3YDtgrDUpQ4iz6tCnQjeqntSRrHCHA)  | ![Sex in the City of Angels #111](https://ipfs.io/ipfs/QmeQNyUe7prys8RPWfBr2mULeut9HVTVHMJU1X1m3W4nS1)  |
+
+It is the second collection that has already been minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). You can collect all of them in your own wallet, here is the link: [Sex in the City of Angels by @MyReceipt](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
+
+[@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
+
 
 # 40. Archipelago OBJKT (Spin-Off)
-Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on OBJKT.com that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
+Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com]((https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
 | D.E.a.G  | E.C.H  | H-D.A  | S.M.A  | I.T.I.E  | D.S.N-C  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
