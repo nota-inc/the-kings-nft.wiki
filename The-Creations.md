@@ -3,7 +3,7 @@
 # 37. Woman of Russian (Spin-Off)
 A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
-![Woman of Russian](https://user-images.githubusercontent.com/32818033/148644943-cfded2f0-82e9-4ffe-9e15-72c440cb012d.jpg)
+![Woman of Russian](https://user-images.githubusercontent.com/32818033/148645163-014ed997-b21e-4506-90fc-4ed32c579730.jpg)
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
