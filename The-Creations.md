@@ -1,6 +1,13 @@
 # 36. ...
 
 # 37. Woman of Russian (Spin-Off)
+A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
+
+![Woman of Russian](https://user-images.githubusercontent.com/32818033/148644943-cfded2f0-82e9-4ffe-9e15-72c440cb012d.jpg)
+
+Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
+
+[@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1QBUdP...FSpGP](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
 # 38. DES.PER.ATE (Spin-Off)
 This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
