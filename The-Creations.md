@@ -5,7 +5,7 @@
 # 38. DES.PER.ATE (Spin-Off)
 
 # 39. S.i.t.C.o.A. (Spin-Off)
-There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that asking the question.
+There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
 | #021  | #011  | #031  | #052  | #091  | #111  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
