@@ -84,7 +84,7 @@ Bonus: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://mint
 
 # 46. The 1st Batch NFT (B1)
 
-Below are some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
+Below are some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). Almost all The King's NFT in the 1st batch are from photos documentation of physical works that also have been documented in the videos that are available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft). All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations), and on OBJKT.com: [The 1st Batch OBJKT](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
 | Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
 | :------------- | :------------- |
