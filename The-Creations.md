@@ -57,11 +57,6 @@ Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRot
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
 
-# 43. The Gratitude (Spin-Off)
-[Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt) is all NFT artworks that were made specially dedicated as an expression of gratitude to all fellow artists who helped to open [@MyReceipt](https://crot.straight-line.org/47/74)'s journey as an NFT artist. Therefore [@MyReceipt](https://crot.straight-line.org/47/74) welcomes all NFT collectors to place their bids on all items that are minted and listed on Foundation App: [Expression of Gratitude by @MyReceipt](https://foundation.app/@MyReceipt). Below is the preview.
-
-![The King - #001](https://user-images.githubusercontent.com/32818033/137902942-3f1daf84-6085-401d-9694-92562b82c885.jpg)
-
 # 44. The Anthropophobia (B2C1)
 [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
@@ -80,7 +75,13 @@ Above is [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399
 
 More scribbled faces are available on OpenSea, here is the link: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
 
-Bonus: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://mintable.app/Art/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_)
+Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://mintable.app/Art/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_)
+
+Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
+
+![The King - #001](https://user-images.githubusercontent.com/32818033/137902942-3f1daf84-6085-401d-9694-92562b82c885.jpg)
+
+Expression of Gratitude by [@MyReceipt](https://crot.straight-line.org/47/74) is an NFT artwork that was made specially dedicated as an expression of gratitude to all fellow artists who helped to open [@MyReceipt](https://crot.straight-line.org/47/74)'s journey as an NFT artist. Therefore [@MyReceipt](https://crot.straight-line.org/47/74) welcomes all NFT collectors to place their bids on the item that minted and listed on Foundation App.
 
 # 46. The 1st Batch NFT (B1)
 
