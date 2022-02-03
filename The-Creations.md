@@ -1,6 +1,6 @@
-# 36. ...
+# 37. ...
 
-# 37. Woman of Russian (Spin-Off)
+# 38. Woman of Russian (Spin-Off)
 A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
 ![Woman of Russian](https://user-images.githubusercontent.com/32818033/148645163-014ed997-b21e-4506-90fc-4ed32c579730.jpg)
@@ -9,7 +9,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1QBUdP...FSpGP](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
-# 38. DES.PER.ATE (Spin-Off)
+# 39. DES.PER.ATE (Spin-Off)
 This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
 
 ![DES.PER.ATE](https://user-images.githubusercontent.com/32818033/148644808-b82cab28-c2d6-4c4f-b500-9da8f192f7b9.jpg)
@@ -18,7 +18,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
-# 39. S.i.t.C.o.A. (Spin-Off)
+# 40. S.i.t.C.o.A. (Spin-Off)
 There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
 | #021  | #011  | #031  | #052  | #091  | #111  |
@@ -30,7 +30,7 @@ It is the second collection that has already been minted and listed by [@MyRecei
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
 
-# 40. Archipelago OBJKT (Spin-Off)
+# 41. Archipelago OBJKT (Spin-Off)
 Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
 | D.E.a.G  | E.C.H  | H-D.A  | S.M.A  | I.T.I.E  | D.S.N-C  |
@@ -41,7 +41,7 @@ All of those are some OBJKTs that were minted and listed by [@MyReceipt](https:/
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
-# 41. Experimental NFTs (Spin-Off)
+# 42. Experimental NFTs (Spin-Off)
 It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talk a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://novrizkynorman.tez.page/), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc](https://hicetnunc.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
 | E.F.F.M  | F.F.M  | UW.F  | D.P.P  | T.K.T.Q  | A.O.P  |
@@ -52,7 +52,7 @@ All of those are some experimental OBJKTs that were minted and listed by [@MyRec
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [hic et nunc](https://hicetnunc.art/myreceipt). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this address: [tz1feFH8...vxRdL](https://hicetnunc.art/tz/tz1feFH8UBVKEuefC1nFt3SX3brbn67vxRdL).
 
-# 42. Logo Pabrik Roti (Spin-Off)
+# 43. Logo Pabrik Roti (Spin-Off)
 Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://linktr.ee/pabrikroti.idn) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last). Below are the previews.
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
