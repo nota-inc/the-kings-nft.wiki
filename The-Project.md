@@ -18,9 +18,6 @@ The versatility of [@MyReceipt](https://crot.straight-line.org/47/74) opens up p
 
 Below is the Anthropophobia Viruses, a generative artwork with abstract scribbles made by [@MyReceipt](https://crot.straight-line.org/47/74)'s 5 years old son.
 
-| ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136063265-0a9ae53d-a736-4106-ac1d-05f3eb750e9d.jpg)  | ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136063282-50fde5f1-3939-40a0-bb79-05f01929b25f.jpg)  |
-| :------------- | :------------- |
-
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
 More previews are available on [The Creations](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations) page.
