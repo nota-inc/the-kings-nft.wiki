@@ -79,10 +79,6 @@ Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://m
 
 Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
 
-![The King - #001](https://user-images.githubusercontent.com/32818033/137902942-3f1daf84-6085-401d-9694-92562b82c885.jpg)
-
-Expression of Gratitude by [@MyReceipt](https://crot.straight-line.org/47/74) is an NFT artwork that was made specially dedicated as an expression of gratitude to all fellow artists who helped to open [@MyReceipt](https://crot.straight-line.org/47/74)'s journey as an NFT artist. Therefore [@MyReceipt](https://crot.straight-line.org/47/74) welcomes all NFT collectors to place their bids on the item that minted and listed on Foundation App.
-
 # 46. ~~The 1st Batch NFT (B1)~~
 
 Below are some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
