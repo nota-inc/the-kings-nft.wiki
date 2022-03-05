@@ -16,7 +16,7 @@ The versatility of [@MyReceipt](https://crot.straight-line.org/47/74) opens up p
 
 # How is it look like?
 
-Below is [@MyReceipt](https://crot.straight-line.org/47/74)'s son showing one of his creations in the 1st batch collection, and the Anthropophobia Viruses, a generative artwork with abstract scribbles by 5 years old [@MyReceipt](https://crot.straight-line.org/47/74)'s son.
+Below is the Anthropophobia Viruses, a generative artwork with abstract scribbles made by [@MyReceipt](https://crot.straight-line.org/47/74)'s 5 years old son.
 
 | ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136063265-0a9ae53d-a736-4106-ac1d-05f3eb750e9d.jpg)  | ![Created while Playing, Learning, and Working](https://user-images.githubusercontent.com/32818033/136063282-50fde5f1-3939-40a0-bb79-05f01929b25f.jpg)  |
 | :------------- | :------------- |
