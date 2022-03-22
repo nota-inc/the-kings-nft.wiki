@@ -7,7 +7,7 @@ DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was 
 
 Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition with price, 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
 
-# 36. Your Cursor is BOMB! (Spin-Off)
+# 36. Y.C.i.BOMB! (Spin-Off)
 In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
 
 ![Your Cursor is BOMB!](https://user-images.githubusercontent.com/32818033/159443760-7d06e26c-deb0-4afe-85be-5c884c1a4363.png)
@@ -16,7 +16,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1H8wg8...ZYPGH](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
 
-# 37. Drop NFT Not BOMB™ (Spin-Off)
+# 37. d.NFT.n.BOMB™ (Spin-Off)
 The basic purpose of this NFT collection is to convey and spread the #dropNFTnotBOMB message to all NFT investors, both creators and collectors. There will be more OBJKTs from the BLIND DATE collabs between the HOLDERS of the OBJKT #0, so stay alert!
 
 ![Drop NFT Not BOMB](https://pbs.twimg.com/media/FMWhyyVaQAIdS9n?format=jpg&name=medium)
