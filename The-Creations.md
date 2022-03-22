@@ -75,7 +75,7 @@ Above is [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399
 
 More scribbled faces are available on OpenSea, here is the link: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
 
-Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://mintable.app/Art/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_)
+Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://mintable.app/ART/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_)
 
 Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
 
