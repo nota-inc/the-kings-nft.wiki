@@ -1,6 +1,6 @@
 # 37. ...
 
-# 38. Woman of Russian (Spin-Off)
+# 38. ~~Woman of Russian (Spin-Off)~~
 A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
 ![Woman of Russian](https://user-images.githubusercontent.com/32818033/148645163-014ed997-b21e-4506-90fc-4ed32c579730.jpg)
@@ -18,7 +18,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
-# 40. S.i.t.C.o.A. (Spin-Off)
+# 40. ~~S.i.t.C.o.A. (Spin-Off)~~
 There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
 | #021  | #011  | #031  | #052  | #091  | #111  |
@@ -30,7 +30,7 @@ It is the second collection that has already been minted and listed by [@MyRecei
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
 
-# 41. Archipelago OBJKT (Spin-Off)
+# 41. ~~Archipelago OBJKT (Spin-Off)~~
 Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
 | D.E.a.G  | E.C.H  | H-D.A  | S.M.A  | I.T.I.E  | D.S.N-C  |
@@ -41,7 +41,7 @@ All of those are some OBJKTs that were minted and listed by [@MyReceipt](https:/
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
-# 42. Experimental NFTs (Spin-Off)
+# 42. ~~Experimental NFTs (Spin-Off)~~
 It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talk a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://novrizkynorman.tez.page/), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc, now teia](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
 | E.F.F.M  | F.F.M  | UW.F  | D.P.P  | T.K.T.Q  | A.O.P  |
