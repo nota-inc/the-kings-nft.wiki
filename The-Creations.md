@@ -1,4 +1,11 @@
-# 35. ...
+# 34. ...
+
+# 35. DEFACE SOL (Spin-Off)
+DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them.
+
+![desperate-soulana](https://user-images.githubusercontent.com/32818033/159450488-c1f037f9-a826-42f4-9549-33be548543fb.jpg)
+
+Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition with price, 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
 
 # 36. Your Cursor is BOMB! (Spin-Off)
 In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
