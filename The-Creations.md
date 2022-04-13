@@ -1,7 +1,7 @@
 # 34. ...
 
 # 35. ~~DEFACE SOL (Spin-Off)~~
-DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them.
+DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sale available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), make your best offer so you can get the best utility from these NFTs.
 
 ![desperate-soulana](https://user-images.githubusercontent.com/32818033/159450488-c1f037f9-a826-42f4-9549-33be548543fb.jpg)
 
