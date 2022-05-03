@@ -1,7 +1,18 @@
-# 34. ...
+# 31. ... 
 
-# 35. ~~DEFACE SOL (Spin-Off)~~
-DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sale available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), make your best offer so you can get the best utility from these NFTs.
+# 32. PIGGY BOII - (Spin-Off)
+
+# 33. Prof. NOTA - The Genesis (Spin-Off)
+
+# 34. Luffy The Rabbit (Spin-Off)
+Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://luffy.endhonesa.com/) and wait for the surprise from [Luffy the Rabbit](https://luffy.endhonesa.com/).
+
+My main project with some of my friends is dedicated to our children in this NFT community. So, I think those who buy this NFT have good kids supporting instincts as well as good investing instincts.
+
+Secondary sales available on Magic Eden: [Luffy The Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V), and on OpenSea: [Luffy The Rabbit](https://opensea.io/collection/luffy-the-rabbit) make your best offer so you will be included in the whitelist for the main project.
+
+# 35. ~~SOLD OUT - DEFACE SOL (Spin-Off)~~
+DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
 
 ![desperate-soulana](https://user-images.githubusercontent.com/32818033/159450488-c1f037f9-a826-42f4-9549-33be548543fb.jpg)
 
@@ -25,7 +36,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1TZVCC...9twVh](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
-# 38. ~~Woman of Russian (Spin-Off)~~
+# 38. ~~SOLD OUT - Woman of Russian (Spin-Off)~~
 A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
 ![Woman of Russian](https://user-images.githubusercontent.com/32818033/148645163-014ed997-b21e-4506-90fc-4ed32c579730.jpg)
@@ -34,7 +45,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1QBUdP...FSpGP](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
-# 39. DES.PER.ATE (Spin-Off)
+# 39. ~~SOLD OUT - DES.PER.ATE (Spin-Off)~~
 This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
 
 ![DES.PER.ATE](https://user-images.githubusercontent.com/32818033/148644808-b82cab28-c2d6-4c4f-b500-9da8f192f7b9.jpg)
@@ -43,7 +54,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
-# 40. ~~S.i.t.C.o.A. (Spin-Off)~~
+# 40. ~~SOLD OUT - S.i.t.C.o.A. (Spin-Off)~~
 There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
 | #021  | #011  | #031  | #052  | #091  | #111  |
@@ -55,7 +66,7 @@ It is the second collection that has already been minted and listed by [@MyRecei
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
 
-# 41. ~~Archipelago OBJKT (Spin-Off)~~
+# 41. ~~SOLD OUT - Archipelago OBJKT (Spin-Off)~~
 Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
 | D.E.a.G  | E.C.H  | H-D.A  | S.M.A  | I.T.I.E  | D.S.N-C  |
@@ -66,7 +77,7 @@ All of those are some OBJKTs that were minted and listed by [@MyReceipt](https:/
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
-# 42. ~~Experimental NFTs (Spin-Off)~~
+# 42. ~~SOLD OUT - Experimental NFTs (Spin-Off)~~
 It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc, now teia](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
 | E.F.F.M  | F.F.M  | UW.F  | D.P.P  | T.K.T.Q  | A.O.P  |
@@ -82,7 +93,7 @@ Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRot
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
 
-# 44. The Anthropophobia (B2C1)
+# 44. ~~SOLD OUT - The Anthropophobia (B2C1)~~
 [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
@@ -104,7 +115,7 @@ Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://m
 
 Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
 
-# 46. ~~The 1st Batch NFT (B1)~~
+# 46. ~~SOLD OUT - The 1st Batch NFT (B1)~~
 
 Below are some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
@@ -112,7 +123,7 @@ Below are some photos showing some of the creations that were included in [the 1
 | :------------- | :------------- |
 | ![purple feet](https://lh3.googleusercontent.com/ScWi59GQSsJCl7zv9Y8JVoG9_j_7Igm_U5sCwKCdWObTf3IgVTnD8X41YcmvVYsxY5vgg7UXt_5Rc6jqK1SPpX8N2QSgNlVP-0kG0Q=w193)  | ![baby foot](https://lh3.googleusercontent.com/DmhCUtyFBOHijiZAxYEwqNYELxbxpP6-r-IwLig3Q0DCZAYVejgoEuDPEIDtmxWiScfCOgcmtQkA2Ik6mK5_iVIWRcpE-iRFqrgZ3Q=w193)  |
 
-# 47. ~~Screen Croots (Spin-Off)~~
+# 47. ~~SOLD OUT - Screen Croots (Spin-Off)~~
 [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
 ![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
@@ -121,6 +132,6 @@ Below are some photos showing some of the creations that were included in [the 1
 
 Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagram, and WhatsApp users suddenly move to Twitter on Oct. 05, 2021, at 00.10.05 GMT +7, and the trends are flooded by that topics, of course, Mark Zuckerberg did not miss it.
 
-A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back on the time before.
+A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back to the time before.
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
