@@ -2,7 +2,7 @@
 
 # 32. PIGGY BOII - (Spin-Off)
 
-# 33. Prof. NOTA - The Genesis (Spin-Off)
+# 33. Prof. NOTA Genesis (Spin-Off)
 
 # 34. Luffy The Rabbit (Spin-Off)
 Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://luffy.endhonesa.com/) and wait for the surprise from [Luffy the Rabbit](https://luffy.endhonesa.com/).
@@ -14,14 +14,10 @@ Secondary sales available on Magic Eden: [Luffy The Rabbit](https://www.magicede
 # 35. ~~SOLD OUT - DEFACE SOL (Spin-Off)~~
 DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
 
-![desperate-soulana](https://user-images.githubusercontent.com/32818033/159450488-c1f037f9-a826-42f4-9549-33be548543fb.jpg)
-
 Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition with price, 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
 
 # 36. Y.C.i.BOMB! (Spin-Off)
 In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
-
-![Your Cursor is BOMB!](https://user-images.githubusercontent.com/32818033/159443760-7d06e26c-deb0-4afe-85be-5c884c1a4363.png)
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
 
@@ -30,16 +26,12 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 # 37. d.NFT.n.BOMB™ (Spin-Off)
 The basic purpose of this NFT collection is to convey and spread the #dropNFTnotBOMB message to all NFT investors, both creators and collectors. There will be more OBJKTs from the BLIND DATE collabs between the HOLDERS of the OBJKT #0, so stay alert!
 
-![Drop NFT Not BOMB](https://pbs.twimg.com/media/FMWhyyVaQAIdS9n?format=jpg&name=medium)
-
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1TZVCC...9twVh](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
 # 38. ~~SOLD OUT - Woman of Russian (Spin-Off)~~
 A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
-
-![Woman of Russian](https://user-images.githubusercontent.com/32818033/148645163-014ed997-b21e-4506-90fc-4ed32c579730.jpg)
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
@@ -48,8 +40,6 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 # 39. ~~SOLD OUT - DES.PER.ATE (Spin-Off)~~
 This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
 
-![DES.PER.ATE](https://user-images.githubusercontent.com/32818033/148644808-b82cab28-c2d6-4c4f-b500-9da8f192f7b9.jpg)
-
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). You can collect all of them in your own wallet, here is the link: [DES.PER.ATE by @MyReceipt](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
@@ -57,21 +47,12 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 # 40. ~~SOLD OUT - S.i.t.C.o.A. (Spin-Off)~~
 There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
-| #021  | #011  | #031  | #052  | #091  | #111  |
-| :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
-| ![Sex in the City of Angels #021](https://ipfs.io/ipfs/QmRvUWy51oAFb74EWb86x9a5PXbyKq4HmSbM6BjSZSdhTB)  | ![Sex in the City of Angels #011](https://ipfs.io/ipfs/QmNaMagYt2nbMiDHDovoBCnHBD5XW1g1ToPhWXaQoEP33Y)  | ![Sex in the City of Angels #031](https://ipfs.io/ipfs/QmdHQZborjra7fYepeczvwV8nfnSx9zBxLKNWU3jWbpHvR)  | ![Sex in the City of Angels #052](https://ipfs.io/ipfs/QmUE87FLCXFNnbYjBLJZVT8hpPxfidRustg4oTiPQtUSWC)  | ![Sex in the City of Angels #091](https://ipfs.io/ipfs/Qmb3T4tDHjteCD4L3YDtgrDUpQ4iz6tCnQjeqntSRrHCHA)  | ![Sex in the City of Angels #111](https://ipfs.io/ipfs/QmeQNyUe7prys8RPWfBr2mULeut9HVTVHMJU1X1m3W4nS1)  |
-
 It is the second collection that has already been minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). You can collect all of them in your own wallet, here is the link: [Sex in the City of Angels by @MyReceipt](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
-
 # 41. ~~SOLD OUT - Archipelago OBJKT (Spin-Off)~~
 Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
-
-| D.E.a.G  | E.C.H  | H-D.A  | S.M.A  | I.T.I.E  | D.S.N-C  |
-| :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
-| ![Drama, Exuberance, and Grandeur](https://ipfs.io/ipfs/QmQqjZb2HGqCx15Zr3fWvKxUrHAd6YZpgrDne1vFsdgCy6)  | ![Exciting Celebration Holiday](https://ipfs.io/ipfs/QmctTg7fe9kEDThWRXKhDfBrEztJLvkJtWnVefbwNXeoBK)  | ![High-Definition Archipelago](https://ipfs.io/ipfs/QmdHAdyEEhitLY4Xyknbe8m8JjL84u9rS9jX6MS8J77Jmv)  | ![Spirit Mediumistic Archipelago](https://ipfs.io/ipfs/QmT2r6PsEuMLzqcKaWEGqTJCMU2LXQsBbNEKr5Rv5AceqH)  | ![Imagery The Industrial Era](https://ipfs.io/ipfs/QmYyZEwzqUxc3PgmcaHxuAT4Y7uRZVCuqiA22dETYeyjHF)  | ![Dark Scenes Neon-Colored](https://ipfs.io/ipfs/QmYwevitx8kKKxmM7TM4eDzDFo1wEF4AeTCJKCXJDwGbEs)  |
 
 All of those are some OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). You can collect all of them in your own wallet, here is the link: [Archipelago OBJKT by @MyReceipt](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
@@ -79,10 +60,6 @@ All of those are some OBJKTs that were minted and listed by [@MyReceipt](https:/
 
 # 42. ~~SOLD OUT - Experimental NFTs (Spin-Off)~~
 It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc, now teia](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
-
-| E.F.F.M  | F.F.M  | UW.F  | D.P.P  | T.K.T.Q  | A.O.P  |
-| :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
-| ![ELON FIRE FACE MUSK](https://ipfs.io/ipfs/QmQz7GqPsaM5oVMDW2ukaucHrNg7ohpALS4b2ozvZKV8Qr)  | ![Fire Face Mask](https://ipfs.io/ipfs/QmQex338zJGAcQhg4NWsz9LmgX6NiMg7J4ETShv7seJBmR)  | ![UnderWater Fungus](https://ipfs.io/ipfs/Qmc8zvDGVwP61PJQkH516GLtN5uiESZCwEJU33oZpncLeq)  | ![Dewy Pink Peach](https://ipfs.io/ipfs/Qma9KxoCACBBJgRVZm7USQrTyq7pABcSTgAGW3fXqy62JP)  | ![The King is The Queen](https://ipfs.io/ipfs/QmekgmWtfoCLht6odrS5AHGGSWACy5kNr6nczercKMqVna)  | ![Apple Orange Peach](https://ipfs.io/ipfs/Qmec1kz4uizmgBKBiQrhCKzKnUpJKosX41sbdY5yL9HwX4)  |
 
 All of those are some experimental OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [hic et nunc, now teia](https://teia.art/myreceipt). You can collect all of them in your own wallet, here is the link: [Experimental NFTs by @MyReceipt](https://teia.art/myreceipt).
 
