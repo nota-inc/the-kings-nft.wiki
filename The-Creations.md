@@ -96,10 +96,6 @@ Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](http
 
 Below are some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
-| Created while Playing, Learning, and Working  | Created while Playing, Learning, and Working |
-| :------------- | :------------- |
-| ![purple feet](https://lh3.googleusercontent.com/ScWi59GQSsJCl7zv9Y8JVoG9_j_7Igm_U5sCwKCdWObTf3IgVTnD8X41YcmvVYsxY5vgg7UXt_5Rc6jqK1SPpX8N2QSgNlVP-0kG0Q=w193)  | ![baby foot](https://lh3.googleusercontent.com/DmhCUtyFBOHijiZAxYEwqNYELxbxpP6-r-IwLig3Q0DCZAYVejgoEuDPEIDtmxWiScfCOgcmtQkA2Ik6mK5_iVIWRcpE-iRFqrgZ3Q=w193)  |
-
 # 47. ~~SOLD OUT - Screen Croots (Spin-Off)~~
 [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
