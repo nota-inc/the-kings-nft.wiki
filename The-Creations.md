@@ -1,82 +1,99 @@
-# 31. ... 
+# 28. ...
 
-# 32. PIGGY BOII - (Spin-Off)
+# 29. ...
+Spin-Off: ... SOLANA.
 
-# 33. Prof. NOTA Genesis (Spin-Off)
+# 30. ...
+Spin-Off: ... SOLANA.
 
-# 34. Luffy The Rabbit (Spin-Off)
-Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://luffy.endhonesa.com/) and wait for the surprise from [Luffy the Rabbit](https://luffy.endhonesa.com/).
+# 31. PIGGY BOII
+Spin-Off: ... SOLANA.
+
+# 32. Prof. NOTA Genesis
+Spin-Off: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
+
+Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by Prof. NOTA, apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
+
+P.S. Please used this NFT to reach me anytime. I'll try to deliver the best help, support, and advice from me in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
+
+# 33. Luffy The Rabbit
+Spin-Off: Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://luffy.endhonesa.com/) and wait for the surprise from [Luffy the Rabbit](https://luffy.endhonesa.com/).
 
 My main project with some of my friends is dedicated to our children in this NFT community. So, I think those who buy this NFT have good kids supporting instincts as well as good investing instincts.
 
 Secondary sales available on Magic Eden: [Luffy The Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V), and on OpenSea: [Luffy The Rabbit](https://opensea.io/collection/luffy-the-rabbit) make your best offer so you will be included in the whitelist for the main project.
 
-# 35. ~~SOLD OUT - DEFACE SOL (Spin-Off)~~
-DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
+# 34. ~~SOLD: DEFACE SOL~~
+Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
 
 Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition with price, 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
 
-# 36. Y.C.i.BOMB! (Spin-Off)
-In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
+# 35. Y.C.i.BOMB!
+Spin-Off: In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1H8wg8...ZYPGH](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
 
-# 37. d.NFT.n.BOMB™ (Spin-Off)
-The basic purpose of this NFT collection is to convey and spread the #dropNFTnotBOMB message to all NFT investors, both creators and collectors. There will be more OBJKTs from the BLIND DATE collabs between the HOLDERS of the OBJKT #0, so stay alert!
+# 36. d.NFT.n.BOMB™
+Spin-Off: The basic purpose of this NFT collection is to convey and spread the #dropNFTnotBOMB message to all NFT investors, both creators and collectors. There will be more OBJKTs from the BLIND DATE collabs between the HOLDERS of the OBJKT #0, so stay alert!
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1TZVCC...9twVh](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
-# 38. ~~SOLD OUT - Woman of Russian (Spin-Off)~~
-A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
+# 37. ~~SOLD: Woman of Russian~~
+Spin-Off: A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1QBUdP...FSpGP](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
-# 39. ~~SOLD OUT - DES.PER.ATE (Spin-Off)~~
-This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
+# 38. ~~SOLD: DES.PER.ATE~~
+Spin-Off: This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). You can collect all of them in your own wallet, here is the link: [DES.PER.ATE by @MyReceipt](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
-# 40. ~~SOLD OUT - S.i.t.C.o.A. (Spin-Off)~~
-There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
+# 39. ~~SOLD: S.i.t.C.o.A.~~
+Spin-Off: There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/47/74) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
 It is the second collection that has already been minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). You can collect all of them in your own wallet, here is the link: [Sex in the City of Angels by @MyReceipt](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
-# 41. ~~SOLD OUT - Archipelago OBJKT (Spin-Off)~~
-Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
+# 40. ~~SOLD: Archipelago OBJKT~~
+Spin-Off: Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
 All of those are some OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). You can collect all of them in your own wallet, here is the link: [Archipelago OBJKT by @MyReceipt](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
 [@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
-# 42. ~~SOLD OUT - Experimental NFTs (Spin-Off)~~
-It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sit and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [hic et nunc, now teia](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
+# 41. The ROTY BROI
+Spin-Off: [The ROTY BROI](https://rotybroi.endhonesa.com/) is a collection of 1047 unique generative and handpicked NFTs, that live on the Polygon blockchain. Each NFT is made from over 100+ traits. Each trait is meticulously hand-drawn and crafted by The BROY, then mixed and generated by LOGO PABRIK ROTI using an algorithm to create unique characters.
 
-All of those are some experimental OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [hic et nunc, now teia](https://teia.art/myreceipt). You can collect all of them in your own wallet, here is the link: [Experimental NFTs by @MyReceipt](https://teia.art/myreceipt).
+Get the ROTY BROI ark invitation, mint the invitation, hold it in your wallet, and make sure your fellow brothers are not left behind and forgotten. Lazy minting is available here: [rotybroi.endhonesa.com](https://rotybroi.endhonesa.com/) (while supplies last), and available to list for sale on OpenSea, this is the link: [The ROTY BROI](https://opensea.io/collection/the-roty-broi/).
 
-[@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [hic et nunc, now teia](https://teia.art/myreceipt). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this address: [tz1feFH8...vxRdL](https://teia.art/tz/tz1feFH8UBVKEuefC1nFt3SX3brbn67vxRdL).
+# 42. ~~SOLD: Experimental NFTs~~
+Spin-Off: It begins after [@MyReceipt](https://crot.straight-line.org/47/74) sits and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/47/74) introduced by the Professor to the [Hic et Nunc, now TEIA](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
-# 43. Logo Pabrik Roti (Spin-Off)
-Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last). Below are the previews.
+All of those are some experimental OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [Hic et Nunc, now teia](https://teia.art/myreceipt). You can collect all of them in your own wallet, here is the link: [Experimental NFTs by @MyReceipt](https://teia.art/myreceipt).
+
+[@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [Hic et Nunc, now TEIA](https://teia.art/myreceipt). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this address: [tz1feFH8...vxRdL](https://teia.art/tz/tz1feFH8UBVKEuefC1nFt3SX3brbn67vxRdL).
+
+# 43. Logo Pabrik Roti
+Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
 
-# 44. ~~SOLD OUT - The Anthropophobia (B2C1)~~
-[Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
+# 44. ~~SOLD: Anthropophobia Viruses~~
+B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
-# 45. Scribbled Faces (Spin-Off)
-[Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is scribbles as receipts while [@MyReceipt](https://crot.straight-line.org/47/74) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
+# 45. Scribbled Faces
+Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is scribbles as receipts while [@MyReceipt](https://crot.straight-line.org/47/74) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
 | Einstein #0  | Einstein #1  | Einstein #2  | Einstein #3  | Einstein #4  | Einstein #5  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
@@ -92,12 +109,12 @@ Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://m
 
 Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
 
-# 46. ~~SOLD OUT - The 1st Batch NFT (B1)~~
+# 46. ~~SOLD: The 1st Batch NFT~~
 
-Below are some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
+B1: Below is some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
-# 47. ~~SOLD OUT - Screen Croots (Spin-Off)~~
-[Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
+# 47. ~~SOLD: Screen Croots~~
+Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
 ![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
 
