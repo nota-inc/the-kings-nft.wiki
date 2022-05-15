@@ -1,38 +1,56 @@
 # 00. FINAL /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 01. LAST /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 02. /ˈdeTH ˌwiSH/ SOUL
+B2C4: ...
 
 # 03. /ˈdeTH ˌwiSH/ MIND
+B2C4: ...
 
 # 04. /ˈdeTH ˌwiSH/ BODY
+B2C4: ...
 
 # 05. /ˈdeTH ˌwiSH/ HEARTH
+B2C4: ...
 
 # 06. /ˈdeTH ˌwiSH/ -Z-
+B2C4: ...
 
 # 07. /ˈdeTH ˌwiSH/ -Y-
+B2C4: ...
 
 # 08. /ˈdeTH ˌwiSH/ -X-
+B2C4: ...
 
 # 09. 9th /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 10. 8th /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 11. 7th /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 12. 6th /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 13. 5th /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 14. 4th /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 15. 3rd /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 16. 2nd /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 17. /ˈdeTH ˌwiSH/
+B2C4: ...
 
 # 18. ...
 
@@ -53,20 +71,22 @@
 # 26. ...
 
 # 27. ...
+Spin-Off: ... SOLANA.
 
 # 28. ...
-
-# 29. ...
 Spin-Off: ... SOLANA.
 
-# 30. ...
+# 29. PIGGY BOII
 Spin-Off: ... SOLANA.
 
-# 31. PIGGY BOII
-Spin-Off: ... SOLANA.
+# 30. ! IMPROMPTU !
+Spin-Off: Contains impromptu collaborative work. Oi Oi!!!
+
+# 31. 0 1 0 1
+B2C3: 0101 of Prof. NOTA...
 
 # 32. Prof. NOTA Genesis
-Spin-Off: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
+B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by Prof. NOTA, apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
 
