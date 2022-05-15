@@ -1,3 +1,59 @@
+# 00. FINAL /ˈdeTH ˌwiSH/
+
+# 01. LAST /ˈdeTH ˌwiSH/
+
+# 02. /ˈdeTH ˌwiSH/ SOUL
+
+# 03. /ˈdeTH ˌwiSH/ MIND
+
+# 04. /ˈdeTH ˌwiSH/ BODY
+
+# 05. /ˈdeTH ˌwiSH/ HEARTH
+
+# 06. /ˈdeTH ˌwiSH/ -Z-
+
+# 07. /ˈdeTH ˌwiSH/ -Y-
+
+# 08. /ˈdeTH ˌwiSH/ -X-
+
+# 09. 9th /ˈdeTH ˌwiSH/
+
+# 10. 8th /ˈdeTH ˌwiSH/
+
+# 11. 7th /ˈdeTH ˌwiSH/
+
+# 12. 6th /ˈdeTH ˌwiSH/
+
+# 13. 5th /ˈdeTH ˌwiSH/
+
+# 14. 4th /ˈdeTH ˌwiSH/
+
+# 15. 3rd /ˈdeTH ˌwiSH/
+
+# 16. 2nd /ˈdeTH ˌwiSH/
+
+# 17. /ˈdeTH ˌwiSH/
+
+# 18. ...
+
+# 19. ...
+
+# 20. ...
+
+# 21. ...
+
+# 22. ...
+
+# 23. ...
+
+# 24. ...
+
+# 25. ...
+
+# 26. ...
+
+# 27. ...
+
 # 28. ...
 
 # 29. ...
