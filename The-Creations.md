@@ -93,7 +93,7 @@ Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com cre
 P.S. Please used this NFT to reach me anytime. I'll try to deliver the best help, support, and advice from me in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
 
 # 33. Luffy The Rabbit
-Spin-Off: Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://luffy.endhonesa.com/) and wait for the surprise from [Luffy the Rabbit](https://luffy.endhonesa.com/).
+Spin-Off: Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V) and wait for the surprise from [Luffy the Rabbit](https://opensea.io/collection/luffy-the-rabbit).
 
 My main project with some of my friends is dedicated to our children in this NFT community. So, I think those who buy this NFT have good kids supporting instincts as well as good investing instincts.
 
