@@ -73,17 +73,28 @@ B2C4: ...
 # 27. ...
 Spin-Off: ... SOLANA.
 
-# 28. ...
+# 28. Amanda SOL
 Spin-Off: ... SOLANA.
 
-# 29. PIGGY BOII
-Spin-Off: ... SOLANA.
+# 29. PIGGY BOII OIOI
+Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
+
+Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [AVAILABLE SOON](https://www.magiceden.io/marketplace/piggyboiioioi) and at OpenSea.IO: [AVAILABLE SOON](https://opensea.io/collection/piggy-boii-oioi).
+
 
 # 30. ! IMPROMPTU !
-Spin-Off: Contains impromptu collaborative work. Oi Oi!!!
+Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborative work with Oi Oi!!!
+
+! IMPROMPTU ! currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). You can collect all of them in your own wallet, here is the link: [! IMPROMPTU ! of Prof. NOTA](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
+
+[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1X3hLh...hupPc](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
 
 # 31. 0 1 0 1
-B2C3: 0101 of Prof. NOTA...
+B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE collaboration artwork between Prof. NOTA and [@PensiunanSetan](https://twitter.com/pensiunansetan). The first item is 0101 init, the assignment of an initial value for all the next ONE-on-ONE artwork in this collection.
+
+0101 of Prof. NOTA currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74) on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). You can collect all of them in your own wallet, here is the link: [0101 of Prof. NOTA](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
+
+[@MyReceipt](https://crot.straight-line.org/47/74) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/47/74) using this collection smart contract: [KT18taVY...yJvRT](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
 
 # 32. Prof. NOTA Genesis
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
