@@ -200,6 +200,10 @@ Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](http
 
 B1: Below is some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
+Inventor: Prof. NOTA
+Artist: Prof. NOTA
+Royalty: 7.47% (100% to Prof. NOTA)
+
 # 47. ~~SOLD: Screen Croots~~
 Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
@@ -212,3 +216,7 @@ Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagra
 A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back to the time before.
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
+
+**Inventor: Prof. NOTA**
+**Artist: Prof. NOTA**
+**Royalty: 7.47% (100% to Prof. NOTA)**
