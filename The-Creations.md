@@ -228,7 +228,7 @@ A very very rare screenshot since it only happens when Mark Zuckerberg going tre
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
 
-### Launcher: Prof. NOTA  
+#### Launcher: Prof. NOTA  
 
 **Artist: Prof. NOTA**  
 **Royalty: 7.47% (100% to Prof. NOTA)**  
