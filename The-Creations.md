@@ -242,4 +242,6 @@ Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagra
 A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back to the time before.
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
--------
+
+***
+
