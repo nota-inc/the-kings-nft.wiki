@@ -180,22 +180,22 @@ Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by 
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
 
-### Launcher: Prof. NOTA  
-### Developer: Prof. NOTA  
-### Artist: Qembones  
-### Royalty: 7.47% (OpenSea.IO)  
--------  
+Launcher: Prof. NOTA  
+Developer: nulled  
+Artist: Qembones  
+Royalty: 7.47% on OpenSea.IO distributed 100% to Prof. NOTA  
+***
 
 # 44. ~~SOLD: Anthropophobia V.~~
 B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
-### Launcher: Prof. NOTA  
-### Developer: Prof. NOTA  
-### Artist: ALL HAIL THE KING  
-### Royalty: 7.47% (OpenSea.IO)  
--------  
+Launcher: Prof. NOTA  
+Developer: nulled  
+Artist: ALL HAIL THE KING  
+Royalty: 7.47% on OpenSea.IO distributed 100% to ALL HAIL THE KING  
+***
 
 # 45. Scribbled Faces
 Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is scribbles as receipts while [@MyReceipt](https://crot.straight-line.org/47/74) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
@@ -214,21 +214,21 @@ Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://m
 
 Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
 
-### Launcher: Prof. NOTA  
-### Developer: nulled  
-### Artist: Prof. NOTA  
-### Royalty: 7.47% (OpenSea.IO)  
--------  
+Launcher: Prof. NOTA  
+Developer: nulled  
+Artist: Prof. NOTA  
+Royalty: 7.47% on OpenSea.IO distributed 100% to Prof. NOTA  
+***
 
 # 46. ~~SOLD: The 1st Batch NFT~~
 
 B1: Below is some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
-### Launcher: Prof. NOTA  
-### Developer: nulled  
-### Artist: ALL HAIL THE KING  
-### Royalty: 7.47% (OpenSea.IO)  
--------  
+Launcher: Prof. NOTA  
+Developer: nulled  
+Artist: ALL HAIL THE KING  
+Royalty: 7.47% on OpenSea.IO distributed 100% to ALL HAIL THE KING  
+***
 
 # 47. ~~SOLD: Screen Croots~~
 Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
