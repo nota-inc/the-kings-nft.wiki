@@ -196,13 +196,19 @@ Bonus #0: [Scribbled Tony Hawk's Face (minted and listed on Mintable)](https://m
 
 Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
 
+**Inventor: Prof. NOTA**  
+**Artist: Prof. NOTA**  
+**Royalty: 7.47% (100% to Prof. NOTA)**  
+-------
+
 # 46. ~~SOLD: The 1st Batch NFT~~
 
 B1: Below is some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
-Inventor: Prof. NOTA
-Artist: Prof. NOTA
-Royalty: 7.47% (100% to Prof. NOTA)
+**Inventor: Prof. NOTA**  
+**Artist: ALL HAIL THE KING**  
+**Royalty: 7.47% (100% to ALL HAIL THE KING)**  
+-------
 
 # 47. ~~SOLD: Screen Croots~~
 Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
@@ -217,6 +223,7 @@ A very very rare screenshot since it only happens when Mark Zuckerberg going tre
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
 
-**Inventor: Prof. NOTA**
-**Artist: Prof. NOTA**
-**Royalty: 7.47% (100% to Prof. NOTA)**
+**Inventor: Prof. NOTA**  
+**Artist: Prof. NOTA**  
+**Royalty: 7.47% (100% to Prof. NOTA)**  
+-------
