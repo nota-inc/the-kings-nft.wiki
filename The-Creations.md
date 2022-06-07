@@ -179,6 +179,11 @@ B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropopho
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
+**Inventor: Prof. NOTA**  
+**Artist: ALL HAIL THE KING**  
+**Royalty: 7.47% (100% to ALL HAIL THE KING)**  
+-------
+
 # 45. Scribbled Faces
 Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://crot.straight-line.org/47/74). That is scribbles as receipts while [@MyReceipt](https://crot.straight-line.org/47/74) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/47/74).
 
@@ -223,7 +228,8 @@ A very very rare screenshot since it only happens when Mark Zuckerberg going tre
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
 
-**Inventor: Prof. NOTA**  
+### Launcher: Prof. NOTA  
+
 **Artist: Prof. NOTA**  
 **Royalty: 7.47% (100% to Prof. NOTA)**  
 -------
