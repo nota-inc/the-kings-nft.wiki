@@ -69,8 +69,6 @@ B2C4: ...
 # 25. ...
 
 # 26. ...
-
-# 27. ...
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -79,24 +77,48 @@ Artist: nulled
 Royalty: nulled  
 ***
 
-# 28. Amanda SOL
+# 27. Amanda SOL
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: Schiterra X Prof. NOTA  
+Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA  
 Royalty: nulled  
 ***
 
-# 29. PIGGY BOII OIOI
+# 28. PIGGY BOII OIOI
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
 
 Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [AVAILABLE SOON](https://www.magiceden.io/marketplace/piggyboiioioi) and at OpenSea.IO: [AVAILABLE SOON](https://opensea.io/collection/piggy-boii-oioi).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: fakkinsit X Prof. NOTA  
+Artist: [fakkinsit](https://twitter.com/fakkinsit) X Prof. NOTA  
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
+***
+
+# 29. MOCCA Music Player
+Spin-Off: [MOCCA - I Remember (acapella version) Music Player](https://objkt.com/asset/KT1DNd6vMWMCgvnpKYiEX6JddUPpFuPXAkz9/0) is a collaboration between MOCCA and Prof. NOTA. This NFT music player is an interactive NFT. Please load and wait patiently, and let the OBJKT.com cache the asset from IPFS completely. Use your cursor, your click, or your finger tap to hit the play button to listen and enjoy the music from MOCCA. As always, if this interactive NFT is not displayed or run properly, you can view it directly on IPFS. This the IPFS link: [MOCCA - I Remember (Acapella Version)](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/).
+
+![MOCCA - I Remember (Acapella Version) - Cover Image](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/thumbnail.png)
+
+"I Remember" was written by Riko and Arina as a part of "Catatan Akhir Sekolah" movie soundtrack back in 2005. Arina played piano and sang all the vocal parts on the original track by herself. While in this 2022 acapella version she composed the vocal arrangements and encouraged all the other Mocca members to harmonize together to bring nostalgia alive with a twist.
+
+"I Remember" Acapella Version
+
+Song and lyrics by Riko Prayitno and Arina Ephipania
+Vocal arrangements by Arina Ephipania
+Performed by Mocca
+
+Arina Ephipania: Soprano
+Riko Prayitno: Bass
+Indra Massad: Tenor
+Toma Pratama: Baritone
+
+Launcher: MOCCA Official  
+Developer: Prof. NOTA  
+Artist: [MOCCA](https://twitter.com/moccaofficial) X Prof. NOTA  
+Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% Prof. NOTA.  
 ***
 
 # 30. ! IMPROMPTU !
@@ -109,7 +131,7 @@ Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborativ
 Launcher: Prof. NOTA  
 Developer: nulled  
 Artist: Prof. NOTA X Various Artists  
-Royalty: Split on OBJKT.com, 100% distributed to Prof. NOTA and the various artists.  
+Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various artists.  
 ***
 
 # 31. 0 1 0 1
@@ -121,8 +143,8 @@ B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE collaboration artwork between P
 
 Launcher: Prof. NOTA  
 Developer: nulled  
-Artist: Retired Satan X Prof. NOTA  
-Royalty: 9.9% on OBJKT.com, 5.26% distributed to Retired Satan, and 4.7% to Prof. NOTA.  
+Artist: [Retired Satan](https://twitter.com/pensiunansetan) X Prof. NOTA  
+Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof. NOTA.  
 ***
 
 # 32. Prof. NOTA Genesis
@@ -134,8 +156,8 @@ P.S. Please used this NFT to reach me anytime. I'll try to deliver the best help
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: The Broy X Suwar Kainde X IDNFT Team X Prof. NOTA  
-Royalty: 7.47% on-chain, 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
+Artist: [The Broy](https://twitter.com/stickyfreakly) X [Suwar Kainde](https://twitter.com/suwarkainde) X [IDNFT Team](https://twitter.com/idnft_) X Prof. NOTA  
+Royalty: 7.47% on-chain and on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
 # 33. ~~SOLD: Luffy The Rabbit~~
@@ -147,14 +169,14 @@ Secondary sales available on Magic Eden: [Luffy The Rabbit](https://www.magicede
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: JajangSTD  
+Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA  
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
 # 34. ~~SOLD: DEFACE SOL~~
 Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
 
-Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition with price, 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
+Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition, and the price of 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -185,7 +207,7 @@ Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/47/74
 Launcher: Prof. NOTA  
 Developer: nulled  
 Artist: Prof. NOTA X Various Artists  
-Royalty: Split on OBJKT.com, 100% distributed to the various artists.  
+Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various artists.  
 ***
 
 # 37. ~~SOLD: Woman of Russian~~
@@ -247,7 +269,7 @@ Get the ROTY BROI ark invitation, mint the invitation, hold it in your wallet, a
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: The Broy X Prof. NOTA  
+Artist: [The Broy](https://twitter.com/StickyFreakly/) X Prof. NOTA  
 Royalty: 0% on-chain and nothing distributed to no one.  
 ***
 
@@ -271,7 +293,7 @@ Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by 
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: Qembones X Prof. NOTA  
+Artist: [Qembones](https://twitter.com/qembones) X Prof. NOTA  
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
