@@ -100,21 +100,6 @@ Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.
 # 29. MOCCA Music Player
 Spin-Off: [MOCCA - I Remember (acapella version) Music Player](https://objkt.com/asset/KT1DNd6vMWMCgvnpKYiEX6JddUPpFuPXAkz9/0) is a collaboration between MOCCA and Prof. NOTA. This NFT music player is an interactive NFT. Please load and wait patiently, and let the OBJKT.com cache the asset from IPFS completely. Use your cursor, your click, or your finger tap to hit the play button to listen and enjoy the music from MOCCA. As always, if this interactive NFT is not displayed or run properly, you can view it directly on IPFS. This the IPFS link: [MOCCA - I Remember (Acapella Version)](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/).
 
-![MOCCA - I Remember (Acapella Version) - Cover Image](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/thumbnail.png)
-
-"I Remember" was written by Riko and Arina as a part of "Catatan Akhir Sekolah" movie soundtrack back in 2005. Arina played piano and sang all the vocal parts on the original track by herself. While in this 2022 acapella version she composed the vocal arrangements and encouraged all the other Mocca members to harmonize together to bring nostalgia alive with a twist.
-
-"I Remember" Acapella Version
-
-Song and lyrics by Riko Prayitno and Arina Ephipania
-Vocal arrangements by Arina Ephipania
-Performed by Mocca
-
-Arina Ephipania: Soprano
-Riko Prayitno: Bass
-Indra Massad: Tenor
-Toma Pratama: Baritone
-
 Launcher: MOCCA Official  
 Developer: Prof. NOTA  
 Artist: [MOCCA](https://twitter.com/moccaofficial) X Prof. NOTA  
