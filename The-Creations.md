@@ -89,7 +89,7 @@ Royalty: nulled
 # 28. PIGGY BOII OIOI
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
 
-Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [AVAILABLE SOON](https://www.magiceden.io/marketplace/piggyboiioioi) and at OpenSea.IO: [AVAILABLE SOON](https://opensea.io/collection/piggy-boii-oioi).
+Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [PIGGY BOII OIOI](https://magiceden.io/marketplace/pigb) and at OpenSea.IO: [PIGGY BOII OIOI](https://opensea.io/collection/pigb).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
