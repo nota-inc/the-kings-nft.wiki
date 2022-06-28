@@ -318,7 +318,7 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.
 
 # 46. SOLD: ~~The 1st Batch NFT~~
 
-B1: Below is some photos showing some of the creations that were included in [the 1st batch of The King's NFT](https://opensea.io/collection/thekingscreations). All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
+B1: All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
 
 Launcher: Prof. NOTA  
 Developer: nulled  
