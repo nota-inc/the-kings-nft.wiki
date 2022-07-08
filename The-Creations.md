@@ -125,7 +125,7 @@ Prof. NOTA
 47   74  474747    74    47  47  74  47   74   7474747
 ```
 
-Here is the link: [NOTHING the Genesis on Typed.ART](https://typed.art/6088)
+Here is the link: [NOTHING the Genesis on Typed.ART](https://typed.art/6088)  
 Here is the link: [NOTHING the Genesis on OBJKT.com](https://objkt.com/asset/typed/6088)
 
 Launcher: Prof. NOTA  
