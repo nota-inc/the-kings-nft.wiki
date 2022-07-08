@@ -29,7 +29,7 @@ Good news! The land where The King's Office will be built has been purchased and
 ### ~~2nd Stage: The birth and growth - October 2021~~
 Some of the documentation material since the birth of [@MyReceipt](https://crot.straight-line.org/47/74)'s son minted in [the 1st batch of The King's NFT collections (B1)](https://opensea.io/collection/thekingscreations). The sale already began in September 2021. All items contain memorabilia about [@MyReceipt](https://crot.straight-line.org/47/74)'s son. All of them are silent witnesses of growth and development, making it the rarest NFT by [@MyReceipt](https://crot.straight-line.org/47/74). All items minted and listed on OpenSea, this is the link: [The King's NFT](https://opensea.io/collection/thekingscreations).
 
-### 3rd Stage: The kindergarten - November 2021 (postponed)
+### ~~3rd Stage: The kindergarten - November 2021 (postponed)~~
 Starting in October 2021, any creations of [@MyReceipt](https://crot.straight-line.org/47/74)'s son in first-grade kindergarten school collected all and will be minted as NFT assets in The King's NFT spin-off collections (AHA) on [OBJKT.io](https://objkt.com/profile/myreceipt/collections). All creations in this collection are physical works and some of the processes of the creation have been documented in the video that is available on [the YouTube channel of ALL HAIL THE KING](https://www.youtube.com/hashtag/thekingnft).
 
 ### 4th Stage: The Anthropophobia Viruses widespread - June 2022
