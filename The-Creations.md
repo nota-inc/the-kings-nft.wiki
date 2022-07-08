@@ -82,8 +82,8 @@ Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 26. NOTHING
-Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make you SOMETHING for me.
+# 26. NOTHING (the genesis)
+Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make you SOMETHING for me. This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by Prof. NOTA, so stay tuned there.
 
 ```
 47   74  474747  747474  47  47  74  47   74    47474  
@@ -125,8 +125,8 @@ Prof. NOTA
 47   74  474747    74    47  47  74  47   74   7474747
 ```
 
-Here is the link: [NOTHING on Typed.ART](https://typed.art/6088)
-Here is the link: [NOTHING on OBJKT.com](https://objkt.com/asset/typed/6088)
+Here is the link: [NOTHING the Genesis on Typed.ART](https://typed.art/6088)
+Here is the link: [NOTHING the Genesis on OBJKT.com](https://objkt.com/asset/typed/6088)
 
 Launcher: Prof. NOTA  
 Developer: nulled  
