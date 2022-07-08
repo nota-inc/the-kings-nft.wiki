@@ -134,7 +134,7 @@ Artist: Prof. NOTA
 Royalty: 10% on Typed.ART and OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 27. SOLD: ~~Prof. Nota ABSart Version~~
+# 27. SOLD: ~~Prof. Nota ABSart~~
 Spin-Off: This is it, the ABSart of Prof. NOTA, an ABSart version of Prof. NOTA's face.
 
 Here is the link: [Prof. NOTA ABSart Version on OBJKT.com](https://objkt.com/asset/KT1E8gYV4aJQi3WoRLMcEj2XTq1r23Bvz1pa/6)
