@@ -65,10 +65,6 @@ B2C4: ...
 # 23. ...
 
 # 24. ...
-
-# 25. ...
-
-# 26. ...
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -77,13 +73,78 @@ Artist: nulled
 Royalty: nulled  
 ***
 
-# 27. Amanda SOL
+# 25. Amanda SOL
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
 Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA  
 Royalty: nulled  
+***
+
+# 26. NOTHING
+Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make you SOMETHING for me.
+
+```
+47   74  474747  747474  47  47  74  47   74    47474  
+474  74  47  47    74    47  47  74  474  74   74          
+47 7 74  47  47    74    474747  74  47 7 74  47   474  
+47  474  47  47    74    47  47  74  47  474  47     47
+47   74  474747    74    47  47  74  47   74   7474747
+
+Disclaimer:
+This typed text really does nothing at all.
+...
+...
+...
+...
+Why NOTHING, then?
+Well, how many times have you paid NOTHING and got something back?
+Now I offer you a unique opportunity, you pay something and get NOTHING back!
+...
+...
+...
+...
+...
+...
+...
+This typed text does absolutely NOTHING.
+By purchasing this typed text you will help to prove that NOTHING is indeed worth something.
+With this NOTHING typed text, you prove that NOTHING is worth even more!
+...
+...
+...
+...
+Warm regards,
+Prof. NOTA
+
+47   74  474747  747474  47  47  74  47   74    47474  
+474  74  47  47    74    47  47  74  474  74   74          
+47 7 74  47  47    74    474747  74  47 7 74  47   474  
+47  474  47  47    74    47  47  74  47  474  47     47
+47   74  474747    74    47  47  74  47   74   7474747
+```
+
+Here is the link: [NOTHING on Typed.ART](https://typed.art/6088)
+Here is the link: [NOTHING on OBJKT.com](https://objkt.com/asset/typed/6088)
+
+Launcher: Prof. NOTA  
+Developer: nulled  
+Artist: Prof. NOTA  
+Royalty: 10% on Typed.ART and OBJKT.com, 100% distributed to Prof. NOTA.  
+***
+
+# 27. SOLD: ~~Prof. Nota ABSart Version~~
+Spin-Off: This is it, the ABSart of Prof. NOTA, an ABSart version of Prof. NOTA's face.
+
+Here is the link: [Prof. NOTA ABSart Version on OBJKT.com](https://objkt.com/asset/KT1E8gYV4aJQi3WoRLMcEj2XTq1r23Bvz1pa/6)
+
+This collaboration was caused by the curiosity of [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB) about Mr. Nota's face. The story behind this work is the friendship between [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB) and Prof. NOTA since they met in NFT world in November 2021, but for more than eight months until now [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB) still never seen Prof. NOTA's face. So [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB) decided to draw Mr. Nota's face with the ABSart drawing style.
+
+Launcher: [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB)  
+Developer: nulled  
+Artist: [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB) X Prof. NOTA  
+Royalty: 10% on OBJKT.com, 100% distributed to [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB).  
 ***
 
 # 28. PIGGY BOII OIOI
