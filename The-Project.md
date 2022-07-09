@@ -13,6 +13,7 @@ The 2nd batch is split into several collections, 1st, 2nd, 3rd, 4th, and so on. 
 Among all the creations, there are also collection inserts that are collabs, and spin-offs of NFT collections which are sure to give special surprises to all NFT collectors. There are [the Logo of The Breads Factory](https://opensea.io/collection/logo-pabrik-roti), [the Experimental NFTs](https://teia.art/myreceipt) from a random daily experiment of [@MyReceipt](https://crot.straight-line.org/47/74) with AI, then [the Archipelago OBJKT](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88), and many other surprises NFT collections.
 
 The versatility of [@MyReceipt](https://crot.straight-line.org/47/74) opens up possibilities for collaboration with other creators, projects, dApps, or just at the level of artwork. So, community focuses are able to put it ahead of the pack of the other collectible NFT projects. [@MyReceipt](https://crot.straight-line.org/47/74) will constantly be responding to all feedback in the hope can creating a natural ecosystem and endless potential that [@MyReceipt](https://crot.straight-line.org/47/74) don’t want to miss out on!
+***
 
 # How is it look like?
 
@@ -21,6 +22,7 @@ Below is the Anthropophobia Viruses, a generative artwork with abstract scribble
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
 More previews are available on [The Creations](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations) page.
+***
 
 # How is the journey?
 ### ~~1st Stage: The first foundation stone - May 2021~~
@@ -58,6 +60,7 @@ A book set of The King's Story will be released. More details will be provided l
 
 ### 12th Stage and so on...
 Waiting in progress...
+***
 
 # The Q&A...
 Q. When does the sale start?<br>
@@ -77,15 +80,4 @@ A. In fact, [@MyReceipt](https://crot.straight-line.org/) really hopes that a co
 
 Q. Please explain more about the journey.<br>
 A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office, so [@MyReceipt](https://crot.straight-line.org/47/74) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
-
-# Why should I buy?
-Those who buy NFT Project by [@MyReceipt](https://crot.straight-line.org/47/74) have good kids supporting instincts as well as good investing instincts. If you are lucky enough, the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokens will also occasionally be awarded in the near future to all holders of The King's NFT.
-
-# What are the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokens?
-The [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) is an experiment token by [@MyReceipt](https://crot.straight-line.org/47/74) that exists on the Polygon (Matic) network. [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) contract address is [0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11](https://polygonscan.com/address/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11). Go to QuickSwap and [don't buy $HAIL tokens](https://quickswap.exchange/#/swap?outputCurrency=0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), remember to set your slippage tolerance to 13% - 15% before if you want to swap, and go to PolyChart to see [chart of HAIL/WMATIC](https://app.polychart.io/explorer/polygon/0x7a57a618ca409fba455543b8d911471a65527c94) and [chart of HAIL/WETH](https://app.polychart.io/explorer/polygon/0x90653e75F69D226A06D8dfFA10Cd6e2468c90D7A).
-
-# How is [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokenomics?
-[$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) total supply is 47,000,000,000.00. Possibility with 47% provided for liquidity, 17% burnt, 27% for marketing wallet, and 9% for Dev. During each trade of [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11), also possible two major things happen, 7% goes to liquidity to help stabilize price over time and 4% reflects back to all [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) holders as a reward for being involved in this experiment.
-
-# What for the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokens?
-When The King's Office, The sanctuary of The King's World, and The King's Story exist, there will only be 1 currency that is valid for all activities, the [$HAIL](https://polygonscan.com/token/0x560D8c66789EEf9049Cc05496dEC7D4e3A952d11) tokens. After this, all will be evaluated by the community. Since the community will decide what to do with it next.
+***
