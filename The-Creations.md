@@ -262,6 +262,9 @@ Artist: Prof. NOTA X Various Artists
 Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various artists.  
 ***
 
+## 37.1. ABSART IDSA Archipelago
+The complement for the story... (on Tezos blockchain).
+
 # 37. SOLD: ~~Woman of Russian~~
 Spin-Off: A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
