@@ -147,6 +147,9 @@ Artist: [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYK
 Royalty: 10% on OBJKT.com, 100% distributed to [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB).  
 ***
 
+## 28.1. Liquid Armor
+The complement for the story... (on Solana blockchain).
+
 # 28. PIGGY BOII OIOI
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
 
@@ -157,9 +160,6 @@ Developer: Prof. NOTA
 Artist: [fakkinsit](https://twitter.com/fakkinsit) X Prof. NOTA  
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
 ***
-
-## 28.1. Liquid Armor
-The complement for the story...
 
 # 29. SOLD: ~~MOCCA Music Player~~
 Spin-Off: [MOCCA - I Remember (acapella version) Music Player](https://objkt.com/asset/KT1DNd6vMWMCgvnpKYiEX6JddUPpFuPXAkz9/0) is a collaboration between MOCCA and Prof. NOTA. This NFT music player is an interactive NFT. Please load and wait patiently, and let the OBJKT.com cache the asset from IPFS completely. Use your cursor, your click, or your finger tap to hit the play button to listen and enjoy the music from MOCCA. As always, if this interactive NFT is not displayed or run properly, you can view it directly on IPFS. This the IPFS link: [MOCCA - I Remember (Acapella Version)](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/).
@@ -221,6 +221,9 @@ Developer: Prof. NOTA
 Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA  
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
 ***
+
+## 34.1. Manusia Silver Club
+The complement for the story... (on Polygon blockchain).
 
 # 34. SOLD: ~~DEFACE SOL~~
 Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
@@ -334,6 +337,9 @@ Developer: Prof. NOTA
 Artist: Prof. NOTA  
 Royalty: 14.74% on TEIA.art, 100% distributed to Prof. NOTA.  
 ***
+
+## 43.1. ABSart ABSart
+The complement for the story... (on Polygon blockchain).
 
 # 43. Logo Pabrik Roti
 Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
