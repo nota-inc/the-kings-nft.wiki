@@ -138,7 +138,7 @@ Artist: Prof. NOTA
 Royalty: 10% on Typed.ART and OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 27. SOLD: ~~Prof. Nota ABSart~~
+# 27. ~~Prof. Nota ABSart~~
 Spin-Off: This is it, the ABSart of Prof. NOTA, an ABSart version of Prof. NOTA's face.
 
 Here is the link: [Prof. NOTA ABSart Version on OBJKT.com](https://objkt.com/asset/KT1E8gYV4aJQi3WoRLMcEj2XTq1r23Bvz1pa/6)
@@ -155,7 +155,7 @@ Royalty: 10% on OBJKT.com, 100% distributed to [Mukhlis ABSart](https://objkt.co
 The complement for the story... [on Solana blockchain](https://formfunction.xyz/@EdwanEka/series/liquid-armor-pfp).
 ***
 
-# 28. PIGGY BOII OIOI
+# 28. ~~PIGGY BOII OIOI~~
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
 
 Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [PIGGY BOII OIOI](https://magiceden.io/marketplace/pigb) and at OpenSea.IO: [PIGGY BOII OIOI](https://opensea.io/collection/pigb).
@@ -166,7 +166,7 @@ Artist: [fakkinsit](https://twitter.com/fakkinsit) X Prof. NOTA
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
-# 29. SOLD: ~~MOCCA Music Player~~
+# 29. ~~MOCCA Music Player~~
 Spin-Off: [MOCCA - I Remember (acapella version) Music Player](https://objkt.com/asset/KT1DNd6vMWMCgvnpKYiEX6JddUPpFuPXAkz9/0) is a collaboration between MOCCA and Prof. NOTA. This NFT music player is an interactive NFT. Please load and wait patiently, and let the OBJKT.com cache the asset from IPFS completely. Use your cursor, your click, or your finger tap to hit the play button to listen and enjoy the music from MOCCA. As always, if this interactive NFT is not displayed or run properly, you can view it directly on IPFS. This the IPFS link: [MOCCA - I Remember (Acapella Version)](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/).
 
 Launcher: MOCCA Official  
@@ -214,7 +214,7 @@ Artist: [The Broy](https://twitter.com/stickyfreakly) X [Suwar Kainde](https://t
 Royalty: 7.47% on-chain and on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-# 33. SOLD: ~~Luffy The Rabbit~~
+# 33. ~~Luffy The Rabbit~~
 Spin-Off: Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V) and wait for the surprise from [Luffy the Rabbit](https://opensea.io/collection/luffy-the-rabbit).
 
 My main project with some of my friends is dedicated to our children in this NFT community. So, I think those who buy this NFT have good kids supporting instincts as well as good investing instincts.
@@ -231,7 +231,7 @@ Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/manusia-silver-club/).
 ***
 
-# 34. SOLD: ~~DEFACE SOL~~
+# 34. ~~DEFACE SOL~~
 Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
 
 Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition, and the price of 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
@@ -242,7 +242,7 @@ Artist: Prof. NOTA
 Royalty: 14.74% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
-# 35. SOLD: ~~Y.C.i.BOMB!~~
+# 35. ~~Y.C.i.BOMB!~~
 Spin-Off: Your Cursor is BOMB! In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). You can collect all of them in your own wallet, here is the link: [Your Cursor is BOMB by @MyReceipt](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
@@ -268,11 +268,11 @@ Artist: Prof. NOTA X Various Artists
 Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various artists.  
 ***
 
-## 37.1. ABSART IDSA Archipelago
+## 37.1. ~~ABSART IDSA Archipelago~~
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1UhgQRMEKt2wWrDQxyUu3TL9yqXpbPZ8kA).
 ***
 
-# 37. SOLD: ~~Woman of Russian~~
+# 37. ~~Woman of Russian~~
 Spin-Off: A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
@@ -285,7 +285,7 @@ Artist: Prof. NOTA
 Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 38. SOLD: ~~DES.PER.ATE~~
+# 38. ~~DES.PER.ATE~~
 Spin-Off: This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
 
 Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). You can collect all of them in your own wallet, here is the link: [DES.PER.ATE by @MyReceipt](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
@@ -298,7 +298,7 @@ Artist: Prof. NOTA
 Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 39. SOLD: ~~S.i.t.C.o.A.~~
+# 39. ~~S.i.t.C.o.A.~~
 Spin-Off: There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
 It is the second collection that has already been minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). You can collect all of them in your own wallet, here is the link: [Sex in the City of Angels by @MyReceipt](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
@@ -311,7 +311,7 @@ Artist: Prof. NOTA
 Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 40. SOLD: ~~Archipelago OBJKT~~
+# 40. ~~Archipelago OBJKT~~
 Spin-Off: Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
 All of those are some OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). You can collect all of them in your own wallet, here is the link: [Archipelago OBJKT by @MyReceipt](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
@@ -324,7 +324,7 @@ Artist: Prof. NOTA
 Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 41. SOLD: ~~The ROTY BROI~~
+# 41. ~~The ROTY BROI~~
 Spin-Off: [The ROTY BROI](https://rotybroi.endhonesa.com/) is a collection of 1047 unique generative and handpicked NFTs, that live on the Polygon blockchain. Each NFT is made from over 100+ traits. Each trait is meticulously hand-drawn and crafted by The BROY, then mixed and generated by LOGO PABRIK ROTI using an algorithm to create unique characters.
 
 Utility of [The ROTY BROI](https://opensea.io/collection/the-roty-broi/) NFTs are used as the invitation to the ROTY BROI's Ark so you can survive The Melting Land phenomenon. Get the ROTY BROI's Ark invitation, mint the invitation, hold it in your wallet, and make sure your fellow brothers are not left behind and forgotten. Lazy minting is available here: [rotybroi.endhonesa.com](https://rotybroi.endhonesa.com/) (while supplies last), and available to list for sale on OpenSea, this is the link: [The ROTY BROI](https://opensea.io/collection/the-roty-broi/).
@@ -335,7 +335,7 @@ Artist: [The Broy](https://twitter.com/StickyFreakly/) X Prof. NOTA
 Royalty: 0% on-chain and nothing distributed to no one.  
 ***
 
-# 42. SOLD: ~~Experimental NFTs~~
+# 42. ~~Experimental NFTs~~
 Spin-Off: It begins after [@MyReceipt](https://crot.straight-line.org/) sits and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/) introduced by the Professor to the [Hic et Nunc, now TEIA](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
 All of those are some experimental OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [Hic et Nunc, now teia](https://teia.art/myreceipt). You can collect all of them in your own wallet, here is the link: [Experimental NFTs by @MyReceipt](https://teia.art/myreceipt).
@@ -348,7 +348,7 @@ Artist: Prof. NOTA
 Royalty: 14.74% on TEIA.art, 100% distributed to Prof. NOTA.  
 ***
 
-## 43.1. ABSart ABSart
+## 43.1. ~~ABSart ABSart~~
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/absart-mukhlis-kita-kita/).
 ***
 
@@ -363,7 +363,7 @@ Artist: [Qembones](https://twitter.com/qembones) X Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-# 44. SOLD: ~~Anthropophobia V.~~
+# 44. ~~Anthropophobia V.~~
 B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
@@ -374,7 +374,7 @@ Artist: ALL HAIL THE KING X Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to ALL HAIL THE KING.  
 ***
 
-# 45. Scribbled Faces
+# 45. ~~Scribbled Faces~~
 Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://crot.straight-line.org/). That is scribbles as receipts while [@MyReceipt](https://crot.straight-line.org/) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
 
 | Einstein #0  | Einstein #1  | Einstein #2  | Einstein #3  | Einstein #4  | Einstein #5  |
@@ -397,7 +397,7 @@ Artist: Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-# 46. SOLD: ~~The 1st Batch NFT~~
+# 46. ~~The 1st Batch NFT~~
 
 B1: All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
 
@@ -407,7 +407,7 @@ Artist: ALL HAIL THE KING X Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to ALL HAIL THE KING.  
 ***
 
-# 47. SOLD: ~~Screen Croots~~
+# 47. ~~Screen Croots~~
 Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
 
 ![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
