@@ -84,6 +84,7 @@ Royalty: nulled
 
 ## 26.1. Satans PFP
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1T8Sth3CDwXBUDBfFDNFpb817KNTyoeqjy).
+***
 
 # 26. NOTHING (the genesis)
 Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make you SOMETHING for me. This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by Prof. NOTA, so stay tuned there.
@@ -152,6 +153,7 @@ Royalty: 10% on OBJKT.com, 100% distributed to [Mukhlis ABSart](https://objkt.co
 
 ## 28.1. Liquid Armor
 The complement for the story... [on Solana blockchain](https://formfunction.xyz/@EdwanEka/series/liquid-armor-pfp).
+***
 
 # 28. PIGGY BOII OIOI
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
@@ -227,6 +229,7 @@ Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.
 
 ## 34.1. Manusia Silver Club
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/manusia-silver-club/).
+***
 
 # 34. SOLD: ~~DEFACE SOL~~
 Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
@@ -267,6 +270,7 @@ Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various
 
 ## 37.1. ABSART IDSA Archipelago
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1UhgQRMEKt2wWrDQxyUu3TL9yqXpbPZ8kA).
+***
 
 # 37. SOLD: ~~Woman of Russian~~
 Spin-Off: A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
@@ -346,6 +350,7 @@ Royalty: 14.74% on TEIA.art, 100% distributed to Prof. NOTA.
 
 ## 43.1. ABSart ABSart
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/absart-mukhlis-kita-kita/).
+***
 
 # 43. Logo Pabrik Roti
 Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
