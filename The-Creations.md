@@ -242,6 +242,10 @@ Artist: Prof. NOTA
 Royalty: 14.74% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
+## 35.1. HashLips Art Engine
+The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/hashlips-art-engine).
+***
+
 # 35. ~~Y.C.i.BOMB!~~
 Spin-Off: Your Cursor is BOMB! In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
 
