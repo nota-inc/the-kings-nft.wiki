@@ -34,7 +34,7 @@ Some of the documentation material since the birth of [@MyReceipt](https://crot.
 ### ~~3rd Stage: The kindergarten - November 2021 (postponed)~~
 Starting in October 2021, any creations of [@MyReceipt](https://crot.straight-line.org/47/74)'s son in first-grade kindergarten school collected all and will be minted as NFT assets in The King's NFT spin-off collections (AHA) on [OBJKT.io](https://objkt.com/profile/myreceipt/collections). All creations in this collection are physical works and some of the processes of the creation have been documented in the video that is available on Web 2.0.
 
-### 4th Stage: The Anthropophobia Viruses widespread - June 2022
+### ~~4th Stage: The Anthropophobia Viruses widespread - June 2022~~
 The 1st collection from the 2nd batch ([B2/C1](https://opensea.io/collection/anthropophobia-viruses)), also the 1st programmatically generated NFT collection of twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by 5 years old [@MyReceipt](https://crot.straight-line.org/47/74)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale or collect on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses).
 
 ### 5th Stage: Grand opening of The King's Office - ...
