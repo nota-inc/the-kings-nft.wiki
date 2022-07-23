@@ -73,7 +73,7 @@ Artist: nulled
 Royalty: nulled  
 ***
 
-# 25. Amanda SOL
+# 25. Amanda SOL :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -82,7 +82,7 @@ Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA
 Royalty: nulled  
 ***
 
-## 26.1. Satans PFP
+## 26.1. Satans PFP :boat:
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1T8Sth3CDwXBUDBfFDNFpb817KNTyoeqjy).
 ***
 
@@ -151,11 +151,11 @@ Artist: [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYK
 Royalty: 10% on OBJKT.com, 100% distributed to [Mukhlis ABSart](https://objkt.com/profile/tz1PvJJx6KebHiVWtF9dPfsuoeAYKn8BEjPB).  
 ***
 
-## 28.1. Liquid Armor
+## 28.1. Liquid Armor :boat:
 The complement for the story... [on Solana blockchain](https://formfunction.xyz/@EdwanEka/series/liquid-armor-pfp).
 ***
 
-# 28. ~~PIGGY BOII OIOI~~
+# 28. ~~PIGGY BOII OIOI~~ :boat:
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
 
 Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [PIGGY BOII OIOI](https://magiceden.io/marketplace/pigb) and at OpenSea.IO: [PIGGY BOII OIOI](https://opensea.io/collection/pigb).
@@ -175,7 +175,7 @@ Artist: [MOCCA](https://twitter.com/moccaofficial) X Prof. NOTA
 Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% Prof. NOTA.  
 ***
 
-# 30. ! IMPROMPTU !
+# 30. ! IMPROMPTU ! :boat:
 Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborative work with Oi Oi!!!
 
 ! IMPROMPTU ! currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). You can collect all of them in your own wallet, here is the link: [! IMPROMPTU ! of Prof. NOTA](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
@@ -188,7 +188,7 @@ Artist: Prof. NOTA X Various Artists
 Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various artists.  
 ***
 
-# 31. 0 1 0 1
+# 31. 0 1 0 1 :boat:
 B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE collaboration artwork between Prof. NOTA and [@PensiunanSetan](https://twitter.com/pensiunansetan). The first item is 0101 init, the assignment of an initial value for all the next ONE-on-ONE artwork in this collection.
 
 0101 of Prof. NOTA currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). You can collect all of them in your own wallet, here is the link: [0101 of Prof. NOTA](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
@@ -201,7 +201,7 @@ Artist: [Retired Satan](https://twitter.com/pensiunansetan) X Prof. NOTA
 Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof. NOTA.  
 ***
 
-# 32. Prof. NOTA Genesis
+# 32. Prof. NOTA Genesis :boat:
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by Prof. NOTA, apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
@@ -214,7 +214,7 @@ Artist: [The Broy](https://twitter.com/stickyfreakly) X [Suwar Kainde](https://t
 Royalty: 7.47% on-chain and on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-# 33. ~~Luffy The Rabbit~~
+# 33. ~~Luffy The Rabbit~~ :boat:
 Spin-Off: Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V) and wait for the surprise from [Luffy the Rabbit](https://opensea.io/collection/luffy-the-rabbit).
 
 My main project with some of my friends is dedicated to our children in this NFT community. So, I think those who buy this NFT have good kids supporting instincts as well as good investing instincts.
@@ -227,7 +227,7 @@ Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
-## 34.1. Manusia Silver Club
+## 34.1. Manusia Silver Club :boat:
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/manusia-silver-club/).
 ***
 
@@ -242,7 +242,7 @@ Artist: Prof. NOTA
 Royalty: 14.74% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
-## 35.1. ~~HashLips Art Engine~~
+## 35.1. ~~HashLips Art Engine~~ :boat:
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/hashlips-art-engine).
 ***
 
@@ -352,7 +352,7 @@ Artist: Prof. NOTA
 Royalty: 14.74% on TEIA.art, 100% distributed to Prof. NOTA.  
 ***
 
-## 43.1. ~~ABSart ABSart~~
+## 43.1. ~~ABSart ABSart~~ :boat:
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/absart-mukhlis-kita-kita/).
 ***
 
