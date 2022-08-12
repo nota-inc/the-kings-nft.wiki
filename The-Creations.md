@@ -69,7 +69,7 @@ Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: nulled  
+Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA    
 Royalty: nulled  
 ***
 
