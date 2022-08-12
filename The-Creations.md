@@ -59,7 +59,7 @@ The Melting Land moves quickly on the surface of Earth, so get ready for it...
 
 Launcher: Prof. NOTA  
 Developer: nulled  
-Artist: ... X [Suwar Kainde](https://twitter.com/suwarkainde) X [IDNFT Team](https://twitter.com/idnft_) X Prof. NOTA  
+Artist: ... X [Suwar Kainde](https://twitter.com/suwarkainde) X Prof. NOTA  
 Royalty: nulled  
 ***
 
