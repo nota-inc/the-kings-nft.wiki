@@ -64,8 +64,8 @@ B2C4: ...
 
 # 23. ...
 
-# 24. ...
-Spin-Off: Roty Broi Kids :boat:
+# 24. Roty Broi Kids :boat:
+Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
