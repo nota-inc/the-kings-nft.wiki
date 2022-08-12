@@ -429,3 +429,13 @@ Developer: nulled
 Artist: Prof. NOTA  
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
+
+## 47.1. CryptoKitties :boat:
+The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptokitties).
+***
+
+
+## 47.2. CryptoPunks :boat:
+The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptopunks).
+***
+
