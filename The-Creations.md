@@ -52,7 +52,17 @@ B2C4: ...
 # 17. /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 18. ...
+# 18. The Roty Broi Tickets :boat:
+Spin-Off: This collection contains [the tickets of ROTY BROI THE MOVIE](https://foundation.app/collection/the-roty-broi) which lives on the Ethereum blockchain. ROTY BROI THE MOVIE is a film3 project base on the NFTs created by Prof. NOTA who initiate The Melting Land phenomenon.
+
+The Melting Land moves quickly on the surface of Earth, so get ready for it...
+
+Launcher: Prof. NOTA  
+Developer: nulled  
+Artist: ... X [Suwar Kainde](https://twitter.com/suwarkainde) X [IDNFT Team](https://twitter.com/idnft_) X Prof. NOTA  
+Royalty: nulled  
+***
+
 
 # 19. ...
 
