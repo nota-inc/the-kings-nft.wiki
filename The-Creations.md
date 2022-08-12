@@ -411,14 +411,6 @@ Artist: ALL HAIL THE KING X Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to ALL HAIL THE KING.  
 ***
 
-## 47.1. CryptoKitties :boat:
-The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptokitties).
-***
-
-## 47.2. ~~CryptoPunks~~ :boat:
-The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptopunks).
-***
-
 # 47. ~~Screen Croots~~
 Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
 
@@ -437,3 +429,12 @@ Developer: nulled
 Artist: Prof. NOTA  
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
+
+## 48.1. CryptoKitties :boat:
+The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptokitties).
+***
+
+## 48.2. ~~CryptoPunks~~ :boat:
+The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptopunks).
+***
+
