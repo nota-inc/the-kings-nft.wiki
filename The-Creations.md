@@ -86,7 +86,7 @@ Royalty: nulled
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1T8Sth3CDwXBUDBfFDNFpb817KNTyoeqjy).
 ***
 
-# 26. NOTHING (the genesis)
+# 26. ~~NOTHING (the genesis)~~
 Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make you SOMETHING for me. This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by Prof. NOTA, so stay tuned there.
 
 ```
