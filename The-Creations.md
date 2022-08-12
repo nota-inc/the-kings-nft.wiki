@@ -415,7 +415,7 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to ALL HAIL THE KING.
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptokitties).
 ***
 
-## 47.2. CryptoPunks :boat:
+## 47.2. ~~CryptoPunks~~ :boat:
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptopunks).
 ***
 
