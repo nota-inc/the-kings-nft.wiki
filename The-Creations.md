@@ -52,8 +52,8 @@ B2C4: ...
 # 17. /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 18. The Roty Broi Tickets :boat:
-Spin-Off: This collection contains [the tickets of ROTY BROI THE MOVIE](https://foundation.app/collection/the-roty-broi) which lives on the Ethereum blockchain. ROTY BROI THE MOVIE is a film3 project base on the NFTs created by Prof. NOTA who initiate The Melting Land phenomenon.
+# 18. The Roty Broi The Movie :boat:
+Spin-Off: This collection contains [the tickets of ROTY BROI THE MOVIE](#) which lives on the Ethereum blockchain. ROTY BROI THE MOVIE is a film3 project base on the NFTs created by Prof. NOTA who initiate The Melting Land phenomenon.
 
 The Melting Land moves quickly on the surface of Earth, so get ready for it...
 
@@ -72,9 +72,7 @@ Royalty: nulled
 
 # 22. ...
 
-# 23. ...
-
-# 24. Roty Broi Kids :boat:
+# 23. Roty Broi Kids :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -83,13 +81,24 @@ Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 25. Amanda SOL :boat:
+# 24. Amanda SOL :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
 Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA  
 Royalty: nulled  
+***
+
+# 25. Conserve Roty Broi :boat:
+Spin-Off: This collection contains physical artworks by various traditional artists in BALI island to conserve some of [The ROTY BROI](https://opensea.io/collection/the-roty-broi) NFTs' artwork assets. All physical artworks will belong to the NFT holder in this collection. They can claim it when they come to Roty Broi's ark (a Discord server).
+
+Here is the link: [Foundation.App](https://foundation.app/collection/conserve-roty-broi) and [OpenSea.IO](https://opensea.io/collection/conserve-roty-broi).
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA  
+Artist: Various Traditional Artist X [Suwar Kainde](https://twitter.com/suwarkainde) X Prof. NOTA  
+Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
 ## 26.1. Satans PFP :boat:
@@ -346,7 +355,7 @@ Utility of [The ROTY BROI](https://opensea.io/collection/the-roty-broi/) NFTs ar
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
 Artist: [The Broy](https://twitter.com/StickyFreakly/) X Prof. NOTA  
-Royalty: 0% on-chain and nothing distributed to no one.  
+Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
 # 42. ~~Experimental NFTs~~
