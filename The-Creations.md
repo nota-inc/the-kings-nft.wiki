@@ -220,7 +220,7 @@ Artist: [Retired Satan](https://twitter.com/pensiunansetan) X Prof. NOTA
 Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof. NOTA.  
 ***
 
-# 32. ~~Prof. NOTA Genesis~~ :boat:
+# 32. Prof. NOTA Genesis :boat:
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by Prof. NOTA, apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
