@@ -66,13 +66,13 @@ Royalty: nulled
 
 # 19. ...
 
-# 20. ...
+# 20. Jouwe NFT :boat:
+Spin-Off: ... Tezos.
 
-# 21. ...
+# 21. ANTI NET SOCIETY 
+Spin-Off: ... ETHEREUM.
 
-# 22. ...
-
-# 23. Roty Broi Kids :boat:
+# 22. Roty Broi Kids :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -81,12 +81,23 @@ Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 24. Amanda SOL :boat:
+# 23. Amanda SOL :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
 Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA  
+Royalty: nulled  
+***
+
+# 24. ROTY BROI Art
+Spin-Off: This is a derivative artwork collection on Stacks blockchain from The ROTY BROI NFTs project on Polygon blockchain. This is also an experimental collection to prove whether is ROTY BROI art style accepted or not by the collectors in this crypto art world, especially in the Stacks blockchain ecosystem.
+
+Here is the GAMMA.io link: [ROTY BROI Art](https://gamma.io/collections/roty-broi-art).
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA  
+Artist: [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman) X [The Broy](https://twitter.com/stickyfreakly) X Prof. NOTA  
 Royalty: nulled  
 ***
 
