@@ -63,16 +63,13 @@ Artist: ... X [Suwar Kainde](https://twitter.com/suwarkainde) X Prof. NOTA
 Royalty: nulled  
 ***
 
-
-# 19. ...
-
-# 20. Jouwe NFT :boat:
+# 19. Jouwe NFT :boat:
 Spin-Off: ... Tezos.
 
-# 21. ANTI NET SOCIETY 
+# 20. ANTI NET SOCIETY 
 Spin-Off: ... ETHEREUM.
 
-# 22. Roty Broi Kids :boat:
+# 21. Roty Broi Kids :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -81,7 +78,7 @@ Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 23. Amanda SOL :boat:
+# 22. Amanda SOL :boat:
 Spin-Off: ... SOLANA.
 
 Launcher: Prof. NOTA  
@@ -90,8 +87,19 @@ Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 24. ROTY BROI Art
-Spin-Off: This is a derivative artwork collection on Stacks blockchain from The ROTY BROI NFTs project on Polygon blockchain. This is also an experimental collection to prove whether is ROTY BROI art style accepted or not by the collectors in this crypto art world, especially in the Stacks blockchain ecosystem.
+# 23. Never Available Life
+Spin-Off: This collection contains NFT with assets in the form of paintings made using artificial intelligence. All of the paintings tell of Never Available Life, which tries to explain various lives that were never available for [@MyReceipt](https://straight-line.org/).
+
+Here is Prof. NOTA's **akaSwap** collection on OBJKT.com link: [Prof. NOTA's akaSwap](https://objkt.com/profile/myreceipt/created?faContracts=KT1AFq5XorPduoYyWxs5gEyrFK6fVjJVbtCj).
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA  
+Artist: Prof. NOTA  
+Royalty: 14.7% on the Tezos blockchain, 100% distributed to Prof. NOTA.  
+***
+
+# 24. ~~ROTY BROI Art~~
+Spin-Off: This is a derivative artwork collection on the Stacks blockchain from The ROTY BROI NFTs project on the Polygon blockchain. This is also an experimental collection to prove whether is ROTY BROI art style accepted or not by the collectors in this crypto art world, especially in the Stacks blockchain ecosystem.
 
 Here is the GAMMA.io link: [ROTY BROI Art](https://gamma.io/collections/roty-broi-art).
 
@@ -117,7 +125,7 @@ The complement for the story... [on Tezos blockchain](https://objkt.com/collecti
 ***
 
 # 26. ~~NOTHING (the genesis)~~
-Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make you SOMETHING for me. This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by Prof. NOTA, so stay tuned there.
+Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make SOMETHING for [@MyReceipt](https://crot.straight-line.org/). This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by [@MyReceipt](https://crot.straight-line.org/), so stay tuned there.
 
 ```
 47   74  474747  747474  47  47  74  47   74    47474  
@@ -206,7 +214,7 @@ Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% Prof. 
 ***
 
 # 30. ! IMPROMPTU ! :boat:
-Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborative work with Oi Oi!!!
+Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborative work with OiOi Community!!!
 
 ! IMPROMPTU ! currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). You can collect all of them in your own wallet, here is the link: [! IMPROMPTU ! of Prof. NOTA](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
 
@@ -234,9 +242,9 @@ Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof.
 # 32. Prof. NOTA Genesis :boat:
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
-Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by Prof. NOTA, apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
+Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.org/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
 
-P.S. Please used this NFT to reach me anytime. I'll try to deliver the best help, support, and advice from me in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
+P.S. Please used this NFT to reach [@MyReceipt](https://straight-line.org/) anytime. [@MyReceipt](https://straight-line.org/) will try to deliver the best help, support, and advice in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -246,8 +254,6 @@ Royalty: 7.47% on-chain and on OpenSea.IO, 100% distributed to Prof. NOTA.
 
 # 33. ~~Luffy The Rabbit~~ :boat:
 Spin-Off: Luffy is the Rabbit that brings 47 whitelist tickets for all potential holders in SOLANA. So, hold this [Luffy the Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V) and wait for the surprise from [Luffy the Rabbit](https://opensea.io/collection/luffy-the-rabbit).
-
-My main project with some of my friends is dedicated to our children in this NFT community. So, I think those who buy this NFT have good kids supporting instincts as well as good investing instincts.
 
 Secondary sales available on Magic Eden: [Luffy The Rabbit](https://www.magiceden.io/marketplace/DMjyFZ9wQiUQsX3mXttEsvhisJitSVmBinJWkZi9TM4V), and on OpenSea: [Luffy The Rabbit](https://opensea.io/collection/luffy-the-rabbit) make your best offer so you will be included in the whitelist for the main project.
 
@@ -404,8 +410,8 @@ B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropopho
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: ALL HAIL THE KING X Prof. NOTA  
-Royalty: 7.47% on OpenSea.IO, 100% distributed to ALL HAIL THE KING.  
+Artist: Prof. NOTA 6yo X Prof. NOTA  
+Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA 6yo.  
 ***
 
 # 45. ~~Scribbled Faces~~
@@ -437,8 +443,8 @@ B1: All The King's NFT in the 1st batch is some of the documentation for my son.
 
 Launcher: Prof. NOTA  
 Developer: nulled  
-Artist: ALL HAIL THE KING X Prof. NOTA  
-Royalty: 7.47% on OpenSea.IO, 100% distributed to ALL HAIL THE KING.  
+Artist: Prof. NOTA 6yo X Prof. NOTA  
+Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA 6yo.  
 ***
 
 # 47. ~~Screen Croots~~
