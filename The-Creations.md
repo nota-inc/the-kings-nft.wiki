@@ -239,7 +239,7 @@ Artist: [Retired Satan](https://twitter.com/pensiunansetan) X Prof. NOTA
 Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof. NOTA.  
 ***
 
-# 32. Prof. NOTA Genesis :boat:
+# 32. ~~Prof. NOTA Genesis~~ :boat:
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.eth.co/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
@@ -295,7 +295,7 @@ Artist: Prof. NOTA X Various Artist
 Royalty: 4.74% on OBJKT.com, 100% distributed to Prof. NOTA.  
 ***
 
-# 36. d.NFT.n.BOMB™ :boat:
+# 36. ~~d.NFT.n.BOMB™~~ :boat:
 Spin-Off: The basic purpose of this NFT collection is to convey and spread the #dropNFTnotBOMB message to all NFT investors, both creators and collectors. There will be more OBJKTs from the BLIND DATE collabs between the HOLDERS of the OBJKT #0, so stay alert!
 
 Currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
