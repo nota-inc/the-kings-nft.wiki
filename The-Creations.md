@@ -125,7 +125,7 @@ The complement for the story... [on Tezos blockchain](https://objkt.com/collecti
 ***
 
 # 26. ~~NOTHING (the genesis)~~
-Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make SOMETHING for [@MyReceipt](https://crot.straight-line.org/). This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by [@MyReceipt](https://crot.straight-line.org/), so stay tuned there.
+Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make SOMETHING for [@MyReceipt](https://straight-line.eth.co/). This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by [@MyReceipt](https://straight-line.eth.co/), so stay tuned there.
 
 ```
 47   74  474747  747474  47  47  74  47   74    47474  
@@ -216,9 +216,9 @@ Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% Prof. 
 # 30. ! IMPROMPTU ! :boat:
 Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborative work with OiOi Community!!!
 
-! IMPROMPTU ! currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). You can collect all of them in your own wallet, here is the link: [! IMPROMPTU ! of Prof. NOTA](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
+! IMPROMPTU ! currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). You can collect all of them in your own wallet, here is the link: [! IMPROMPTU ! of Prof. NOTA](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1X3hLh...hupPc](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1X3hLh...hupPc](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
 
 Launcher: Prof. NOTA  
 Developer: nulled  
@@ -229,9 +229,9 @@ Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various
 # 31. 0 1 0 1 :boat:
 B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE collaboration artwork between Prof. NOTA and [@PensiunanSetan](https://twitter.com/pensiunansetan). The first item is 0101 init, the assignment of an initial value for all the next ONE-on-ONE artwork in this collection.
 
-0101 of Prof. NOTA currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). You can collect all of them in your own wallet, here is the link: [0101 of Prof. NOTA](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
+0101 of Prof. NOTA currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). You can collect all of them in your own wallet, here is the link: [0101 of Prof. NOTA](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT18taVY...yJvRT](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT18taVY...yJvRT](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
 
 Launcher: Prof. NOTA  
 Developer: nulled  
@@ -242,9 +242,9 @@ Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof.
 # 32. Prof. NOTA Genesis :boat:
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
-Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.org/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
+Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.eth.co/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
 
-P.S. Please used this NFT to reach [@MyReceipt](https://straight-line.org/) anytime. [@MyReceipt](https://straight-line.org/) will try to deliver the best help, support, and advice in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
+P.S. Please used this NFT to reach [@MyReceipt](https://straight-line.eth.co/) anytime. [@MyReceipt](https://straight-line.eth.co/) will try to deliver the best help, support, and advice in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -268,9 +268,9 @@ The complement for the story... [on Polygon blockchain](https://opensea.io/colle
 ***
 
 # 34. ~~DEFACE SOL~~
-Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://deface.endhonesa.com/). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
+Spin-Off: DEFACE SOL is the human FACE when DESPERATE in SOLANA. When the application was not accepted, one of them said, "[@formfunction](https://twitter.com/formfunction) definitely not my pool", I said, "[@solana](https://twitter.com/solana) is the ocean", and some people give up. Spontaneously I deploy this #SolanaNFTs collection, [the DESPERATE FACE in SOLANA](https://opensea.io/collection/deface-sol). Maybe this can describe the faces of those who give up and hopefully, this motivates them. Secondary sales available on Exchange Art: [DEFACE SOL](https://exchange.art/series/DEFACE%20SOL/nfts), Magic Eden: [DEFACE SOL](https://www.magiceden.io/marketplace/CfKrXFTW4UgLDeSSFsWftX6jZjbN1CMwuzh6TA4kcWbn), and on OpenSea: [DEFACE SOL](https://opensea.io/collection/deface-sol) make your best offer so you can get the best utility from these NFTs.
 
-Currently available to mint on the web by [@MyReceipt](https://deface.endhonesa.com). There are only 3 items, all 1/1 edition, and the price of 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://deface.endhonesa.com). Here is the link: [DEFACE SOL by @MyReceipt](https://deface.endhonesa.com/).
+Currently available to mint on the web by [@MyReceipt](https://straight-line.eth.co/). There are only 3 items, all 1/1 edition, and the price of 0.4747 SOL each. You can collect all of them in your own wallet, and find the hidden utility from [@MyReceipt](https://straight-line.eth.co/). Here is the link: [DEFACE SOL by @MyReceipt](https://straight-line.eth.co/).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -285,9 +285,9 @@ The complement for the story... [on Ethereum blockchain](https://opensea.io/coll
 # 35. ~~Y.C.i.BOMB!~~ :boat:
 Spin-Off: Your Cursor is BOMB! In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
 
-Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). You can collect all of them in your own wallet, here is the link: [Your Cursor is BOMB by @MyReceipt](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
+Currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). You can collect all of them in your own wallet, here is the link: [Your Cursor is BOMB by @MyReceipt](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1H8wg8...ZYPGH](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1H8wg8...ZYPGH](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -298,9 +298,9 @@ Royalty: 4.74% on OBJKT.com, 100% distributed to Prof. NOTA.
 # 36. d.NFT.n.BOMB™ :boat:
 Spin-Off: The basic purpose of this NFT collection is to convey and spread the #dropNFTnotBOMB message to all NFT investors, both creators and collectors. There will be more OBJKTs from the BLIND DATE collabs between the HOLDERS of the OBJKT #0, so stay alert!
 
-Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
+Currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). You can collect all of them in your own wallet, here is the link: [Drop NFT Not BOMB by @MyReceipt](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1TZVCC...9twVh](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1TZVCC...9twVh](https://objkt.com/collection/KT1TZVCCXsk26LkDUoz6sGrwHTvDV9f9twVh).
 
 Launcher: Prof. NOTA  
 Developer: nulled  
@@ -315,9 +315,9 @@ The complement for the story... [on Tezos blockchain](https://objkt.com/collecti
 # 37. ~~Woman of Russian~~
 Spin-Off: A Russian woman has gone an amazing way from a peasant hut to the right to elect and be elected (one of the first in the world), from factory workshops to space flights. She has never been afraid to resist stereotypes and take responsibility. All OBJKTs in this collection try to tell about that.
 
-Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
+Currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). You can collect all of them in your own wallet, here is the link: [Woman of Russian by @MyReceipt](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1QBUdP...FSpGP](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1QBUdP...FSpGP](https://objkt.com/collection/KT1QBUdPAhf7qUcidRdEF7h79rFu1mEFSpGP).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -328,9 +328,9 @@ Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.
 # 38. ~~DES.PER.ATE~~
 Spin-Off: This is a collection containing 60 OBJKTs showing the desperate human face. [DES.PER.ATE](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr) /ˈdesp(ə)rət/ adjective: feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with.
 
-Currently minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). You can collect all of them in your own wallet, here is the link: [DES.PER.ATE by @MyReceipt](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
+Currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). You can collect all of them in your own wallet, here is the link: [DES.PER.ATE by @MyReceipt](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1UW3tU...K64dr](https://objkt.com/collection/KT1UW3tU6MsdjLeF6BYuBuNC3C5cMUSK64dr).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -339,11 +339,11 @@ Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.
 ***
 
 # 39. ~~S.i.t.C.o.A.~~
-Spin-Off: There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://crot.straight-line.org/) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
+Spin-Off: There is sex in the city. There is a city of angels. Is there any sex in the city of angels?!?! Is there... there?!?! Maybe that's just a question when [@MyReceipt](https://straight-line.eth.co/) started. After that, there are 28 images collected in one collection on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88) that ask the question.
 
-It is the second collection that has already been minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). You can collect all of them in your own wallet, here is the link: [Sex in the City of Angels by @MyReceipt](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
+It is the second collection that has already been minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). You can collect all of them in your own wallet, here is the link: [Sex in the City of Angels by @MyReceipt](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1ExEWw...NXg88](https://objkt.com/collection/KT1ExEWwFyXQrjWJXtSsfchmN5MicuYNXg88).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -352,11 +352,11 @@ Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.
 ***
 
 # 40. ~~Archipelago OBJKT~~
-Spin-Off: Archipelago OBJKT is the debut collection of [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
+Spin-Off: Archipelago OBJKT is the debut collection of [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn) that contains only 14 items with 1 edition for each item. An archipelago OBJKT is a block that contains a chain or group of OBJKT scattered in testnet, mainnet, or the betanet.
 
-All of those are some OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). You can collect all of them in your own wallet, here is the link: [Archipelago OBJKT by @MyReceipt](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
+All of those are some OBJKTs that were minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). You can collect all of them in your own wallet, here is the link: [Archipelago OBJKT by @MyReceipt](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs were minted by [@MyReceipt](https://crot.straight-line.org/) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [OBJKT.com](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn). Make sure all OBJKTs were minted by [@MyReceipt](https://straight-line.eth.co/) using this collection smart contract: [KT1RF6iE...tNtQn](https://objkt.com/collection/KT1RF6iEBq49FWZV7nL6rbqchhjYkgHtNtQn).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -365,9 +365,9 @@ Royalty: 7.47% on OBJKT.com, 100% distributed to Prof. NOTA.
 ***
 
 # 41. ~~The ROTY BROI~~ :boat: :sweat_drops:
-Spin-Off: [The ROTY BROI](https://rotybroi.endhonesa.com/) is a collection of 1047 unique generative and handpicked NFTs, that live on the Polygon blockchain. Each NFT is made from over 100+ traits. Each trait is meticulously hand-drawn and crafted by The BROY, then mixed and generated by LOGO PABRIK ROTI using an algorithm to create unique characters.
+Spin-Off: [The ROTY BROI](https://opensea.io/collection/the-roty-broi/) is a collection of 1047 unique generative and handpicked NFTs, that live on the Polygon blockchain. Each NFT is made from over 100+ traits. Each trait is meticulously hand-drawn and crafted by The BROY, then mixed and generated by LOGO PABRIK ROTI using an algorithm to create unique characters.
 
-Utility of [The ROTY BROI](https://opensea.io/collection/the-roty-broi/) NFTs are used as the invitation to the ROTY BROI's Ark so you can survive The Melting Land phenomenon. Get the ROTY BROI's Ark invitation, mint the invitation, hold it in your wallet, and make sure your fellow brothers are not left behind and forgotten. Lazy minting is available here: [rotybroi.endhonesa.com](https://rotybroi.endhonesa.com/) (while supplies last), and available to list for sale on OpenSea, this is the link: [The ROTY BROI](https://opensea.io/collection/the-roty-broi/).
+Utility of [The ROTY BROI](https://opensea.io/collection/the-roty-broi/) NFTs are used as the invitation to the ROTY BROI's Ark so you can survive The Melting Land phenomenon. Get the ROTY BROI's Ark invitation, mint the invitation, hold it in your wallet, and make sure your fellow brothers are not left behind and forgotten. Lazy minting is available here: [0x6d2723cb02c558cf67473dc959ac08737b6129a9](https://polygonscan.com/token/0x6d2723cb02c558cf67473dc959ac08737b6129a9#writeContract) (while supplies last), and available to list for sale on OpenSea, this is the link: [The ROTY BROI](https://opensea.io/collection/the-roty-broi/).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -376,11 +376,11 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.
 ***
 
 # 42. ~~Experimental NFTs~~
-Spin-Off: It begins after [@MyReceipt](https://crot.straight-line.org/) sits and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://crot.straight-line.org/) introduced by the Professor to the [Hic et Nunc, now TEIA](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
+Spin-Off: It begins after [@MyReceipt](https://straight-line.eth.co/) sits and talks a lot with [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman), a collagist that was developed from a photographer. [@MyReceipt](https://straight-line.eth.co/) introduced by the Professor to the [Hic et Nunc, now TEIA](https://teia.art/myreceipt), the present decentralized application that allows its users to manage decentralized digital assets, serving as a public smart contract infrastructure on Tezos Blockchain.
 
-All of those are some experimental OBJKTs that were minted and listed by [@MyReceipt](https://crot.straight-line.org/) on [Hic et Nunc, now teia](https://teia.art/myreceipt). You can collect all of them in your own wallet, here is the link: [Experimental NFTs by @MyReceipt](https://teia.art/myreceipt).
+All of those are some experimental OBJKTs that were minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [Hic et Nunc, now teia](https://teia.art/myreceipt). You can collect all of them in your own wallet, here is the link: [Experimental NFTs by @MyReceipt](https://teia.art/myreceipt).
 
-[@MyReceipt](https://crot.straight-line.org/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [Hic et Nunc, now TEIA](https://teia.art/myreceipt). Make sure all OBJKTs was minted by [@MyReceipt](https://crot.straight-line.org/) using this address: [tz1feFH8...vxRdL](https://teia.art/tz/tz1feFH8UBVKEuefC1nFt3SX3brbn67vxRdL).
+[@MyReceipt](https://straight-line.eth.co/) concerned about your security and autonomy. Please verify the OBJKTs information while making transactions on [Hic et Nunc, now TEIA](https://teia.art/myreceipt). Make sure all OBJKTs was minted by [@MyReceipt](https://straight-line.eth.co/) using this address: [tz1feFH8...vxRdL](https://teia.art/tz/tz1feFH8UBVKEuefC1nFt3SX3brbn67vxRdL).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -393,7 +393,7 @@ The complement for the story... [on Polygon blockchain](https://opensea.io/colle
 ***
 
 # 43. Logo Pabrik Roti :boat:
-Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [rotilogo.straight-line.org](https://rotilogo.straight-line.org/) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
+Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [0x6710e0f18270be32f9590503e306997b3162b83e](https://polygonscan.com/token/0x6710e0f18270be32f9590503e306997b3162b83e#writeContract) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
 
@@ -404,7 +404,7 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.
 ***
 
 # 44. ~~Anthropophobia V.~~
-B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://crot.straight-line.org/)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://b2c1.straight-line.org/), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
+B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://straight-line.eth.co/)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://polygonscan.com/token/0xc06fd77c1aec4dccefc2fe6b3649ec454585fb15#writeContract), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
@@ -415,7 +415,7 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA 6yo.
 ***
 
 # 45. ~~Scribbled Faces~~
-Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://crot.straight-line.org/). That is scribbles as receipts while [@MyReceipt](https://crot.straight-line.org/) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
+Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://straight-line.eth.co/). That is scribbles as receipts while [@MyReceipt](https://straight-line.eth.co/) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
 
 | Einstein #0  | Einstein #1  | Einstein #2  | Einstein #3  | Einstein #4  | Einstein #5  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
