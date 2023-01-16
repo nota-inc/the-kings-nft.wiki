@@ -423,7 +423,7 @@ Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbl
 
 [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18883018498676412492274571753902890353355863779981924033698072139348786020499/).
 
-Above is [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18883018498676412492274571753902890353355863779981924033698072139348786020499/). Don't worry, it happens when [@MyReceipt](https://crot.straight-line.org/) learn to scribble on Einstein's face, not on your face. You can buy and collect it all and you can make scribbles on [@MyReceipt](https://crot.straight-line.org/) face, anytime, anywhere.
+Above is [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18883018498676412492274571753902890353355863779981924033698072139348786020499/). Don't worry, it happens when [@MyReceipt](https://straight-line.eth.co/) learn to scribble on Einstein's face, not on your face. You can buy and collect it all and you can make scribbles on [@MyReceipt](https://straight-line.eth.co/) face, anytime, anywhere.
 
 More scribbled faces are available on OpenSea, here is the link: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
 
@@ -439,7 +439,7 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.
 
 # 46. ~~The 1st Batch NFT~~
 
-B1: All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
+B1: All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
 
 Launcher: Prof. NOTA  
 Developer: nulled  
@@ -448,7 +448,7 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA 6yo.
 ***
 
 # 47. ~~Screen Croots~~
-Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://crot.straight-line.org/). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://crot.straight-line.org/).
+Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All items in [Screen Croots](https://opensea.io/collection/screen-croots) collection were created by [@MyReceipt](https://straight-line.eth.co/). That is a random daily screenshot as a receipt while playing, learning, and working. All items are minted, listed for sale, and available to collect on OpenSea: [Screen Croots](https://opensea.io/collection/screen-croots). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
 
 ![Mark Zuckerberg Move To Twitter](https://lh3.googleusercontent.com/dWol9khUsT55wi8POidBbVZok-tOvc49sGQ15XxNizgEtLfubUvHhNgH0AKAHkRflRkrpNxVD_Eg6PUTyryg3Kmo2PFObks14fKx=s0)
 
