@@ -49,37 +49,14 @@ B2C4: ...
 # 16. 2nd /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 17. /ˈdeTH ˌwiSH/
-B2C4: ...
+# 17. ...
+Spin-Off: ...
 
-# 18. The Roty Broi The Movie :boat:
-Spin-Off: This collection contains [the tickets of ROTY BROI THE MOVIE](#) which lives on the Tezos blockchain. ROTY BROI THE MOVIE is a film3 project base on the NFTs created by Prof. NOTA who initiate The Melting Land phenomenon.
+# 18. The Melting Land :boat:
+Spin-Off: ...
 
-The Melting Land moves quickly on the surface of Earth, so get ready for it...
-
-Launcher: Prof. NOTA  
-Developer: nulled  
-Artist: ... X [Suwar Kainde](https://twitter.com/suwarkainde) X Prof. NOTA  
-Royalty: nulled  
-***
-
-# 19. Jouwe NFT :boat:
-Spin-Off: ... Tezos.
-
-# 20. ANTI NET SOCIETY 
-Spin-Off: ... ETHEREUM.
-
-# 21. Roty Broi Kids :boat:
-Spin-Off: ... SOLANA.
-
-Launcher: Prof. NOTA  
-Developer: Prof. NOTA  
-Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA    
-Royalty: nulled  
-***
-
-# 22. Amanda SOL :boat:
-Spin-Off: ... SOLANA.
+# 19. Amanda Wives :boat:
+Spin-Off: ...
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
@@ -87,7 +64,30 @@ Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 23. Never Available Life
+# 20. /ˈdeTH ˌwiSH/
+B2C4: ...
+
+# 21. The Roty Broi (ETH) :boat:
+Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
+
+This is THE ROTY BROI NFTs' on Ethereum Blockchain. Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA    
+Artist: Prof. NOTA  
+Royalty: 10% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
+***
+
+# 22. BANANOW NFTs :boat:
+Spin-Off: BANANOW NFTs project is NFT with PFP-generated images of fun bananas. [BANANOW NFTs living on the Ethereum blockchain](https://opensea.io/collection/bananow-nfts) using ERC 721A smart contract. We aim to build [BANANOW.LAND](https://bananow.land/), a fun, non-intimidating, supportive community, where we can always playing, learning, and working.
+
+Launcher: [BANANOW.LAND](https://bananow.land/)  
+Developer: [Pung:Born2Burn](https://twitter.com/Inamotion21) X Prof. NOTA    
+Artist: [V_Bananow](https://twitter.com/Bananow_V)  
+Royalty: 7.7% on-chain and on OpenSea.IO, 100% distributed to [BANANOW.LAND](https://bananow.land/).  
+***
+
+# 23. ~~Never Available Life~~
 Spin-Off: This collection contains NFT with assets in the form of paintings made using artificial intelligence. All of the paintings tell of Never Available Life, which tries to explain various lives that were never available for [@MyReceipt](https://straight-line.org/).
 
 Here is Prof. NOTA's **akaSwap** collection on OBJKT.com link: [Prof. NOTA's akaSwap](https://objkt.com/profile/myreceipt/created?faContracts=KT1AFq5XorPduoYyWxs5gEyrFK6fVjJVbtCj).
@@ -109,7 +109,7 @@ Artist: [Prof. Bobby Penjaitan Bedah Daleman](https://twitter.com/NovrizkyNorman
 Royalty: nulled  
 ***
 
-# 25. Conserve Roty Broi :boat:
+# 25. ~~Conserve Roty Broi~~ :boat:
 Spin-Off: This collection contains physical artworks by various traditional artists in BALI island to conserve some of [The ROTY BROI](https://opensea.io/collection/the-roty-broi) NFTs' artwork assets. All physical artworks will belong to the NFT holder in this collection. They can claim it when they come to Roty Broi's ark (a Discord server).
 
 Here is the link: [Foundation.App](https://foundation.app/collection/conserve-roty-broi) and [OpenSea.IO](https://opensea.io/collection/conserve-roty-broi).
@@ -196,7 +196,7 @@ The complement for the story... [on Solana blockchain](https://formfunction.xyz/
 # 28. ~~PIGGY BOII OIOI~~ :boat:
 Spin-Off: This is a Solana NFTs collection to celebrate the halalness of Piggy Boii for OiOi on the Roty Broi's ark during The Melting Land phenomenon.
 
-Please mint the Piggy Boii on this web: [PIGS.endhonesa.com](https://pigs.endhonesa.com/). After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [PIGGY BOII OIOI](https://magiceden.io/marketplace/pigb) and at OpenSea.IO: [PIGGY BOII OIOI](https://opensea.io/collection/pigb).
+Please mint the Piggy Boii on this web: ~~[PIGS.endhonesa.com](#)~~. After that, you can hold it, flip it, or even eat it to treat your hunger while wading through The Melting Land. If you run out, please get it on the secondary market, at MagicEdenIO: [PIGGY BOII OIOI](https://magiceden.io/marketplace/pigb) and at OpenSea.IO: [PIGGY BOII OIOI](https://opensea.io/collection/pigb).
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
