@@ -13,6 +13,74 @@ Tahun-tahun terus berlalu. [Kecerdasan Buatan](#) dalam [Jaringan Blockchain Ter
 The years went by. [Artificial Intelligence](#) in the [Decentralized Blockchain Network](#) continues to build [dApps](#) beyond the remnants of the [Old Centralized Network](#) and new hopes are initiated, but they cannot last long. Almost all [Natural Resources](#) are processed automatically in a decentralized manner, there is plenty of water, and enough air, but sadly not enough food or fuel for everyone who is still struggling. Life cannot survive let alone thrive on a hungry stomach.
 
 ## Kehidupan butuh keajaiban. ([Life needs a miracle.](#))
+Belum bisa dipastikan kapan dan bagaimana para [Blockchain Archeologists](#) menemukan artifak berupa berkas-berkas gambar di dalam jaringan peer-to-peer sistem penyimpanan berkas yang terdesentralisasi. Semua artifak itu adalah aset-aset dari koleksi Non-Fungible Token (NFT) (48.2) CryptoPunks, (48.1) CryptoKitties, (47) Screen Croots, dan koleksi NFT lainnya, yang semua riwayatnya masih tercatat lengkap di dalam sebuah Blockchain.
+
+Meskipun file-file tersebut tidak bisa digunakan untuk apa-apa, terutama koleksi NFT (47) Screen Croots, data riwayat transaksi, dan metadata NFT tersebut memberitahukan bahwa dahulu pernah ada seorang pencipta aset NFT yang menggunakan dan memanfaatkan apapun yang ada, yang tersisa dalam hidupnya. Meskipun itu hanya sebuah file screenshot, penciptanya mampu mengembangkan pemanfaatannya dan menjadikannya bernilai.
+
+Hal itu hari ini membuktikan, bahwa sebuah keajaiban terjadi ketika nothing bisa menjadi something, yang bermanfaat, dan bernilai. Dari informasi itu, tidak hanya para Blockchain Archeologists saja, tapi banyak orang lainnya yang juga melakukan pencarian, dan penggalian block-block lama di jaringan Blockchain untuk menemukan artifak-artifak serupa dengan harapan bisa mempelajari bagaimana polanya, sehingga tahu bagaimana nothing bisa menjadi something.
+
+Penemuan berikutnya adalah artifak
+
+…bahwa dahulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
+
+Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
+
+- [x] The 1st Batch NFT
+
+Siapa? Mengapa? Kapan? (Who? Why? When?)
+
+- [x] Scribbled Faces
+- [x] Anthropophobia Viruses
+
+Daya upaya dan pengorbanan (Effort and sacrifice)
+
+- [x] Experimental NFTs
+- [x] Archipelago OBJKT
+- [x] Sex in The City of Angel
+- [x] DES.PER.ATE
+- [x] Woman of Russian
+- [x] DEFACE SOL
+
+Masih adanya kesempatan. (There’s still a chance.)
+
+- [x] Logo Pabrik Roti - Part 01
+- [x] ABSart ABSart - Part 01.1
+- [x] The Roty Broi - Part 02
+- [x] ABSART Indonesia Archipelago - Part 02.1
+- [x] Drop NFT Not BOMB - Part 03
+- [ ] Your Cursor is BOMB! - Part 04
+- [ ] HashLips Art Engine - Part 04.1
+- [x] Manusia Silver Club - Part 04.2
+- [x] Luffy The Rabbit - Part 05
+- [ ] Prof. NOTA Genesis - Part 06
+- [ ] 0101 - Part 07
+- [ ] ! IMPROMPTU ! - Part 08
+- [x] PIGGY BOII OIOI - Part 09
+- [x] Liquid Armor - Part 09.1
+- [x] Satans PFP - Part 09.2
+- [ ] Conserve Roty Broi - Part 10
+- [x] Amanda SOL - Part 11
+- [x] OiOi Kids - Part 12
+- [x] Jouwe NFT—— - Part 12.1
+- [x] OiOi Toys - Part 13
+- [ ] OiOi The Movie - Part 14
+
+Membuatnya lebih baik. (Make it better.)
+
+- [x] MOCCA Music Player
+- [x] Prof. Nota ABSart
+- [x] NOTHING (the genesis)
+- [ ] ROTY BROI Art
+- [ ] Melting Land Memorial
+- [ ] Anti Net Society——
+
+Kehidupan setelah kehidupan. (Life after life.)
+Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
+
+- [ ] /‘deTH , wiSH/
+- [ ] 
+
+- [ ] L
 ...
 
 ## Siapa? Mengapa? Kapan? ([Who? Why? When?](#))
