@@ -13,26 +13,37 @@ Tahun-tahun terus berlalu. [Kecerdasan Buatan](#) dalam [Jaringan Blockchain Ter
 The years went by. [Artificial Intelligence](#) in the [Decentralized Blockchain Network](#) continues to build [dApps](#) beyond the remnants of the [Old Centralized Network](#) and new hopes are initiated, but they cannot last long. Almost all [Natural Resources](#) are processed automatically in a decentralized manner, there is plenty of water, and enough air, but sadly not enough food or fuel for everyone who is still struggling. Life cannot survive let alone thrive on a hungry stomach.
 
 ## Kehidupan butuh keajaiban. ([Life needs a miracle.](#))
-Belum bisa dipastikan kapan dan bagaimana para [Blockchain Archeologists](#) menemukan artifak berupa berkas-berkas gambar di dalam jaringan peer-to-peer sistem penyimpanan berkas yang terdesentralisasi. Semua artifak itu adalah aset-aset dari koleksi Non-Fungible Token (NFT) (48.2) CryptoPunks, (48.1) CryptoKitties, (47) Screen Croots, dan koleksi NFT lainnya, yang semua riwayatnya masih tercatat lengkap di dalam sebuah Blockchain.
+Entah kapan dan bagaimana para [Blockchain Archeologists](#) menemukan artifak berupa berkas-berkas gambar di dalam jaringan sistem penyimpanan berkas yang terdesentralisasi. Semua artifak itu adalah aset-aset dari koleksi [Non-Fungible Token (NFT)](#) [(48.2) CryptoPunks](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#482-cryptopunks), [(48.1) CryptoKitties](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#481-cryptokitties), [(47) Screen Croots](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#47-screen-croots), dan koleksi [NFT](#) lainnya, yang semua riwayatnya masih lengkap di dalam catatan-catatan transaksi Blockchain.
 
-Meskipun file-file tersebut tidak bisa digunakan untuk apa-apa, terutama koleksi NFT (47) Screen Croots, data riwayat transaksi, dan metadata NFT tersebut memberitahukan bahwa dahulu pernah ada seorang pencipta aset NFT yang menggunakan dan memanfaatkan apapun yang ada, yang tersisa dalam hidupnya. Meskipun itu hanya sebuah file screenshot, penciptanya mampu mengembangkan pemanfaatannya dan menjadikannya bernilai.
+~~Meskipun file-file tersebut tidak bisa digunakan untuk apa-apa, terutama koleksi NFT (47) Screen Croots, data riwayat transaksi, dan metadata NFT tersebut memberitahukan bahwa dahulu pernah ada seorang pencipta aset NFT yang menggunakan dan memanfaatkan apapun yang ada, yang tersisa dalam hidupnya. Meskipun itu hanya sebuah file screenshot, penciptanya mampu mengembangkan pemanfaatannya dan menjadikannya bernilai.~~
 
-Hal itu hari ini membuktikan, bahwa sebuah keajaiban terjadi ketika nothing bisa menjadi something, yang bermanfaat, dan bernilai. Dari informasi itu, tidak hanya para Blockchain Archeologists saja, tapi banyak orang lainnya yang juga melakukan pencarian, dan penggalian block-block lama di jaringan Blockchain untuk menemukan artifak-artifak serupa dengan harapan bisa mempelajari bagaimana polanya, sehingga tahu bagaimana nothing bisa menjadi something.
+~~Hal itu hari ini membuktikan, bahwa sebuah keajaiban terjadi ketika nothing bisa menjadi something, yang bermanfaat, dan bernilai. Dari informasi itu, tidak hanya para Blockchain Archeologists saja, tapi banyak orang lainnya yang juga melakukan pencarian, dan penggalian block-block lama di jaringan Blockchain untuk menemukan artifak-artifak serupa dengan harapan bisa mempelajari bagaimana polanya, sehingga tahu bagaimana nothing bisa menjadi something.~~
 
-Penemuan berikutnya adalah artifak
+~~Penemuan berikutnya adalah artifak...~~
 
-…bahwa dahulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
+…bahwa dulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
 
 Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
 
-- [x] The 1st Batch NFT
+[(46) The 1st Batch NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#46-the-1st-batch-nft)
+...
 
-Siapa? Mengapa? Kapan? (Who? Why? When?)
+## Siapa? Mengapa? Kapan? ([Who? Why? When?](#))
 
-- [x] Scribbled Faces
-- [x] Anthropophobia Viruses
+…bahwa dulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
 
-Daya upaya dan pengorbanan (Effort and sacrifice)
+Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
+
+[(45) Scribbled Faces](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#45-scribbled-faces)
+
+[(44) Anthropophobia V.](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#44-anthropophobia-v-)
+...
+
+## Daya upaya dan pengorbanan. ([Effort and sacrifice.](#))
+
+…bahwa dulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
+
+Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
 
 - [x] Experimental NFTs
 - [x] Archipelago OBJKT
@@ -81,12 +92,6 @@ Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
 - [ ] 
 
 - [ ] L
-...
-
-## Siapa? Mengapa? Kapan? ([Who? Why? When?](#))
-...
-
-## Daya upaya dan pengorbanan. ([Effort and sacrifice.](#))
 ...
 
 ## Masih adanya kesempatan. ([There's still a chance.](#))
