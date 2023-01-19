@@ -37,6 +37,10 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 [(45) Scribbled Faces](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#45-scribbled-faces)
 
 [(44) Anthropophobia V.](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#44-anthropophobia-v-)
+
+[(43) Logo Pabrik Roti](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#43-logo-pabrik-roti)
+
+[(43.1) ABSart ABSart](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#431-absart-absart)
 ...
 
 ## Daya upaya dan pengorbanan. ([Effort and sacrifice.](#))
@@ -45,17 +49,20 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
 
-- [x] Experimental NFTs
-- [x] Archipelago OBJKT
-- [x] Sex in The City of Angel
-- [x] DES.PER.ATE
-- [x] Woman of Russian
+[(42) Experimental NFTs](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#42-experimental-nfts)
+
+[(40) Archipelago OBJKT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#40-archipelago-objkt)
+
+[(39) S.i.t.C.o.A.](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#39-sitcoa)
+
+[(38) DES.PER.ATE](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#38-desperate)
+
+[(37) Woman of Russian](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#37-woman-of-russian)
+
 - [x] DEFACE SOL
 
 Masih adanya kesempatan. (There’s still a chance.)
 
-- [x] Logo Pabrik Roti - Part 01
-- [x] ABSart ABSart - Part 01.1
 - [x] The Roty Broi - Part 02
 - [x] ABSART Indonesia Archipelago - Part 02.1
 - [x] Drop NFT Not BOMB - Part 03
