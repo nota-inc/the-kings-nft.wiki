@@ -59,38 +59,36 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 [(37) Woman of Russian](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#37-woman-of-russian)
 
+- [ ] Your Cursor is BOMB! - Part 04
+- [ ] HashLips Art Engine - Part 04.1
 - [x] DEFACE SOL
+- [x] Manusia Silver Club - Part 04.2
+- [ ] Prof. NOTA Genesis - Part 06
 
 Masih adanya kesempatan. (There’s still a chance.)
 
 - [x] The Roty Broi - Part 02
 - [x] ABSART Indonesia Archipelago - Part 02.1
 - [x] Drop NFT Not BOMB - Part 03
-- [ ] Your Cursor is BOMB! - Part 04
-- [ ] HashLips Art Engine - Part 04.1
-- [x] Manusia Silver Club - Part 04.2
 - [x] Luffy The Rabbit - Part 05
-- [ ] Prof. NOTA Genesis - Part 06
-- [ ] 0101 - Part 07
-- [ ] ! IMPROMPTU ! - Part 08
 - [x] PIGGY BOII OIOI - Part 09
 - [x] Liquid Armor - Part 09.1
 - [x] Satans PFP - Part 09.2
 - [ ] Conserve Roty Broi - Part 10
-- [x] Amanda SOL - Part 11
-- [x] OiOi Kids - Part 12
-- [x] Jouwe NFT—— - Part 12.1
-- [x] OiOi Toys - Part 13
-- [ ] OiOi The Movie - Part 14
+- [ ] ROTY BROI Art
+22. BANANOW NFTs ⛵
+21. The Roty Broi (ETH) ⛵
+19. Amanda Wives ⛵
+18. The Melting Land ⛵
 
 Membuatnya lebih baik. (Make it better.)
 
+- [ ] 0101 - Part 07
+- [ ] ! IMPROMPTU ! - Part 08
 - [x] MOCCA Music Player
 - [x] Prof. Nota ABSart
 - [x] NOTHING (the genesis)
-- [ ] ROTY BROI Art
-- [ ] Melting Land Memorial
-- [ ] Anti Net Society——
+23. Never Available Life
 
 Kehidupan setelah kehidupan. (Life after life.)
 Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
