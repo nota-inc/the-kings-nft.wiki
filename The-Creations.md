@@ -388,11 +388,11 @@ Artist: Prof. NOTA
 Royalty: 14.74% on TEIA.art, 100% distributed to Prof. NOTA.  
 ***
 
-## 43.1. ~~ABSart ABSart~~ :boat:
+## 43.1. ~~ABSart ABSart~~ ⛵ 
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/absart-mukhlis-kita-kita/).
 ***
 
-# 43. Logo Pabrik Roti :boat:
+# 43. Logo Pabrik Roti ⛵ 
 Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [0x6710e0f18270be32f9590503e306997b3162b83e](https://polygonscan.com/token/0x6710e0f18270be32f9590503e306997b3162b83e#writeContract) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
@@ -403,19 +403,19 @@ Artist: [Qembones](https://twitter.com/qembones) X Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-# 44. ~~Anthropophobia V.~~
+# 44. ~~Anthropophobia V.~~ ⛵ 
 B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://straight-line.eth.co/)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://polygonscan.com/token/0xc06fd77c1aec4dccefc2fe6b3649ec454585fb15#writeContract), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: Prof. NOTA 6yo X Prof. NOTA  
-Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA 6yo.  
+Artist: Prof. NOTA v.6.0 X Prof. NOTA  
+Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA v.6.0.  
 ***
 
 # 45. ~~Scribbled Faces~~
-Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://straight-line.eth.co/). That is scribbles as receipts while [@MyReceipt](https://straight-line.eth.co/) playing, learning, and working for his son. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
+Spin-Off: [Scribbled Faces NFT collection](https://opensea.io/collection/scribbled-faces) is another spin-off collection of [The King's NFT](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Project). All [Scribbled Faces](https://opensea.io/collection/scribbled-faces) items here were created by [@MyReceipt](https://straight-line.eth.co/). That is scribbles as receipts while [@MyReceipt](https://straight-line.eth.co/) playing, learning, and working for The KING. All items are minted, listed for sale, and available to collect on OpenSea: [Scribbled Faces](https://opensea.io/collection/scribbled-faces). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
 
 | Einstein #0  | Einstein #1  | Einstein #2  | Einstein #3  | Einstein #4  | Einstein #5  |
 | :------------- | :------------- | :------------- | :------------- | :------------- | :------------- |
@@ -427,9 +427,9 @@ Above is [Scribble on Einstein's Face](https://opensea.io/assets/matic/0x2953399
 
 More scribbled faces are available on OpenSea, here is the link: [Scribbled Faces](https://opensea.io/collection/scribbled-faces).
 
-Bonus #0: ~~[Scribbled Tony Hawk's Face (minted, listed, and Lost on Mintable)](https://mintable.app/ART/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_)~~
+Bonus #0: [Scribbled Tony Hawk's Face (minted, listed, and Lost on Mintable)](https://mintable.app/ART/item/Scribbled-Tony-Hawks-Face-Scribbled-Tony-Hawks-Face/iQwaE-ZW_6PY_g_) - A.I.
 
-Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882)
+Bonus #1: [The Gratitude - Meet The King (minted and listed on Foundation)](https://foundation.app/@MyReceipt/foundation/100882) - A.I.
 
 Launcher: Prof. NOTA  
 Developer: nulled  
@@ -439,12 +439,12 @@ Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.
 
 # 46. ~~The 1st Batch NFT~~
 
-B1: All The King's NFT in the 1st batch is some of the documentation for my son. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
+B1: All of The King's NFT in the 1st batch is some of the documentation for The KING. All items are minted, listed for sale, and available to collect on OpenSea: [The 1st Batch of The King's NFT](https://opensea.io/collection/thekingscreations). Please make sure in the description it was created by [**@MyReceipt**](https://straight-line.eth.co/).
 
 Launcher: Prof. NOTA  
 Developer: nulled  
-Artist: Prof. NOTA 6yo X Prof. NOTA  
-Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA 6yo.  
+Artist: Prof. NOTA v.6.0 X Prof. NOTA  
+Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA v6.0.  
 ***
 
 # 47. ~~Screen Croots~~
@@ -454,9 +454,9 @@ Spin-Off: [Screen Croots](https://opensea.io/collection/screen-croots) is just a
 
 [Mark Zuckerberg Move To Twitter](https://opensea.io/assets/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/18883018498676412492274571753902890353355863779981924033698072137149762764847).
 
-Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagram, and WhatsApp users suddenly move to Twitter on Oct. 05, 2021, at 00.10.05 GMT +7, and the trends are flooded by that topics, of course, Mark Zuckerberg did not miss it.
+Above is Screen Shot 2021-10-05 at 00.10.05 as a receipt when Facebook, Instagram, and WhatsApp users suddenly move to Twitter on Oct. 05, 2021, at 00.10.05 GMT +7, and the trends are flooded by that topic, of course, Mark Zuckerberg did not miss it.
 
-A very very rare screenshot since it only happens when Mark Zuckerberg going trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back to the time before.
+This a very very rare screenshot since it only happens when Mark Zuckerberg goes trending on Twitter but not on Facebook, Instagram, and WhatsApp. Very unique since this screenshot was created on Oct. 05, 2021, at 00.10.05 GMT +7, and can't be repeated, except you have a time machine to go back to the time before.
 
 More unique screenshots are available on OpenSea, here is the link: [Screen Croots](https://opensea.io/collection/screen-croots).
 
@@ -466,11 +466,11 @@ Artist: Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-## 48.1. CryptoKitties :boat:
+## 48.1. CryptoKitties
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptokitties).
 ***
 
-## 48.2. ~~CryptoPunks~~ :boat:
+## 48.2. ~~CryptoPunks~~
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/cryptopunks).
 ***
 
