@@ -25,37 +25,34 @@ B2C4: ...
 # 08. /ˈdeTH ˌwiSH/ -X-
 B2C4: ...
 
-# 09. 9th /ˈdeTH ˌwiSH/
+# 09. 8th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 10. 8th /ˈdeTH ˌwiSH/
+# 10. 7th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 11. 7th /ˈdeTH ˌwiSH/
+# 11. 6th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 12. 6th /ˈdeTH ˌwiSH/
+# 12. 5th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 13. 5th /ˈdeTH ˌwiSH/
+# 13. 4th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 14. 4th /ˈdeTH ˌwiSH/
+# 14. 3rd /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 15. 3rd /ˈdeTH ˌwiSH/
+# 15. 2nd /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 16. 2nd /ˈdeTH ˌwiSH/
-B2C4: ...
-
-# 17. ...
+# 16. ...
 Spin-Off: ...
 
-# 18. The Melting Land :boat:
+# 17. The Melting Land :boat:
 Spin-Off: ...
 
-# 19. Amanda Wives :boat:
+# 18. Amanda Wives :boat:
 Spin-Off: ...
 
 Launcher: Prof. NOTA  
@@ -64,10 +61,10 @@ Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA
 Royalty: nulled  
 ***
 
-# 20. /ˈdeTH ˌwiSH/
+# 19. /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 21. The Roty Broi (ETH) :boat:
+# 20. The Roty Broi (ETH) :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
 This is THE ROTY BROI NFTs' on Ethereum Blockchain. Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
@@ -77,6 +74,9 @@ Developer: Prof. NOTA
 Artist: Prof. NOTA  
 Royalty: 10% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
+
+# 21. My CRYING for His Life 
+B2C4: ...
 
 # 22. BANANOW NFTs :boat:
 Spin-Off: BANANOW NFTs project is NFT with PFP-generated images of fun bananas. [BANANOW NFTs living on the Ethereum blockchain](https://opensea.io/collection/bananow-nfts) using ERC 721A smart contract. We aim to build [BANANOW.LAND](https://bananow.land/), a fun, non-intimidating, supportive community, where we can always playing, learning, and working.
