@@ -46,23 +46,33 @@ B2C4: ...
 # 15. 2nd /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 16. The Melting Land :boat:
+# 16. Amanda Wives :boat:
 Spin-Off: ...
 
-# 17. Amanda Wives :boat:
+# 17. The Melting Land :boat:
 Spin-Off: ...
 
 # 18. MY RECEIPT of ETH
-Spin-Off: ...
+Spin-Off: This is a collection of [MY RECEIPT of ETH](#) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: [Schiterra](https://twitter.com/schiterra) X Prof. NOTA  
-Royalty: nulled  
+Artist: Various Artists X Prof. NOTA  
+Royalty: 7.47% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
 
 # 19. /ˈdeTH ˌwiSH/
-B2C4: ...
+B2C4: A collection to interpret his desire for someone's death, especially a conscious desire for his own death.
+
+His desire for death is interpreted by an anonymous metaverse figure wearing a hooded cloth, in any kind of place, and using any technology to be ready to bring death by harvesting anyone's soul.
+
+/ˈdeTH ˌwiSH/ collection dropped on Foundation.App: [/ˈdeTH ˌwiSH/](https://foundation.app/collection/deathwish).
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA  
+Artist: Prof. NOTA  
+Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
+***
 
 # 20. The Roty Broi (ETH) :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
@@ -72,11 +82,27 @@ This is THE ROTY BROI NFTs' on Ethereum Blockchain. Here you will meet those who
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA    
 Artist: Prof. NOTA  
-Royalty: 10% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
+Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
 ***
 
 # 21. My CRYING for His Life 
-B2C4: ...
+Spin-Off: Crying is the dropping of tears (or welling of tears in the eyes) in response to an emotional state or pain. Emotions that can lead to crying include sadness, anger, and even happiness. The act of crying has been defined as "a complex secretomotor phenomenon characterized by the shedding of tears from the lacrimal apparatus, without any irritation of the ocular structures", instead, giving a relief that protects from conjunctivitis. A related medical term is a lacrimation, which also refers to the non-emotional shedding of tears. Various forms of crying are known as sobbing, weeping, wailing, whimpering, bawling, and blubbering.
+
+This is My Crying of His Life:
+
+[My Crying of His Life #2](https://oix.app/collectible/avalanche/0xf496d4c2e4b523fd290a39f4a1f0f1e685f966da/my-crying-of-his-life-2)
+
+[My Crying of His Life #3](#)
+
+[My Crying of His Life #4](#)
+
+I hope this artificial intelligence artwork can explain it to your intelligence...
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA    
+Artist: Prof. NOTA  
+Royalty: 15% on OIX.App, 100% distributed to Prof. NOTA.  
+***
 
 # 22. BANANOW NFTs :boat:
 Spin-Off: BANANOW NFTs project is NFT with PFP-generated images of fun bananas. [BANANOW NFTs living on the Ethereum blockchain](https://opensea.io/collection/bananow-nfts) using ERC 721A smart contract. We aim to build [BANANOW.LAND](https://bananow.land/), a fun, non-intimidating, supportive community, where we can always playing, learning, and working.
@@ -116,7 +142,7 @@ Here is the link: [Foundation.App](https://foundation.app/collection/conserve-ro
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: Various Traditional Artist X [Suwar Kainde](https://twitter.com/suwarkainde) X Prof. NOTA  
+Artist: Various Traditional Artists X [Suwar Kainde](https://twitter.com/suwarkainde) X Prof. NOTA  
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
@@ -125,7 +151,7 @@ The complement for the story... [on Tezos blockchain](https://objkt.com/collecti
 ***
 
 # 26. ~~NOTHING (the genesis)~~
-Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make SOMETHING for [@MyReceipt](https://straight-line.eth.co/). This is a genesis typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by [@MyReceipt](https://straight-line.eth.co/), so stay tuned there.
+Spin-Off: If you believe NOTHING can be SOMETHING, this NFT of typed text will make SOMETHING for [@MyReceipt](https://straight-line.eth.co/). This is a genesis-typed ASCII text NFT on [TYPED.art](https://typed.art/@MyReceipt) that will be continued with any typed ASCII text work by [@MyReceipt](https://straight-line.eth.co/), so stay tuned there.
 
 ```
 47   74  474747  747474  47  47  74  47   74    47474  
@@ -152,7 +178,7 @@ Now I offer you a unique opportunity, you pay something and get NOTHING back!
 ...
 This typed text does absolutely NOTHING.
 By purchasing this typed text you will help to prove that NOTHING is indeed worth something.
-With this NOTHING typed text, you prove that NOTHING is worth even more!
+With this NOTHING-typed text, you prove that NOTHING is worth even more!
 ...
 ...
 ...
@@ -213,7 +239,7 @@ Artist: [MOCCA](https://twitter.com/moccaofficial) X Prof. NOTA
 Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% Prof. NOTA.  
 ***
 
-# 30. ! IMPROMPTU ! :boat:
+# 30. ! IMPROMPTU !
 Spin-Off: This is a collection on OBJTK.com that contains impromptu collaborative work with OiOi Community!!!
 
 ! IMPROMPTU ! currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc). You can collect all of them in your own wallet, here is the link: [! IMPROMPTU ! of Prof. NOTA](https://objkt.com/collection/KT1X3hLhhmLXZh89seeakhCy4bEsnhDhupPc).
@@ -226,7 +252,7 @@ Artist: Prof. NOTA X Various Artists
 Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various artists.  
 ***
 
-# 31. 0 1 0 1 :boat:
+# 31. 0 1 0 1
 B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE collaboration artwork between Prof. NOTA and [@PensiunanSetan](https://twitter.com/pensiunansetan). The first item is 0101 init, the assignment of an initial value for all the next ONE-on-ONE artwork in this collection.
 
 0101 of Prof. NOTA currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). You can collect all of them in your own wallet, here is the link: [0101 of Prof. NOTA](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
@@ -239,7 +265,7 @@ Artist: [Retired Satan](https://twitter.com/pensiunansetan) X Prof. NOTA
 Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof. NOTA.  
 ***
 
-# 32. ~~Prof. NOTA Genesis~~ :boat:
+# 32. ~~Prof. NOTA Genesis~~
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.eth.co/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
@@ -263,7 +289,7 @@ Artist: [JajangStd](https://twitter.com/jajangstd) X Prof. NOTA
 Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
-## 34.1. Manusia Silver Club :boat:
+## 34.1. Manusia Silver Club
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/manusia-silver-club/).
 ***
 
@@ -278,11 +304,11 @@ Artist: Prof. NOTA
 Royalty: 14.74% on-chain, 100% distributed to Prof. NOTA.  
 ***
 
-## 35.1. ~~HashLips Art Engine~~ :boat:
+## 35.1. ~~HashLips Art Engine~~
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/hashlips-art-engine).
 ***
 
-# 35. ~~Y.C.i.BOMB!~~ :boat:
+# 35. ~~Y.C.i.BOMB!~~
 Spin-Off: Your Cursor is BOMB! In this web3 era, your cursor, pointer, mouse click, or even your finger tap is a BOMB...
 
 Currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH). You can collect all of them in your own wallet, here is the link: [Your Cursor is BOMB by @MyReceipt](https://objkt.com/collection/KT1H8wg8MXQW6SQZ3QQhTUD3uCpLUjAZYPGH).
