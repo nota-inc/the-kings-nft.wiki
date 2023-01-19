@@ -59,16 +59,22 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 [(37) Woman of Russian](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#37-woman-of-russian)
 
-- [ ] Your Cursor is BOMB! - Part 04
-- [ ] HashLips Art Engine - Part 04.1
-- [x] DEFACE SOL
-- [x] Manusia Silver Club - Part 04.2
-- [ ] Prof. NOTA Genesis - Part 06
+[(35) Y.C.i.BOMB!](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#35-ycibomb-boat)
 
-Masih adanya kesempatan. (There’s still a chance.)
+[(35.1) HashLips Art Engine](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#351-hashlips-art-engine-boat)
 
-- [x] The Roty Broi - Part 02
-- [x] ABSART Indonesia Archipelago - Part 02.1
+[(34) DEFACE SOL](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#34-deface-sol)
+
+[(34.1) Manusia Silver Club](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#341-manusia-silver-club-boat)
+
+[(32) Prof. NOTA Genesis](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#32-prof-nota-genesis-boat)
+...
+
+## Masih adanya kesempatan. ([There's still a chance.](#))
+
+[(41) The ROTY BROI](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#41-the-roty-broi-boat-sweat_drops)
+
+[(37.1) ABSART IDSA Archipelago](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#371-absart-idsa-archipelago-boat)
 - [x] Drop NFT Not BOMB - Part 03
 - [x] Luffy The Rabbit - Part 05
 - [x] PIGGY BOII OIOI - Part 09
@@ -88,9 +94,9 @@ Membuatnya lebih baik. (Make it better.)
 - [x] Prof. Nota ABSart
 - [x] NOTHING (the genesis)
 - [ ] ROTY BROI Art
-23. Never Available Life
-My CRYING for His Life
-MY RECEIPT of ETH
+- [ ] 23. Never Available Life
+- [ ] My CRYING for His Life
+- [ ] MY RECEIPT of ETH
 
 Kehidupan setelah kehidupan. (Life after life.)
 Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
@@ -99,9 +105,6 @@ Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
 - [ ] 
 
 - [ ] L
-...
-
-## Masih adanya kesempatan. ([There's still a chance.](#))
 ...
 
 ## Membuatnya lebih baik. ([Make it better.](#))
