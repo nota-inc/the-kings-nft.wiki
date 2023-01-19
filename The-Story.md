@@ -72,45 +72,73 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 ## Masih adanya kesempatan. ([There's still a chance.](#))
 
+…bahwa dulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
+
+Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
+
 [(41) The ROTY BROI](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#41-the-roty-broi-boat-sweat_drops)
 
 [(37.1) ABSART IDSA Archipelago](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#371-absart-idsa-archipelago-boat)
-- [x] Drop NFT Not BOMB - Part 03
-- [x] Luffy The Rabbit - Part 05
-- [x] PIGGY BOII OIOI - Part 09
-- [x] Liquid Armor - Part 09.1
-- [x] Satans PFP - Part 09.2
-- [ ] Conserve Roty Broi - Part 10
-22. BANANOW NFTs ⛵
-21. The Roty Broi (ETH) ⛵
-19. Amanda Wives ⛵
-18. The Melting Land ⛵
 
-Membuatnya lebih baik. (Make it better.)
+[(36) d.NFT.n.BOMB™](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#36-dnftnbomb-boat)
 
-- [ ] 0101 - Part 07
-- [ ] ! IMPROMPTU ! - Part 08
-- [x] MOCCA Music Player
-- [x] Prof. Nota ABSart
-- [x] NOTHING (the genesis)
-- [ ] ROTY BROI Art
-- [ ] 23. Never Available Life
-- [ ] My CRYING for His Life
-- [ ] MY RECEIPT of ETH
+[(33) Luffy The Rabbit](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#33-luffy-the-rabbit-boat)
 
-Kehidupan setelah kehidupan. (Life after life.)
-Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
+[(28) PIGGY BOII OIOI](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#28-piggy-boii-oioi-boat)
 
-- [ ] /‘deTH , wiSH/
-- [ ] 
+[(28.1) Liquid Armor](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#281-liquid-armor-boat)
 
-- [ ] L
+[(26.1) Satans PFP](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#261-satans-pfp-boat)
+
+[(25) Conserve Roty Broi](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#25-conserve-roty-broi-boat)
+
+[(22) BANANOW NFTs](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#22-bananow-nfts-boat)
+
+[(20) The Roty Broi (ETH)](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#20-the-roty-broi-eth-boat)
+
+[(17) The Melting Land](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#17-the-melting-land-boat)
+
+[(16) Amanda Wives](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#18-amanda-wives-boat)
 ...
 
 ## Membuatnya lebih baik. ([Make it better.](#))
+
+…bahwa dulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
+
+Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
+
+[(31) 0 1 0 1](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#31-0-1-0-1)
+
+[(30) ! IMPROMPTU !](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#30--impromptu-)
+
+[(29) MOCCA Music Player](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#29-mocca-music-player)
+
+[(27) Prof. Nota ABSart](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#27-prof-nota-absart)
+
+[(26) NOTHING (the genesis)](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#26-nothing-the-genesis)
+
+[(24) ROTY BROI Art](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#24-roty-broi-art)
+
+[(23) Never Available Life](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#23-never-available-life)
+
+[(21) My CRYING for His Life](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#21-my-crying-for-his-life)
+
+[(18) MY RECEIPT of ETH](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#18-my-receipt-of-eth)
 ...
 
 ## Kehidupan setelah kehidupan. ([Life after life.](#))
+
+…bahwa dulu pernah terjadi…, …, …., dan …. Waktu itu… hingga terjadi… Oleh sebab itu… hingga akhirnya…
+
+Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka dari itu, … Sampai akhirnya, …
+
+Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
+
+[(19) /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#19-%CB%88deth-%CB%8Cwish)
+
+[(15) 2nd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#15-2nd-%CB%88deth-%CB%8Cwish)
+
+[(14) 3rd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#14-3rd-%CB%88deth-%CB%8Cwish)
 ...
 
 Waiting for progress...
