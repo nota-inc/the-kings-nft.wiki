@@ -75,7 +75,6 @@ Masih adanya kesempatan. (There’s still a chance.)
 - [x] Liquid Armor - Part 09.1
 - [x] Satans PFP - Part 09.2
 - [ ] Conserve Roty Broi - Part 10
-- [ ] ROTY BROI Art
 22. BANANOW NFTs ⛵
 21. The Roty Broi (ETH) ⛵
 19. Amanda Wives ⛵
@@ -88,7 +87,10 @@ Membuatnya lebih baik. (Make it better.)
 - [x] MOCCA Music Player
 - [x] Prof. Nota ABSart
 - [x] NOTHING (the genesis)
+- [ ] ROTY BROI Art
 23. Never Available Life
+My CRYING for His Life
+MY RECEIPT of ETH
 
 Kehidupan setelah kehidupan. (Life after life.)
 Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
