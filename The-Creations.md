@@ -388,11 +388,11 @@ Artist: Prof. NOTA
 Royalty: 14.74% on TEIA.art, 100% distributed to Prof. NOTA.  
 ***
 
-## 43.1. ~~ABSart ABSart~~ ⛵ 
+## 43.1. ~~ABSart ABSart~~
 The complement for the story... [on Polygon blockchain](https://opensea.io/collection/absart-mukhlis-kita-kita/).
 ***
 
-# 43. Logo Pabrik Roti ⛵ 
+# 43. Logo Pabrik Roti
 Spin-Off: Logo Pabrik Roti is the Logo of The Breads Factory, an NFT project by [PabrikRoti.IDN](https://github.com/pabrik-roti/01-the-breads-factory/wiki) in Polygon (Matic) blockchain which is also termed as The Breads Factory: Logo 10k. There is ten thousand (10000) unique logo in this NFT project that builds generatively from Her 50 different assets. May you be the lucky ones, you get Her rarest assets. If so, it's up to you. You can love it, keep it, or sell it. Just don't forget Her and Hers who have developed you. Lazy minting is available here: [0x6710e0f18270be32f9590503e306997b3162b83e](https://polygonscan.com/token/0x6710e0f18270be32f9590503e306997b3162b83e#writeContract) (while supplies last), and available to list for sale on OpenSea, this is the link: [Logo Pabrik Roti](https://opensea.io/collection/logo-pabrik-roti). Below are the previews.
 
 ![Logo Pabrik Roti NFT-preview](https://user-images.githubusercontent.com/32818033/143082410-9d70b7a6-e823-4d78-86c8-b8664e288400.png)
@@ -403,7 +403,7 @@ Artist: [Qembones](https://twitter.com/qembones) X Prof. NOTA
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-# 44. ~~Anthropophobia V.~~ ⛵ 
+# 44. ~~Anthropophobia V.~~
 B2C1: [Anthropophobia Viruses (B2/C1)](https://opensea.io/collection/anthropophobia-viruses) is the 1st collection from the 2nd batch of The King's NFT. It is also the 1st programmatically generated NFT collection that contains twelve thousand (12k) unique [Abstract Scribbles of the Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses), each one verified unique. All abstract scribble layers are made by [@MyReceipt](https://straight-line.eth.co/)'s son. Lazy minting is available here: [Expose the Anthropophobia Viruses](https://polygonscan.com/token/0xc06fd77c1aec4dccefc2fe6b3649ec454585fb15#writeContract), and available to list for sale on OpenSea, this is the link: [Anthropophobia Viruses](https://opensea.io/collection/anthropophobia-viruses). Below are the previews.
 
 ![ALLHAILNFT B2C1-preview](https://user-images.githubusercontent.com/32818033/137112728-7966939c-52cf-41e0-8878-481053e6bacf.png)
