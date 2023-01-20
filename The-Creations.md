@@ -62,9 +62,10 @@ Spin-Off: ...
 Spin-Off: This is a collection of [MY RECEIPT of ETH](#) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
 
 - [Prof. NOTA's PFP](https://app.manifold.xyz/c/beware-of-scams)
+
 This PFP was created to remind us to stay alert with our personal security in the Web3 ecosystem. If you like, you can use this PFP as your profile picture, anywhere in the Web3 ecosystem. If you want, you can customize this PFP as you need, but don't monetize it. If you can, please always keep our community safe and beware of scams!
 
-- [...]
+- [...](#)
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
