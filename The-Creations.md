@@ -94,6 +94,9 @@ Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.
 # 23. BANANOW NFTs :boat:
 Spin-Off: BANANOW NFTs project is NFT with PFP-generated images of fun bananas. [BANANOW NFTs living on the Ethereum blockchain](https://opensea.io/collection/bananow-nfts) using ERC 721A smart contract. We aim to build [BANANOW.LAND](https://bananow.land/), a fun, non-intimidating, supportive community, where we can always playing, learning, and working.
 
+BONUS for Early Supporter: [BANANOW Tree](https://opensea.io/collection/banana-tree)  
+BANANOW Tree actually a collection of deprecated BANANOW NFTs because of the mistake of Prof. NOTA as a smart contract deployer. This collection now used by Prof. NOTA as proof of who is the early holders of BANANOW NFTs, which means all holders are early supporters of BANANOW.LAND.
+
 Launcher: [BANANOW.LAND](https://bananow.land/)  
 Developer: [Pung:Born2Burn](https://twitter.com/Inamotion21) X Prof. NOTA    
 Artist: [V_Bananow](https://twitter.com/Bananow_V)  
@@ -213,12 +216,12 @@ Royalty: 7.47% on-chain, 100% distributed to Prof. NOTA.
 ***
 
 # 29. ~~MOCCA Music Player~~
-Spin-Off: [MOCCA - I Remember (acapella version) Music Player](https://objkt.com/asset/KT1DNd6vMWMCgvnpKYiEX6JddUPpFuPXAkz9/0) is a collaboration between MOCCA and Prof. NOTA. This NFT music player is an interactive NFT. Please load and wait patiently, and let the OBJKT.com cache the asset from IPFS completely. Use your cursor, your click, or your finger tap to hit the play button to listen and enjoy the music from MOCCA. As always, if this interactive NFT is not displayed or run properly, you can view it directly on IPFS. This the IPFS link: [MOCCA - I Remember (Acapella Version)](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/).
+Spin-Off: [MOCCA - I Remember (acapella version) Music Player](https://objkt.com/asset/KT1DNd6vMWMCgvnpKYiEX6JddUPpFuPXAkz9/0) is a collaboration between MOCCA and Prof. NOTA. This NFT music player is an interactive NFT. Please load and wait patiently, and let the OBJKT.com cache the asset from IPFS completely. Use your cursor, your click, or your finger tap to hit the play button to listen and enjoy the music from MOCCA. As always, if this interactive NFT is not displayed or runs properly, you can view it directly on IPFS. This is the IPFS link: [MOCCA - I Remember (Acapella Version)](https://ipfs.io/ipfs/QmdUQcVXqhpaZvYsE6rda1J2tXvVa6MNn6NoMtcCo4ojfY/).
 
 Launcher: MOCCA Official  
 Developer: Prof. NOTA  
 Artist: [MOCCA](https://twitter.com/moccaofficial) X Prof. NOTA  
-Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% Prof. NOTA.  
+Royalty: 14.9% on OBJKT.com, 7.5% distributed to MOCCA Official, and 7.4% to Prof. NOTA.  
 ***
 
 # 30. ! IMPROMPTU !
@@ -251,6 +254,16 @@ Royalty: 9.9% on OBJKT.com, 5.2% distributed to Retired Satan, and 4.7% to Prof.
 B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the blockchain](https://opensea.io/collection/prof-nota). This happened simultaneously with the emergence of Prof. NOTA in the IDNFT Academy.
 
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.eth.co/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
+
+BONUS from Some of Them:  
+[SAILOR MOAN Comics](https://opensea.io/collection/smbeg)  
+Sailor Moan Become ETH Girl is the first NFT comic anime-inspired genre comedy & MATURE.
+
+[Huskee NFT](https://opensea.io/collection/huskee-nft)  
+Huskee is a collection of generated 777 PFP pixel art. Huskee represents the character of a Siberian Husky living in an NFT world.
+
+[VIP 555 Labs](https://opensea.io/collection/vip-555labs) & [VVIP 555 Labs](https://opensea.io/collection/vvip-555labs)  
+This NFT is a VVIP Access used to get a whitelist for any NFT project created by 555 Labs on the blockchain.
 
 P.S. Please used this NFT to reach [@MyReceipt](https://straight-line.eth.co/) anytime. [@MyReceipt](https://straight-line.eth.co/) will try to deliver the best help, support, and advice in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
 
