@@ -1,1 +1,1 @@
-© 2021 by @MyReceipt - AMK - AHA. LLF.
+© 2021 by @MyReceipt - AMK - ~~AHA. LLF.~~ Prof. NOTA
