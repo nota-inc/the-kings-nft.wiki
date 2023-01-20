@@ -264,7 +264,7 @@ Royalty: Split on OBJKT.com, distributed variously to Prof. NOTA and the various
 ***
 
 # 31. 0 1 0 1
-B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE collaboration artwork between Prof. NOTA and [@PensiunanSetan](https://twitter.com/pensiunansetan). The first item is 0101 init, the assignment of an initial value for all the next ONE-on-ONE artwork in this collection.
+B2C3: 0101 of Prof. NOTA will contain ONE-on-ONE artworks by Prof. NOTA. The first item is 0101 init, a collaboration artwork between Prof. NOTA and [@PensiunanSetan](https://twitter.com/pensiunansetan), the assignment of an initial value for all the next ONE-on-ONE artwork in this collection.
 
 0101 of Prof. NOTA currently minted and listed by [@MyReceipt](https://straight-line.eth.co/) on [OBJKT.com](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT). You can collect all of them in your own wallet, here is the link: [0101 of Prof. NOTA](https://objkt.com/collection/KT18taVYgQ35rcuCca5QN7uq5EsFxKJyJvRT).
 
