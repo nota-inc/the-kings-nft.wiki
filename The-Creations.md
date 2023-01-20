@@ -25,37 +25,40 @@ B2C4: ...
 # 08. /ˈdeTH ˌwiSH/ -X-
 B2C4: ...
 
-# 09. 8th /ˈdeTH ˌwiSH/
+# 09. 10th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 10. 8th /ˈdeTH ˌwiSH/
+# 10. 9th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 11. 7th /ˈdeTH ˌwiSH/
+# 11. 8th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 12. 6th /ˈdeTH ˌwiSH/
+# 12. 7th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 13. 5th /ˈdeTH ˌwiSH/
+# 13. 6th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 14. 4th /ˈdeTH ˌwiSH/
+# 14. 5th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 15. 3rd /ˈdeTH ˌwiSH/
+# 15. 4th /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 16. 2nd /ˈdeTH ˌwiSH/
+# 16. 3rd /ˈdeTH ˌwiSH/
 B2C4: ...
 
-# 17. Amanda Wives :boat:
+# 17. 2nd /ˈdeTH ˌwiSH/
+B2C4: ...
+
+# 18. Amanda Wives :boat:
 Spin-Off: ...
 
-# 18. The Melting Land :boat:
+# 19. The Melting Land :boat:
 Spin-Off: ...
 
-# 19. MY RECEIPT of ETH
+# 20. MY RECEIPT of ETH
 Spin-Off: This is a collection of [MY RECEIPT of ETH](#) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
 
 Launcher: Prof. NOTA  
@@ -64,7 +67,7 @@ Artist: Various Artists X Prof. NOTA
 Royalty: 7.47% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
 
-# 20. /ˈdeTH ˌwiSH/
+# 21. /ˈdeTH ˌwiSH/
 B2C4: A collection to interpret his desire for someone's death, especially a conscious desire for his own death.
 
 His desire for death is interpreted by an anonymous metaverse figure wearing a hooded cloth, in any kind of place, and using any technology to be ready to bring death by harvesting anyone's soul.
@@ -77,7 +80,7 @@ Artist: Prof. NOTA
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
 ***
 
-# 21. The Roty Broi (ETH) :boat:
+# 22. The Roty Broi (ETH) :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
 This is THE ROTY BROI NFTs' on Ethereum Blockchain. Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
@@ -86,25 +89,6 @@ Launcher: Prof. NOTA
 Developer: Prof. NOTA    
 Artist: Prof. NOTA  
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
-***
-
-# 22. My CRYING for His Life 
-Spin-Off: Crying is the dropping of tears (or welling of tears in the eyes) in response to an emotional state or pain. Emotions that can lead to crying include sadness, anger, and even happiness. The act of crying has been defined as "a complex secretomotor phenomenon characterized by the shedding of tears from the lacrimal apparatus, without any irritation of the ocular structures", instead, giving a relief that protects from conjunctivitis. A related medical term is a lacrimation, which also refers to the non-emotional shedding of tears. Various forms of crying are known as sobbing, weeping, wailing, whimpering, bawling, and blubbering.
-
-This is My Crying of His Life:
-
-[My Crying of His Life #2](https://oix.app/collectible/avalanche/0xf496d4c2e4b523fd290a39f4a1f0f1e685f966da/my-crying-of-his-life-2)
-
-[My Crying of His Life #3](#)
-
-[My Crying of His Life #4](#)
-
-I hope this artificial intelligence artwork can explain it to your intelligence...
-
-Launcher: Prof. NOTA  
-Developer: Prof. NOTA    
-Artist: Prof. NOTA  
-Royalty: 15% on OIX.App, 100% distributed to Prof. NOTA.  
 ***
 
 # 23. BANANOW NFTs :boat:
@@ -121,6 +105,9 @@ Spin-Off: This collection contains NFT with assets in the form of paintings made
 
 Here is Prof. NOTA's **akaSwap** collection on OBJKT.com link: [Prof. NOTA's akaSwap](https://objkt.com/profile/myreceipt/created?faContracts=KT1AFq5XorPduoYyWxs5gEyrFK6fVjJVbtCj).
 
+BONUS: [My Crying of His Life #2 on OIX.App](https://oix.app/collectible/avalanche/0xf496d4c2e4b523fd290a39f4a1f0f1e685f966da/my-crying-of-his-life-2)  
+This is My Crying of His Life. I hope this artificial intelligence artwork can explain it to your intelligence...
+
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
 Artist: Prof. NOTA  
@@ -132,8 +119,8 @@ Spin-Off: This collection contains physical artworks by various traditional arti
 
 Here is the link: [Foundation.App](https://foundation.app/collection/conserve-roty-broi) and [OpenSea.IO](https://opensea.io/collection/conserve-roty-broi).
 
-BONUS: ~~[ROTY BROI Art](https://gamma.io/collections/roty-broi-art)~~  
-This is a derivative artwork collection on the Stacks blockchain from The ROTY BROI NFTs project on the Polygon blockchain. This is also an experimental collection to prove whether is ROTY BROI art style accepted or not by the collectors in this crypto art world, especially in the Stacks blockchain ecosystem. Here is the GAMMA.io link: [ROTY BROI Art](https://gamma.io/collections/roty-broi-art).
+BONUS: ~~[ROTY BROI Art on GAMMA.io](https://gamma.io/collections/roty-broi-art)~~  
+This is a derivative artwork collection on the Stacks blockchain from The ROTY BROI NFTs project on the Polygon blockchain. This is also an experimental collection to prove whether is ROTY BROI art style accepted or not by the collectors in this crypto art world, especially in the Stacks blockchain ecosystem.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
