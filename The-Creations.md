@@ -89,7 +89,7 @@ This PFP was created to remind us to stay alert with our personal security in th
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: Various Artists X Prof. NOTA  
+Artist: Prof. NOTA X Various Artists  
 Royalty: 7.47% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
 
