@@ -291,6 +291,9 @@ Huskee is a collection of generated 777 PFP pixel art. Huskee represents the cha
 [VIP 555 Labs](https://opensea.io/collection/vip-555labs) & [VVIP 555 Labs](https://opensea.io/collection/vvip-555labs)  
 This NFT is a VVIP Access used to get a whitelist for any NFT project created by 555 Labs on the blockchain.
 
+[Zalez Labs VIP](https://opensea.io/collection/zalez-labs-vip)
+Very limited tickets to support the project Zalez kick-off. This ticket will be used to get approval for Magic Eden's Launchpad requirement. Magic Eden's Launchpad requires some terms for every project applied to be accepted. This ticket will also be used to gain more exposure to this Project Zalez.
+
 P.S. Please used this NFT to reach [@MyReceipt](https://straight-line.eth.co/) anytime. [@MyReceipt](https://straight-line.eth.co/) will try to deliver the best help, support, and advice in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
 
 Launcher: Prof. NOTA  
