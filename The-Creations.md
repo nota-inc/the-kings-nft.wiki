@@ -109,7 +109,7 @@ Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.
 # 22. The Roty Broi (ETH) :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
-This is THE ROTY BROI NFTs' on Ethereum Blockchain. Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
+This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/the-roty-broi). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA    
