@@ -93,7 +93,7 @@ Artist: Prof. NOTA X Various Artists
 Royalty: 7.47% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
 
-# 21. /ˈdeTH ˌwiSH/
+# 21. ~~/ˈdeTH ˌwiSH/~~
 B2C4: A collection to interpret his desire for someone's death, especially a conscious desire for his own death.
 
 His desire for death is interpreted by an anonymous metaverse figure wearing a hooded cloth, in any kind of place, and using any technology to be ready to bring death by harvesting anyone's soul.
