@@ -125,6 +125,7 @@ Artist: [V_Bananow](https://twitter.com/Bananow_V)
 Royalty: 7.7% on-chain and on OpenSea.IO, 100% distributed to [BANANOW.LAND](https://bananow.land/).  
 ***
 
+
 # 23. ~~Never Available Life~~
 Spin-Off: This collection contains NFT with assets in the form of paintings made using artificial intelligence. All of the paintings tell of Never Available Life, which tries to explain various lives that were never available for [@MyReceipt](https://straight-line.org/).
 
@@ -166,7 +167,7 @@ Artist: Prof. NOTA
 Royalty: 10% on OBJKT.com, 4% distributed to [Dhani Chaniago](https://objkt.com/profile/tz1PcdeDdNL54Wsm93AgN95STvzc9GT9KQEV) and 6% to Prof. NOTA.  
 ***
 
-## 26.2. Satans PFP :boat:
+## 26.1. Satans PFP :boat:
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1T8Sth3CDwXBUDBfFDNFpb817KNTyoeqjy).
 ***
 
