@@ -166,7 +166,7 @@ Artist: Prof. NOTA
 Royalty: 10% on OBJKT.com, 4% distributed to [Dhani Chaniago](https://objkt.com/profile/tz1PcdeDdNL54Wsm93AgN95STvzc9GT9KQEV) and 6% to Prof. NOTA.  
 ***
 
-## 26.2. Satans PFP :boat:
+## 26.1. Satans PFP :boat:
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1T8Sth3CDwXBUDBfFDNFpb817KNTyoeqjy).
 ***
 
