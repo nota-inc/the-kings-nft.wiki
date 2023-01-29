@@ -117,7 +117,7 @@ Artist: Prof. NOTA
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
 ***
 
-## 23.1. BANANOW NFTs~~ :boat:
+## 23.1. BANANOW NFTs :boat:
 The complement for the story... [on Ethereum blockchain](https://opensea.io/collection/banana-tree).
 ***
 
