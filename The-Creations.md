@@ -34,51 +34,47 @@ B2C4: ...
 B2C4: ...  
 ***
 
-# 09. 10th /ˈdeTH ˌwiSH/
+# 09. 9th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 10. 9th /ˈdeTH ˌwiSH/
+# 10. 8th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 11. 8th /ˈdeTH ˌwiSH/
+# 11. 7th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 12. 7th /ˈdeTH ˌwiSH/
+# 12. 6th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 13. 6th /ˈdeTH ˌwiSH/
+# 13. 5th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 14. 5th /ˈdeTH ˌwiSH/
+# 14. 4th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 15. 4th /ˈdeTH ˌwiSH/
+# 15. 3rd /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 16. 3rd /ˈdeTH ˌwiSH/
+# 16. 2nd /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 17. 2nd /ˈdeTH ˌwiSH/
-B2C4: ...  
-***
-
-# 18. Amanda Wives :boat:
+# 17. Amanda Wives :boat:
 Spin-Off: ...  
 ***
 
-# 19. The Melting Land :boat:
+# 18. The Melting Land :boat:
 Spin-Off: ...  
 ***
 
-# 20. MY RECEIPT of ETH
+# 19. MY RECEIPT of ETH
 Spin-Off: This is a collection of [MY RECEIPT of ETH](#) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
 
 - [Prof. NOTA's PFP](https://app.manifold.xyz/c/beware-of-scams)
@@ -93,7 +89,7 @@ Artist: Prof. NOTA X Various Artists
 Royalty: 7.47% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
 
-# 21. ~~/ˈdeTH ˌwiSH/~~
+# 20. ~~/ˈdeTH ˌwiSH/~~
 B2C4: A collection to interpret his desire for someone's death, especially a conscious desire for his own death.
 
 His desire for death is interpreted by an anonymous metaverse figure wearing a hooded cloth, in any kind of place, and using any technology to be ready to bring death by harvesting anyone's soul.
@@ -106,7 +102,7 @@ Artist: Prof. NOTA
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
 ***
 
-# 22. The Roty Broi (ETH) :boat:
+# 21. The Roty Broi (ETH) :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
 This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/the-roty-broi). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
@@ -117,7 +113,7 @@ Artist: Prof. NOTA
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
 ***
 
-# 23. BANANOW NFTs :boat:
+# 22. BANANOW NFTs :boat:
 Spin-Off: BANANOW NFTs project is NFT with PFP-generated images of fun bananas. [BANANOW NFTs living on the Ethereum blockchain](https://opensea.io/collection/bananow-nfts) using ERC 721A smart contract. We aim to build [BANANOW.LAND](https://bananow.land/), a fun, non-intimidating, supportive community, where we can always playing, learning, and working.
 
 BONUS for Early Supporter: [BANANOW Tree](https://opensea.io/collection/banana-tree)  
@@ -129,7 +125,7 @@ Artist: [V_Bananow](https://twitter.com/Bananow_V)
 Royalty: 7.7% on-chain and on OpenSea.IO, 100% distributed to [BANANOW.LAND](https://bananow.land/).  
 ***
 
-# 24. ~~Never Available Life~~
+# 23. ~~Never Available Life~~
 Spin-Off: This collection contains NFT with assets in the form of paintings made using artificial intelligence. All of the paintings tell of Never Available Life, which tries to explain various lives that were never available for [@MyReceipt](https://straight-line.org/).
 
 Here is Prof. NOTA's **akaSwap** collection on OBJKT.com link: [Prof. NOTA's akaSwap](https://objkt.com/profile/myreceipt/created?faContracts=KT1AFq5XorPduoYyWxs5gEyrFK6fVjJVbtCj).
@@ -143,7 +139,7 @@ Artist: Prof. NOTA
 Royalty: 14.7% on the Tezos blockchain, 100% distributed to Prof. NOTA.  
 ***
 
-# 25. ~~Conserve Roty Broi~~ :boat:
+# 24. ~~Conserve Roty Broi~~ :boat:
 Spin-Off: This collection contains physical artworks by various traditional artists in BALI island to conserve some of [The ROTY BROI](https://opensea.io/collection/the-roty-broi) NFTs' artwork assets. All physical artworks will belong to the NFT holder in this collection. They can claim it when they come to Roty Broi's ark (a Discord server).
 
 Here is the link: [Foundation.App](https://foundation.app/collection/conserve-roty-broi) and [OpenSea.IO](https://opensea.io/collection/conserve-roty-broi).
@@ -157,7 +153,20 @@ Artist: Various Traditional Artists X [Suwar Kainde](https://twitter.com/suwarka
 Royalty: 7.47% on OpenSea.IO, 100% distributed to Prof. NOTA.  
 ***
 
-## 26.1. Satans PFP :boat:
+# 25. ~~Guts of Prof. NOTA!~~
+Spin-Off: If you have GUTS, let's make an INVASION!
+
+Here is the link: [Guts of Prof. NOTA! on OBJKT.com](https://objkt.com/asset/KT1MgJePK3uAfBM7byKnbFop8vJQW474ej64/24)
+
+This interactive NFT is just a receipt of collaboration between [Guts Invasion](https://objkt.com/collection/KT1MgJePK3uAfBM7byKnbFop8vJQW474ej64) and Prof. NOTA. To run this interactive NFT on OBJKT.com, you must be in Advanced Mode and if this interactive NFT is not displayed properly, you can view it directly on [IPFS](https://ipfs.io/ipfs/QmVsYZGQu7N8MJBNpJ5efFwPH3oE9a99TUqKoBJtFRSGfA). Thanks and have fun with your Guts!!!
+
+Launcher: [Dhani Chaniago](https://objkt.com/profile/tz1PcdeDdNL54Wsm93AgN95STvzc9GT9KQEV)  
+Developer: [UseAxe](https://objkt.com/profile/useaxe/created) X Prof. NOTA  
+Artist: Prof. NOTA  
+Royalty: 10% on OBJKT.com, 4% distributed to [Dhani Chaniago](https://objkt.com/profile/tz1PcdeDdNL54Wsm93AgN95STvzc9GT9KQEV) and 6% to Prof. NOTA.  
+***
+
+## 26.2. Satans PFP :boat:
 The complement for the story... [on Tezos blockchain](https://objkt.com/collection/KT1T8Sth3CDwXBUDBfFDNFpb817KNTyoeqjy).
 ***
 
