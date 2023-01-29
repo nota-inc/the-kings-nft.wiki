@@ -90,15 +90,17 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 [(26.1) Satans PFP](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#261-satans-pfp-boat)
 
-[(25) Conserve Roty Broi](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#25-conserve-roty-broi-boat)
+[(25) Guts of Prof. NOTA!](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#25-guts-of-prof-nota)
 
-[(23) BANANOW NFTs](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#23-bananow-nfts-boat)
+[(24) Conserve Roty Broi](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#25-conserve-roty-broi-boat)
 
-[(22) The Roty Broi (ETH)](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#22-the-roty-broi-eth-boat)
+[(22) BANANOW NFTs](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#23-bananow-nfts-boat)
 
-[(19) The Melting Land](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#19-the-melting-land-boat)
+[(21) The Roty Broi (ETH)](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#22-the-roty-broi-eth-boat)
 
-[(18) Amanda Wives](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#18-amanda-wives-boat)
+[(18) The Melting Land](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#19-the-melting-land-boat)
+
+[(17) Amanda Wives](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#18-amanda-wives-boat)
 ...
 
 ## Membuatnya lebih baik. ([Make it better.](#))
@@ -117,9 +119,9 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 [(26) NOTHING (the genesis)](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#26-nothing-the-genesis)
 
-[(24) Never Available Life](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#24-never-available-life)
+[(23) Never Available Life](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#24-never-available-life)
 
-[(20) MY RECEIPT of ETH](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#20-my-receipt-of-eth)
+[(19) MY RECEIPT of ETH](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#20-my-receipt-of-eth)
 ...
 
 ## Kehidupan setelah kehidupan. ([Life after life.](#))
@@ -130,13 +132,13 @@ Zaman dahulu, hiduplah… Setiap hari, … Suatu hari, … Karena itu, … Maka 
 
 Alam semesta ini secondary. Setelahnya adalah primary, pun sebelumnya. Invite…
 
-[(21) /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#21-%CB%88deth-%CB%8Cwish)
+[(20) /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#21-%CB%88deth-%CB%8Cwish)
 
-[(17) 2nd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#17-2nd-%CB%88deth-%CB%8Cwish)
+[(16) 2nd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#17-2nd-%CB%88deth-%CB%8Cwish)
 
-[(16) 3rd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#16-3rd-%CB%88deth-%CB%8Cwish)
+[(15) 3rd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#16-3rd-%CB%88deth-%CB%8Cwish)
 
-[(15) 4rd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#15-4th-%CB%88deth-%CB%8Cwish)  
+[(14) 4rd /ˈdeTH ˌwiSH/](https://github.com/the-aha-llf/the-kings-nft/wiki/The-Creations#15-4th-%CB%88deth-%CB%8Cwish)  
 ...
 
 Waiting for progress...
