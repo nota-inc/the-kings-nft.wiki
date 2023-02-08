@@ -74,7 +74,7 @@ Spin-Off: ...
 Spin-Off: ...  
 ***
 
-# 19. RORY BrOI dETH :boat:
+# 19. RORY BROI dETH :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
 This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/roty-broi-deth). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
