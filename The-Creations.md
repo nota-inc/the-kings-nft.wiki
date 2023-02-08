@@ -34,47 +34,43 @@ B2C4: ...
 B2C4: ...  
 ***
 
-# 09. 9th /ˈdeTH ˌwiSH/
+# 09. 8th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 10. 8th /ˈdeTH ˌwiSH/
+# 10. 7th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 11. 7th /ˈdeTH ˌwiSH/
+# 11. 6th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 12. 6th /ˈdeTH ˌwiSH/
+# 12. 5th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 13. 5th /ˈdeTH ˌwiSH/
+# 13. 4th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 14. 4th /ˈdeTH ˌwiSH/
+# 14. 3rd /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 15. 3rd /ˈdeTH ˌwiSH/
+# 15. 2nd /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 16. 2nd /ˈdeTH ˌwiSH/
-B2C4: ...  
-***
-
-# 17. Amanda Wives :boat:
+# 16. Amanda Wives :boat:
 Spin-Off: ...  
 ***
 
-# 18. The Melting Land :boat:
+# 17. The Melting Land :boat:
 Spin-Off: ...  
 ***
 
-# 19. RORY BROI dETH :boat:
+# 18. ROTY BROI dETH :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
 This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/roty-broi-deth). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
