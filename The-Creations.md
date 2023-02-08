@@ -74,7 +74,18 @@ Spin-Off: ...
 Spin-Off: ...  
 ***
 
-# 19. MY RECEIPT of ETH
+# 19. RORY BrOI dETH :boat:
+Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
+
+This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/roty-broi-deth). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA    
+Artist: Prof. NOTA  
+Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
+***
+
+# 20. MY RECEIPT of ETH
 Spin-Off: This is a collection of [MY RECEIPT of ETH](#) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
 
 - [Prof. NOTA's PFP](https://app.manifold.xyz/c/beware-of-scams)
@@ -89,7 +100,7 @@ Artist: Prof. NOTA X Various Artists
 Royalty: 7.47% on the Ethereum blockchain, 100% distributed to Prof. NOTA.  
 ***
 
-# 20. ~~/ˈdeTH ˌwiSH/~~
+# 21. ~~/ˈdeTH ˌwiSH/~~
 B2C4: A collection to interpret his desire for someone's death, especially a conscious desire for his own death.
 
 His desire for death is interpreted by an anonymous metaverse figure wearing a hooded cloth, in any kind of place, and using any technology to be ready to bring death by harvesting anyone's soul.
@@ -98,17 +109,6 @@ His desire for death is interpreted by an anonymous metaverse figure wearing a h
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
-Artist: Prof. NOTA  
-Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
-***
-
-# 21. The Roty Broi (ETH) :boat:
-Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
-
-This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/the-roty-broi). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
-
-Launcher: Prof. NOTA  
-Developer: Prof. NOTA    
 Artist: Prof. NOTA  
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
 ***
