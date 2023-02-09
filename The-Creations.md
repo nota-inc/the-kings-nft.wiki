@@ -155,7 +155,7 @@ Spin-Off: This collection contains physical artworks by various traditional arti
 
 Here is the link: [Foundation.App](https://foundation.app/collection/conserve-roty-broi) and [OpenSea.IO](https://opensea.io/collection/conserve-roty-broi).
 
-BONUS: [ROTY BROI Art on GAMMA.io](https://gamma.io/collections/roty-broi-art)  
+BONUS: [ROTY BROI Art on GAMMA.io](https://gamma.io/collections/roty-broi-art) (excluded)  
 This is a derivative artwork collection on the Stacks blockchain from The ROTY BROI NFTs project on the Polygon blockchain. This is also an experimental collection to prove whether is ROTY BROI art style accepted or not by the collectors in this crypto art world, especially in the Stacks blockchain ecosystem.
 
 Launcher: Prof. NOTA  
