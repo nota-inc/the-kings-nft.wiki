@@ -302,16 +302,16 @@ B2C2: This is the genesis work that marks the occurrence of [Prof. NOTA on the b
 Using the concept from the "Your Cursor is BOMB!", a collection on OBJKT.com created by [@MyReceipt](https://straight-line.eth.co/), apart from being a mark, this work is also a tribute to IDNFT Academy participants who have played, learned, and worked together with Prof. NOTA.
 
 BONUS from Some of Them:  
-[SAILOR MOAN Comics](https://opensea.io/collection/smbeg)  
+[SAILOR MOAN Comics](https://opensea.io/collection/smbeg) (excluded)  
 Sailor Moan Become ETH Girl is the first NFT comic anime-inspired genre comedy & MATURE.
 
-[Huskee NFT](https://opensea.io/collection/huskee-nft)  
+[Huskee NFT](https://opensea.io/collection/huskee-nft) (excluded)  
 Huskee is a collection of generated 777 PFP pixel art. Huskee represents the character of a Siberian Husky living in an NFT world.
 
-[VIP 555 Labs](https://opensea.io/collection/vip-555labs) & [VVIP 555 Labs](https://opensea.io/collection/vvip-555labs)  
+[VIP 555 Labs](https://opensea.io/collection/vip-555labs) (excluded) & [VVIP 555 Labs](https://opensea.io/collection/vvip-555labs) (excluded)  
 This NFT is a VVIP Access used to get a whitelist for any NFT project created by 555 Labs on the blockchain.
 
-[Zalez Labs VIP](https://opensea.io/collection/zalez-labs-vip)
+[Zalez Labs VIP](https://opensea.io/collection/zalez-labs-vip) (excluded)
 Very limited tickets to support the project Zalez kick-off. This ticket will be used to get approval for Magic Eden's Launchpad requirement. Magic Eden's Launchpad requires some terms for every project applied to be accepted. This ticket will also be used to gain more exposure to this Project Zalez.
 
 P.S. Please used this NFT to reach [@MyReceipt](https://straight-line.eth.co/) anytime. [@MyReceipt](https://straight-line.eth.co/) will try to deliver the best help, support, and advice in the technical, or technology development for your NFTs project. If available on OpenSea: [Prof. NOTA](https://opensea.io/collection/prof-nota), collect and hold it. Otherwise, please don't regret it.
