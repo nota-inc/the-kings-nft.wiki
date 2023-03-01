@@ -34,43 +34,35 @@ B2C4: ...
 B2C4: ...  
 ***
 
-# 09. 8th /ˈdeTH ˌwiSH/
+# 09. 6th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 10. 7th /ˈdeTH ˌwiSH/
+# 10. 5th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 11. 6th /ˈdeTH ˌwiSH/
+# 11. 4th /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 12. 5th /ˈdeTH ˌwiSH/
+# 12. 3rd /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 13. 4th /ˈdeTH ˌwiSH/
+# 13. 2nd /ˈdeTH ˌwiSH/
 B2C4: ...  
 ***
 
-# 14. 3rd /ˈdeTH ˌwiSH/
-B2C4: ...  
-***
-
-# 15. 2nd /ˈdeTH ˌwiSH/
-B2C4: ...  
-***
-
-# 16. Amanda Wives :boat:
+# 14. Amanda Wives :boat:
 Spin-Off: ...  
 ***
 
-# 17. The Melting Land :boat:
+# 15. The Melting Land :boat:
 Spin-Off: ...  
 ***
 
-# 18. ROTY BROI dETH :boat:
+# 16. ROTY BROI dETH :boat:
 Spin-Off: In memory of those innocents who died during The Melting Land phenomenon.
 
 This is [THE ROTY BROI NFTs' on Ethereum Blockchain](https://foundation.app/collection/roty-broi-deth). Here you will meet those who did not survive The Melting Land. Go get it, love it, hold it, and miss them all!
@@ -79,6 +71,33 @@ Launcher: Prof. NOTA
 Developer: Prof. NOTA    
 Artist: Prof. NOTA  
 Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA.  
+***
+
+# 17. Prof. NOTA's Ordinals
+Spin-Off: [Prof. NOTA's Ordinals](#) are digital assets inscribed on a Satoshi, the lowest denomination of a Bitcoin (BTC). There are only 47 ordinal inscriptions out there that will be included in one collection, called [Prof. NOTA's Ordinals](#).
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA    
+Artist: Prof. NOTA  
+Royalty: 0% on the Bitcoin blockchain, 100% nothing to distributed to Prof. NOTA.  
+***
+
+
+# 18. MY RECEIPT of XTZ
+Spin-Off: This collection is [MY RECEIPT of XTZ](https://objkt.com/collection/KT18kaJjFbpC8539WaqS29XdBgw6NcrpiSDU) that will contain open editions NFTs.
+
+- [The Zone #1](https://objkt.com/asset/KT18kaJjFbpC8539WaqS29XdBgw6NcrpiSDU/1)
+
+The Zone #1... There are many different zones. But in this situation, my comfort, fear, learning, and growth zone blend together.
+
+- [The Zone #2](#)
+
+...
+
+Launcher: Prof. NOTA  
+Developer: Prof. NOTA    
+Artist: Prof. NOTA  
+Royalty: 7.47% on OBJKT.COM, 100% distributed to Prof. NOTA.  
 ***
 
 # 19. Panthera LEO
