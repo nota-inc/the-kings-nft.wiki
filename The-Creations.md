@@ -247,7 +247,7 @@ Royalty: 10% on OBJKT.com, 100% distributed to [Mukhlis ABSart](https://objkt.co
 ***
 
 ## 28.1. Liquid Armor :boat:
-The complement for the story... [on Solana blockchain](https://formfunction.xyz/@EdwanEka/series/liquid-armor-pfp).
+The complement for the story... [on Solana blockchain](https://formfunction.xyz/@removeart/series/liquid-armor-pfp-new).
 ***
 
 # 28. ~~PIGGY BOII OIOI~~ :boat:
