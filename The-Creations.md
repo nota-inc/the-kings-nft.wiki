@@ -122,7 +122,9 @@ Spin-Off: This is a collection of [MY RECEIPT of ETH](https://opensea.io/collect
 
 This PFP was created to remind us to stay alert with our personal security in the Web3 ecosystem. If you like, you can use this PFP as your profile picture, anywhere in the Web3 ecosystem. If you want, you can customize this PFP as you need, but don't monetize it. If you can, please always keep our community safe and beware of scams!
 
-- [...](#)
+- [OFFICIALLY UNREVEALED](https://app.manifold.xyz/c/unrevealed)
+
+The purpose of this artwork is to remind us to stay alert to our personal security in the Web3 ecosystem. Stay unrevealed, stay under the hood, and always use your pseudonymous hood and mask. Also, I will use this artwork as my unrevealed artwork for any NFT collection that I will be released in the future. You can use that too if you want. Okay!
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
