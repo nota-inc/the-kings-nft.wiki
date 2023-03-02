@@ -116,7 +116,7 @@ Royalty: 10% on Foundation.App, 100% distributed to Prof. NOTA v.6.0.
 ***
 
 # 20. MY RECEIPT of ETH
-Spin-Off: This is a collection of [MY RECEIPT of ETH](#) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
+Spin-Off: This is a collection of [MY RECEIPT of ETH](https://opensea.io/collection/my-receipt-of-eth) on the Ethereum blockchain that happened simultaneously with the Last Chance for OpenSea Legacy Royalties Enforcement. Prof. NOTA has until January 2nd @12PM ET to deploy contracts and mint at least 1 token to maintain collection (contract) eligibility for OpenSea royalties without blocking zero-royalty marketplaces.
 
 - [Prof. NOTA's PFP](https://app.manifold.xyz/c/beware-of-scams)
 
