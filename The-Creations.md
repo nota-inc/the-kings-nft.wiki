@@ -126,6 +126,10 @@ This PFP was created to remind us to stay alert with our personal security in th
 
 The purpose of this artwork is to remind us to stay alert to our personal security in the Web3 ecosystem. Stay unrevealed, stay under the hood, and always use your pseudonymous hood and mask. Also, I will use this artwork as my unrevealed artwork for any NFT collection that I will be released in the future. You can use that too if you want. Okay!
 
+- [...](#)
+
+...
+
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA  
 Artist: Prof. NOTA X Various Artists  
