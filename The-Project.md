@@ -78,6 +78,6 @@ A. The second batch will be released in November 2021. After that, no exact date
 Q. Does this have some kind of community?<br>
 A. In fact, [@MyReceipt](https://straight-line.eth.co/) really hopes that a community will be formed regarding this project. But unfortunately, [@MyReceipt](https://straight-line.eth.co/) is just one person who was helped by several fictional pseudonymous persons in the neural network of his brain and body. So hopefully, out there, one or more of you will take the initiative to form a community related to this project. [@MyReceipt](https://straight-line.eth.co/) will be very happy if it can happen by itself. For that purpose, [@MyReceipt](https://straight-line.eth.co/) already set up [a micro-private community](https://discord.gg/2bcKVNryDg) in the hope a community can be formed by one or more of you, #OiOi!!!!
 
-Q. Please explain more about the journey.<br>
+Q. Please explain more about the journey!<br>
 A. The building process of The King's Office has been stopped. The dream and goal are to continue to build The King's Office, so [@MyReceipt](https://straight-line.eth.co/) can safely play, learn, and work for his son in his world. Many things were intentionally not disclosed. The journey always takes care of every detail and does it right one by one, and when the journey is already enough, it will reveal a specific schedule and details.
 ***
