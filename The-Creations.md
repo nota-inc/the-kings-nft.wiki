@@ -90,9 +90,17 @@ Spin-Off: This collection is [MY RECEIPT of XTZ](https://objkt.com/collection/KT
 
 The Zone #1... There are many different zones. But in this situation, my comfort, fear, learning, and growth zone blend together.
 
-- [The Zone #2](#)
+- [The Zone #2](https://objkt.com/asset/KT18kaJjFbpC8539WaqS29XdBgw6NcrpiSDU/2)
 
-...
+The Zone #2... There are many different zones. But in this situation, my comfort, fear, learning, and growth zone blend together.
+
+- [The Zone #3](https://objkt.com/asset/KT18kaJjFbpC8539WaqS29XdBgw6NcrpiSDU/3)
+
+The Zone #3... There are many different zones. But in this situation, my comfort, fear, learning, and growth zone blend together.
+
+- [The Zone #4](https://objkt.com/asset/KT18kaJjFbpC8539WaqS29XdBgw6NcrpiSDU/4)
+
+The Zone #4... There are many different zones. But in this situation, my comfort, fear, learning, and growth zone blend together.
 
 Launcher: Prof. NOTA  
 Developer: Prof. NOTA    
